@@ -19,6 +19,10 @@ on:
     - cron: '47 20 * * *'
   workflow_dispatch:
     inputs:
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
       write:
         description: 'Write the results to the site (default: dry run, report only)'
         type: boolean
@@ -41,6 +45,8 @@ concurrency:
 jobs:
   run:
     if: ${{ vars.RADAR_PAUSED != 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -53,6 +59,21 @@ jobs:
       RADAR_BACKLOG: ${{ github.event_name == 'push' && '1' || github.event.inputs.backlog == 'true' && '1' || vars.RADAR_BACKLOG || '0' }}
       RADAR_BRAVE_CAP: ${{ vars.RADAR_BRAVE_CAP || '1000' }}
     steps:
+      # 2026-11-28 (owner): the host firewall (Imunify360) refuses some GitHub runner addresses for the whole run. Ask the site
+      # one public question first; when this runner is refused, stop here and let the retry job start a new runner at once.
+      - name: Is this runner let through by the site?
+        id: probe
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
       - uses: actions/checkout@v4
       - name: Check secrets
         run: |
@@ -77,11 +98,12 @@ jobs:
           git add state/radar_tried.json state/radar_brave.json state/radar_report.md || true
           git diff --cached --quiet || (git commit -m "radar state $(date -u +%F)" && git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})
 
-  # 2026-11-27 (owner): the site sometimes refuses GitHub runners for a while (HTTP 403 for 10-30 minutes), and the run gives up.
-  # One more try an hour later from a new runner. The second try is started by workflow_dispatch, which never retries: no loop.
+  # 2026-11-27/28 (owner): the host firewall refuses some GitHub runner addresses; waiting does not help, a new runner does.
+  # Refused at the first step: start a new runner at once, up to 5 runners in a row. Any other failure of a scheduled or pushed
+  # run: one more try an hour later. A run started by workflow_dispatch retries only when it was refused: no loop.
   retry:
     needs: run
-    if: ${{ failure() && github.event_name == 'schedule' && vars.RADAR_WRITE_OFF != 'true' }}
+    if: ${{ failure() }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
     permissions:
@@ -89,6 +111,27 @@ jobs:
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
+          BLOCKED: ${{ needs.run.outputs.blocked }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          EVENT: ${{ github.event_name }}
+          IN_WRITE: ${{ github.event.inputs.write }}
+          IN_MAX: ${{ github.event.inputs.max_rows }}
+          IN_BACKLOG: ${{ github.event.inputs.backlog }}
+          WRITE_OFF: ${{ vars.RADAR_WRITE_OFF }}
+          VAR_MAX: ${{ vars.RADAR_MAX || '40' }}
         run: |
-          sleep 3600
-          gh workflow run radar-enrich.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f write=true -f max_rows=${{ vars.RADAR_MAX || '40' }}
+          if [ "$BLOCKED" = "true" ]; then
+            case "$ATTEMPT" in
+              1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+              *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+            esac
+          elif [ "$EVENT" = "schedule" ] && [ "$WRITE_OFF" != "true" ]; then
+            NEXT=1; sleep 3600
+          else
+            exit 0
+          fi
+          if [ "$EVENT" = "workflow_dispatch" ]; then set -- -f write="${IN_WRITE:-false}" -f max_rows="${IN_MAX:-40}" -f backlog="${IN_BACKLOG:-false}"
+          elif [ "$EVENT" = "schedule" ] && [ "$WRITE_OFF" != "true" ]; then set -- -f write=true -f max_rows="$VAR_MAX"
+          elif [ "$EVENT" = "schedule" ]; then set -- -f write=false -f max_rows="$VAR_MAX"
+          else set -- -f write=false -f max_rows=20 -f backlog=true; fi
+          gh workflow run radar-enrich.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT "$@"
