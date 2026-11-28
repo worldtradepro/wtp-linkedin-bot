@@ -1,5 +1,10 @@
 # v3 extraction on Actions (write)
 
+## 2026-11-28 16:54 UTC - write, model claude-haiku-5-5, rows 0
+{}
+
+
+
 ## 2026-11-27 18:14 UTC - write, model claude-haiku-5-5, rows 20
 {'page unreadable': 8, 'full': 11, 'differ': 12, 'project_only': 1}
 
