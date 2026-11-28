@@ -1,5 +1,19 @@
 # v3 extraction on Actions (write)
 
+## 2026-11-28 22:30 UTC - write, model claude-haiku-5-5, rows 10
+{'full': 9, 'differ': 10, 'project_only': 1}
+
+- Gazprom Compressor-Station Power Conversion Pilot (10160) | server None / haiku full | differs: 
+- BarMar Subsea Hydrogen Pipeline (10158) | server None / haiku full | differs: capacity [approximately 380km | up to 2 million tonnes of hydrogen per year], event_type [Award | Study/FEED]
+- IPTO Dodecanese and North Aegean Interconnections (10157) | server None / haiku full | differs: 
+- EDT Offshore Energy Subsea Construction Vessel Newbuild (10156) | server None / haiku full | differs: contractors [['ZPMC', 'Skipsteknisk'] | ['ZPMC', 'Schulte Marine Concept', 'Skipsteknisk']]
+- Navibulgar Handymax Bulker Newbuild Order (10155) | server None / haiku full | differs: capacity [47,000 dwt (each) | 2 x 47,000 dwt handymax bulkers]
+- IJmuiden Ver Gamma-A and Gamma-B Offshore Wind Sites (10154) | server None / haiku full | differs: owner [ | Netherlands Enterprise Agency (RVO)], capacity [2GW | 2GW (two 1GW sites)], financiers [[] | ['Netherlands government (maximum subsidy budget)']]
+- India Maritime Package Vessel Pipeline (10153) | server None / haiku full | differs: capacity [more than 150 vessels | ]
+- Seamec III Diving Support Vessel Charter, India (10152) | server None / haiku full | differs: value [ | INR 180.7 million], event_type [Other | Award]
+- KrakaWi (Sloanea Gas Field, Block 52) (10149) | server None / haiku full | differs: capacity [1.5 MMtpa | 1.5 MMtpa LNG]
+- Ramayapatnam Greenfield Refinery and Petrochemical Complex (10147) | server None / haiku project_only | differs: capacity [9 MMTPA | 9 MMTPA refinery; 1.5 MMTPA ethylene cracker; 10.5 MMTPA combined throughput], value [INR 1270 billion | INR 1266.56 billion]
+
 ## 2026-11-28 16:54 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
