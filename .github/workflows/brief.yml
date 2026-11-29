@@ -18,6 +18,10 @@ on:
     - cron: '23 9 * * 4'
   workflow_dispatch:
     inputs:
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
       to:
         description: 'Test: send only to this address, publish nothing. Optional.'
         required: false
@@ -37,6 +41,8 @@ concurrency:
 jobs:
   run:
     if: ${{ vars.BRIEF_PAUSED != 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked || steps.probe2.outputs.blocked }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -45,9 +51,24 @@ jobs:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
     steps:
+      # 2026-11-29 (owner): the host firewall (Imunify360) refuses some GitHub runner addresses for the whole run. Ask the site
+      # one public question first; when this runner is refused, stop here and let the retry job start a new runner at once.
+      - name: Is this runner let through by the site?
+        id: probe
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
       - uses: actions/checkout@v4
       - name: Paused in config.json?
-        if: ${{ github.event_name == 'schedule' }}
+        if: ${{ github.event_name == 'schedule' || (inputs.attempt != '' && inputs.attempt != '1') }}   # a retry of a scheduled run counts as scheduled
         run: |
           if node -e "process.exit((require('./config.json').brief||{}).paused ? 0 : 1)"; then echo "::warning::Buyer Briefing is paused in config.json (brief.paused)"; echo "PAUSED=1" >> "$GITHUB_ENV"; fi
       - name: Already out this week?
@@ -77,10 +98,26 @@ jobs:
         if: env.PAUSED != '1'
         run: node brief_review.mjs
       - name: Publish on the site and send
+        id: publish
         if: env.PAUSED != '1'
         run: |
           EXTRA=""; [ -n "${{ inputs.to }}" ] && EXTRA="--to ${{ inputs.to }}"; [ "${{ inputs.no_send }}" = "true" ] && EXTRA="$EXTRA --no-send"
           node brief_publish.mjs $EXTRA
+      # the firewall sometimes turns on a runner in the middle of a run: ask again after a failure, but only while the
+      # publish step has not started (a second run must not publish or e-mail twice)
+      - name: Did the site start refusing this runner?
+        id: probe2
+        if: ${{ failure() && steps.probe.outputs.blocked != 'true' && steps.publish.conclusion == 'skipped' }}
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site began refusing this runner during the run. The retry job starts a new runner."
       - name: Keep the state in the repo (which guides and categories were used, which issues are out)
         # the public repo gets the small state file and the reviewer's report only, never the week's raw records
         if: env.PAUSED != '1' && inputs.to == ''
@@ -97,3 +134,25 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # 2026-11-29 (owner): the host firewall refuses some GitHub runner addresses; waiting does not help, a new runner does.
+  # When the site refused this runner: start a new runner at once, up to 5 runners in a row. Other failures are not retried here.
+  retry:
+    needs: run
+    if: ${{ failure() && needs.run.outputs.blocked == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          IN_TO: ${{ github.event.inputs.to }}
+          IN_NO_SEND: ${{ github.event.inputs.no_send }}
+        run: |
+          case "$ATTEMPT" in
+            1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+            *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+          esac
+          gh workflow run brief.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT -f to="$IN_TO" -f no_send="$IN_NO_SEND"
