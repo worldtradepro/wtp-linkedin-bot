@@ -1,6 +1,159 @@
 {
+ "ABB": {
+  "added": 4,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 4,
+  "had": 7,
+  "kinds": {
+   "company": 1,
+   "owner": 1,
+   "press": 2
+  },
+  "note": "Searches found ABB's own news pages, owner releases and trade press useful; some pages timed out or blocked (403 on Motorship). Several ABB hits fell outside the 12-month window (SSAB Luleå Oct 2025, "
+ },
+ "Afcons Infrastructure": {
+  "added": 4,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 4,
+  "had": 3,
+  "kinds": {
+   "press": 4
+  },
+  "note": "Press coverage of NSE filings worked. The NSE archive PDFs gave no readable text. Several monthly order announcements (₹884 crore Nov 2025, ₹576 crore Oct 2025, ₹373 crore Apr 2026) name no client or "
+ },
+ "Air Liquide Engineering & Construction": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 1,
+  "had": 0,
+  "kinds": {},
+  "note": "Only the ArianeGroup press release (owner source) gave a dated item in the window. Air Liquide's own press page returned 403 and was skipped. Searches for E&C contracts (China ASUs, Lighthouse Green F"
+ },
+ "Aker Solutions": {
+  "added": 7,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 7,
+  "had": 6,
+  "kinds": {
+   "company": 7
+  },
+  "note": "Aker Solutions' own news archive worked well, and the Aker Solutions release pages loaded. I left out the 30 June 2026 HVDC offshore wind award because its client and country are undisclosed. I did no"
+ },
+ "Allseas": {
+  "added": 2,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 2,
+  "had": 5,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Trade press and the TMC and Vallourec releases worked. Allseas' own news page showed only the already-known PRGT item on its first page, and im-mining and offshore-energy.biz returned 403 and 429 erro"
+ },
+ "Arabian Construction Company (ACC)": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 0,
+  "had": 1,
+  "kinds": {},
+  "note": "MEED, TradeArabia and SaudiGulf Projects returned only ACC's residential, villa and tower awards (Jubail Island, Ramhan Island, Meraas Design District, Trump Tower Jeddah, Baccarat), which are out of "
+ },
+ "Atlas Copco Gas and Process": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 0,
+  "had": 0,
+  "kinds": {},
+  "note": "Searches found only group-level order commentary for 2026 (Q2/Q3 reports citing LNG demand, no named projects) and older awards (2017, 2019, 2022); no dated, project-specific award within 2025-11-29 t"
+ },
+ "BW Offshore": {
+  "added": 1,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 1,
+  "had": 2,
+  "kinds": {
+   "company": 1
+  },
+  "note": "Company press releases and trade press (Offshore Energy, OE Digital, Offshore Mag) worked via search. Only the Catcher extension was new. The Bay du Nord FEED is already known, and I found no other da"
+ },
+ "Baker Hughes": {
+  "added": 6,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 6,
+  "had": 29,
+  "kinds": {
+   "company": 3,
+   "press": 3
+  },
+  "note": "Baker Hughes investor-relations releases, Zawya, P&GJ and World Oil worked; one TradingView page returned 404. Contract values are mostly undisclosed. The QatarEnergy carbon capture scope comes from t"
+ },
+ "Bechtel": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 1,
+  "had": 7,
+  "kinds": {},
+  "note": "Bechtel's press page and trade press worked. Only one new, dated, in-scope item was confirmed. I left out the TerraPower Natrium, Piketon and Clinch River items because I could not confirm exact dates"
+ },
+ "Bharat Heavy Electricals (BHEL)": {
+  "added": 3,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 4,
+  "had": 1,
+  "kinds": {
+   "press": 3
+  },
+  "note": "Only web-search summaries of trade and financial press worked, and I did not open the NSE filings or BHEL's own site. Other possible wins (Hindalco power project Feb 2026, Ukai 800 MW, NLC Talcher) ha"
+ },
+ "Bilfinger": {
+  "note": "failed: model answer unusable: d UK maintenance and Ennskraftwerke jobs were left out as maintenance or unverified.\\\"}\",\"ttft_ms\":830,\"type\":\"result\",\"duration_ms\":2270"
+ },
+ "Black & Veatch": {
+  "added": 2,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 2,
+  "had": 3,
+  "kinds": {
+   "company": 2
+  },
+  "note": "Business Wire press releases worked. Searches found no filings or tender portals for this unlisted company. Several results were only US Army Corps design IDIQs or municipal services, which I left out"
+ },
+ "Boskalis": {
+  "note": "failed: model answer unusable: ject is unclear. The Boskalis site and the TED portal were not opened directly.\\\"}\\n```\",\"ttft_ms\":896,\"type\":\"result\",\"duration_ms\":2078"
+ },
+ "Burns & McDonnell": {
+  "added": 1,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 1,
+  "had": 0,
+  "kinds": {
+   "company": 1
+  },
+  "note": "Only the company news page (burnsmcd.com) gave a dated in-window item. Other hits were older or undated, and the Abundia FEED page returned 403. Burns & McDonnell is private, so no exchange filings ap"
+ },
  "CIMC Raffles": {
-  "note": "failed: model answer unusable: 0 billion value is a market estimate, and the owner Azule was named in other reports.\\\"\",\"ttft_ms\":919,\"type\":\"result\",\"duration_ms\":5078"
+  "added": 6,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 7,
+  "had": 3,
+  "kinds": {
+   "company": 2,
+   "press": 4
+  },
+  "note": "The company news page, Chinese and English trade press, and owner or press reports worked. No SZSE filing was found, and several items have no disclosed value or exact signing date. The Greater PAJ ow"
  },
  "COSCO Shipping Heavy Industry": {
   "added": 0,
@@ -10,6 +163,15 @@
   "had": 4,
   "kinds": {},
   "note": "Searches in English and Chinese returned nothing dated within 2025-11-21 to 2026-11-21 that names COSCO Shipping Heavy Industry as a contractor. The hits were either older (FPSO conversions up to 2024"
+ },
+ "Chart Industries": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 0,
+  "had": 86,
+  "kinds": {},
+  "note": "Searches found no dated in-window (2025-11-29 to 2026-11-29) Chart project not already listed. The Port Arthur LNG Phase 2 award is dated 2025-10-06, which is outside the window. The Plaquemines items"
  },
  "China Communications Construction (CCCC)": {
   "added": 0,
@@ -44,7 +206,15 @@
   "note": "Trade press and subsidiary news pages worked. A search also showed an Egypt equipment manufacturing base land purchase in Jan 2026, which I did not open or verify. No values were disclosed. I did not "
  },
  "China Petroleum Engineering (CPECC)": {
-  "note": "failed: model answer unusable: he Atavi gas plant) fall outside the window and have no dated source inside it.\\\"}\\n```\",\"ttft_ms\":903,\"type\":\"result\",\"duration_ms\":4673"
+  "added": 2,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 2,
+  "had": 13,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Standard web search and MEED articles worked, though the ADNOC one is paywalled, so its value is not stated. This may overlap the Bab project in your list; I did not check that. I did not open SSE fil"
  },
  "China State Construction (CSCEC)": {
   "added": 2,
@@ -68,8 +238,45 @@
   },
   "note": "Chiyoda's news page and trade press worked; TDnet PDFs and Nikkei were only seen in snippets. Items are limited to what I read. Shell framework (2026-06-29) and Sage Geosystems study (2026-08-26) were"
  },
+ "Consolidated Contractors Company (CCC)": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 1,
+  "had": 1,
+  "kinds": {},
+  "note": "CCC's news page (ccc.net) loaded and showed only the already-known North Field West award plus the Tengiz kickoff. Trade-press searches found only Tengiz as new. The date for the Tengiz item is from a"
+ },
+ "DEME": {
+  "added": 2,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 2,
+  "had": 10,
+  "kinds": {
+   "company": 2
+  },
+  "note": "DEME's news page, Euronext and search results worked. The Ramayapatnam release page returned 403, so that item relies on search-result text, which gave the date, client and value. Only the first page "
+ },
  "Daewoo Engineering & Construction": {
-  "note": "failed: model answer unusable: w. Military and redevelopment awards are out of scope. I did not open DART directly.\\\"}\",\"ttft_ms\":895,\"type\":\"result\",\"duration_ms\":3276"
+  "added": 1,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 1,
+  "had": 5,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Web search and the Seoul Economic Daily article worked. The company news page and DART were not opened. The CBC News page on the Czech Dukovany nuclear talks redirected, so I skipped it and the Czech "
+ },
+ "Dodsal": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 0,
+  "had": 0,
+  "kinds": {},
+  "note": "Web searches found no dated Dodsal project or contract news inside 2025-11-29 to 2026-11-29. The Dodsal MEED articles that surfaced were from 2012 (Gasco pipeline) and 2014 (Sonatrach), so they are ou"
  },
  "Dongfang Electric": {
   "added": 2,
@@ -93,6 +300,35 @@
    "press": 2
   },
   "note": "Korean and English trade press worked, and WebFetch read the Asia Economy, Smart Today and Newsis pages. I did not open the DART filings or the company news page directly, and the values are mostly un"
+ },
+ "El Seif Engineering": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 0,
+  "had": 0,
+  "kinds": {},
+  "note": "Searches found only out-of-scope or out-of-window items: a Qiddiya Speed Park lounge (leisure, Jan 2026), the Aquarabia water theme park handover (leisure) and older awards (Diriyah 2024, NEOM Oxagon "
+ },
+ "Elliott Group": {
+  "added": 0,
+  "checked": "2026-11-29",
+  "dropped": 1,
+  "found": 1,
+  "had": 0,
+  "kinds": {},
+  "note": "Only one in-window item was found, from trade press (country and end owner undisclosed). Other Elliott/EEE awards found (SATORP Amiral, Thailand SAF, Port Arthur LNG) predate the window. The Doosan LN"
+ },
+ "Elsewedy Electric": {
+  "added": 2,
+  "checked": "2026-11-29",
+  "dropped": 0,
+  "found": 2,
+  "had": 1,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Web search and page fetches worked for Egyptian and Arabic press and for Zawya. Elsewedy's own news page and the EGX filings were not opened directly. A Kuwait 400 kV cable contract from Jan 2026 for "
  },
  "GS Engineering & Construction": {
   "added": 2,
