@@ -1,5 +1,10 @@
 # v3 extraction on Actions (write)
 
+## 2026-11-29 22:39 UTC - write, model claude-haiku-5-5, rows 1
+{'full': 1, 'differ': 1}
+
+- Leipzig University AI Data Center (10256) | server None / haiku full | differs: capacity [ | 1.4 MW IT, expandable to 4.4 MW], value [ | EUR 53 million], financiers [[] | ["Dedicated fund for structural development in Saxony's lignite regions"]]
+
 ## 2026-11-29 16:56 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
