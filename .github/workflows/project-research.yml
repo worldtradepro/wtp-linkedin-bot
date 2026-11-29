@@ -13,6 +13,11 @@ on:
   push:
     paths: ['radar/project_research_run_now.txt']
   workflow_dispatch:
+    inputs:
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
 
 permissions:
   contents: read
@@ -25,6 +30,8 @@ concurrency:
 jobs:
   run:
     if: ${{ vars.PROJECT_RESEARCH_PAUSED != 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked || steps.probe2.outputs.blocked }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -36,6 +43,21 @@ jobs:
       RS_MINUTES: ${{ vars.RS_MINUTES || '240' }}
       RS_MAX: ${{ vars.RS_MAX || '400' }}
     steps:
+      # 2026-11-28/29 (owner): the host firewall (Imunify360) refuses some GitHub runner addresses for the whole run. Ask the site
+      # one public question first; when this runner is refused, stop here and let the retry job start a new runner at once.
+      - name: Is this runner let through by the site?
+        id: probe
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -63,3 +85,38 @@ jobs:
           left="$(python radar/project_research.py --count | tail -1)"
           echo "waiting: $left"
           if [ "$left" != "0" ]; then gh workflow run project-research.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"; fi
+      # the firewall sometimes turns on a runner in the middle of a run: ask again after a failure
+      - name: Did the site start refusing this runner?
+        id: probe2
+        if: ${{ failure() && steps.probe.outputs.blocked != 'true' }}
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site began refusing this runner during the run. The retry job starts a new runner."
+
+  # 2026-11-29 (owner): the host firewall refuses some GitHub runner addresses; waiting does not help, a new runner does.
+  # When the site refused this runner: start a new runner at once, up to 5 runners in a row. Other failures are not retried here.
+  retry:
+    needs: run
+    if: ${{ failure() && needs.run.outputs.blocked == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          case "$ATTEMPT" in
+            1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+            *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+          esac
+          gh workflow run project-research.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT

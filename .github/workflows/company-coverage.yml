@@ -10,6 +10,10 @@ on:
     - cron: '30 3 * * 6'    # Saturdays 03:30 UTC
   workflow_dispatch:
     inputs:
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
       write:
         description: 'Write to the site (true) or dry run (false)'
         required: false
@@ -29,6 +33,8 @@ concurrency:
 jobs:
   run:
     if: ${{ vars.COMPANY_COVERAGE_PAUSED != 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
@@ -37,6 +43,21 @@ jobs:
       WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
       COV_MODEL: ${{ vars.COV_MODEL || 'claude-sonnet-5-5' }}
     steps:
+      # 2026-11-28/29 (owner): the host firewall (Imunify360) refuses some GitHub runner addresses for the whole run. Ask the site
+      # one public question first; when this runner is refused, stop here and let the retry job start a new runner at once.
+      - name: Is this runner let through by the site?
+        id: probe
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -63,3 +84,34 @@ jobs:
           git config user.email "wtp-bot@users.noreply.github.com"
           git add state/company_coverage.json state/company_coverage_report.md 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "company coverage report" && (git push || (git pull --rebase && git push)) || echo "report not pushed (busy repo)")
+
+  # 2026-11-29 (owner): the host firewall refuses some GitHub runner addresses; waiting does not help, a new runner does.
+  # When the site refused this runner: start a new runner at once, up to 5 runners in a row. Other failures are not retried here.
+  retry:
+    needs: run
+    if: ${{ failure() && needs.run.outputs.blocked == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          EVENT: ${{ github.event_name }}
+          IN_WRITE: ${{ github.event.inputs.write }}
+          IN_ONLY: ${{ github.event.inputs.only }}
+          VAR_WRITE: ${{ vars.COMPANY_COVERAGE_WRITE || 'false' }}
+        run: |
+          case "$ATTEMPT" in
+            1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+            *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+          esac
+          W="$VAR_WRITE"; O=""
+          if [ "$EVENT" = "workflow_dispatch" ]; then W="${IN_WRITE:-false}"; O="$IN_ONLY"; fi
+          if [ "$EVENT" = "push" ]; then
+            F="$(curl -s -m 30 "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/radar/company_coverage_run_now.txt" | sed 's/[[:space:]]*$//')"
+            W="$(echo "$F" | sed -n 's/^write=//p' | head -1)"; O="$(echo "$F" | sed -n 's/^only=//p' | head -1)"
+          fi
+          [ "$W" = "true" ] || W=false
+          gh workflow run company-coverage.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT -f write="$W" -f only="$O"
