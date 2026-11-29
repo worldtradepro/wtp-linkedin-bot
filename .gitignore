@@ -12,3 +12,6 @@ radar/server/data/
 radar/server/logs/
 state/radar_articles/articles_*.json
 state/radar_articles/opportunities_*.json
+
+# Buyer Briefing: the week's raw records and drafts stay out of the public repo
+brief/out/

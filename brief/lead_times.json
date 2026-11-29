@@ -1,0 +1,11 @@
+{
+ "_note": "Delivery times quoted in public by analysts and makers. Kept by hand: add a row or change a figure only with its date and source. The Briefing prints the table as it is.",
+ "checked": "2026-11-29",
+ "rows": [
+  {"item": "Large gas turbines", "time": "about 6 years", "date": "April 2026", "source": "Wood Mackenzie", "url": "https://www.woodmac.com/press-releases/gas-turbine-prices-soar-195-as-market-faces-supply-demand-crisis"},
+  {"item": "Generator step-up transformers", "time": "143 to 144 weeks", "date": "Q2 2025", "source": "Wood Mackenzie, reported by POWER", "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/"},
+  {"item": "Power transformers", "time": "128 weeks", "date": "Q2 2025", "source": "Wood Mackenzie, reported by POWER", "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/"},
+  {"item": "Large generators", "time": "about 110 weeks", "date": "June 2026", "source": "Linesight", "url": "https://insights.linesight.com/cmi-2026-june/industry-trends-and-supply-chain-dynamics-2026-americas/supply-chain"},
+  {"item": "High-voltage switchgear", "time": "44 weeks", "date": "Q2 2025", "source": "Wood Mackenzie, reported by POWER", "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/"}
+ ]
+}
