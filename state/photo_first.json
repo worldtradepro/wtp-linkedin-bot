@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-30",
-      "search": "brave",
-      "checked": 10,
-      "photos": 0,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Bonaparte CCS",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "Bangladesh Underground Metro Rail Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 3,
-          "project": "Hydrogen Reformers for Fertilizer Complex",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 4,
-          "project": "LNG Supply Agreement",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 5,
-          "project": "Floating Liquefaction Project",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 6,
-          "project": "Wind Power Projects Approval",
-          "result": "no official page found"
-        },
-        {
-          "rank": 7,
-          "project": "Gigawatt-scale Data Center Project",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 8,
-          "project": "Power Generation Order for AI Computing",
-          "result": "no official page found"
-        },
-        {
-          "rank": 9,
-          "project": "Battery Procurement",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 10,
-          "project": "Renewable Energy and Storage Plant Tender",
-          "result": "no official page found"
-        }
-      ],
-      "kept": [
-        "infra-1: Bonaparte CCS (fact card)",
-        "infra-2: Bangladesh Underground Metro Rail Project (fact card)"
-      ]
-    },
-    {
       "date": "2026-10-31",
       "search": "brave",
       "checked": 10,
@@ -3586,6 +3524,172 @@
         "infra-2: Railway construction – Track superstructure of AV/AC line and interconnections – track lot (photo)",
         "infra-3: Helios Gua Musang Solar Supply MoU (photo)",
         "infra-4: Roofsol Battery Energy Storage Development (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "market": "ships",
+      "deepKind": "ranking",
+      "search": "brave",
+      "checked": 4,
+      "photos": 2,
+      "deep": 1,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Ethiopia – AMEA Power Aysha One Wind Project",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 2,
+          "project": "Ramayapatnam Greenfield Refinery and Petrochemical Complex",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "India Maritime Package Vessel Pipeline",
+          "result": "photo: stock photo (natural gas plant)"
+        },
+        {
+          "rank": 4,
+          "project": "IJmuiden Ver Gamma-A and Gamma-B Offshore Wind Sites",
+          "result": "deep card (value found in source; capacity found; owner found)"
+        },
+        {
+          "rank": 5,
+          "project": "IPTO Dodecanese and North Aegean Interconnections",
+          "result": "not checked"
+        },
+        {
+          "rank": 6,
+          "project": "Gazprom Compressor-Station Power Conversion Pilot",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "BarMar Subsea Hydrogen Pipeline",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Leipzig University AI Data Center",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Stabilization of Rock slopes to prevent geomorphic hazards at kadana Dam.",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Kadana - Test Bore hole Between First Row Grouting and Second Row Grouting in Left & Right NOF Sections at Kadana Dam.",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Design and Construction of Cofferdam on downstream of Kadana Dam, also carrying out necessary dewatering and concrete work",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Construction of Dadure Small Scale Irrigation Project for Teticha Woreda at Sororo and Hangae Kebele",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Drilling of exploratory holes through masonry and Earthen Dam of kadana dam for collecting 150 mm Dia & 54 mm Dia Cores/Borehole /Videography /Requiered Testing at Kadana Dam site,Ta.Kadana Dist.Mahisagar",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Seamec III Diving Support Vessel Charter, India",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Navibulgar Handymax Bulker Newbuild Order",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "EDT Offshore Energy Subsea Construction Vessel Newbuild",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Construction of Irrigation System Modriča / Miloševac",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Electricity power line construction – Linear construction works",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Sloanea gas field and FLNG development",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "UPPCL 125 MW / 500 MWh BESS Tariff",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Transformers – Shunt Reactors",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Lagoon sediment placement along Malamocco-Marghera Canal – 1st stage works (concession contract)",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Distribution transformers – Supply of 22 kV distribution transformers",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Works on Farive irrigated perimeter, Imahasoa Est Rural Commune, Betroka District, Anosy Region",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Western Downs Digital Park",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "EdgeConneX Pickaway County Gas-Fired Power Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Marine patrol vessels – technical consultation on tender for vessel for Faroe Islands",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Noko Solar Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Capacity Investment Scheme Tender 12",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Xeldom-Narendra 400 kV Transmission Line",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Ethiopia – AMEA Power Aysha One Wind Project (photo)",
+        "infra-2: India Maritime Package Vessel Pipeline (photo)",
+        "infra-3: IJmuiden Ver Gamma-A and Gamma-B Offshore Wind Sites (deep card + photo)"
       ]
     }
   ]
