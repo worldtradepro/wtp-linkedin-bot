@@ -297,3 +297,24 @@ Total sources: 238
 
   Media/Oman/Oman Observer                                https://www.omanobserver.om  → https://www.omanobserver.om/rssFeed/1
   Media/Oman/Times of Oman                                https://timesofoman.com  → https://timesofoman.com/feed
+  Media/Australia/RenewEconomy                            https://reneweconomy.com.au  → https://reneweconomy.com.au/feed/
+  Media/Australia/pv magazine Australia                   https://www.pv-magazine-australia.com  → https://www.pv-magazine-australia.com/feed/
+  Media/Australia/Mining.com.au                           https://www.mining.com.au  → https://www.mining.com.au/feed/
+  Media/Australia/Small Caps                              https://smallcaps.com.au  → https://smallcaps.com.au/feed/
+  Media/Australia/ESD News                                https://www.esdnews.com.au  → https://www.esdnews.com.au/feed/
+  Media/Australia/Australian Mining Review                https://www.australianminingreview.com.au  → https://www.australianminingreview.com.au/feed/
+  Media/Australia/The West Australian Mining              https://thewest.com.au/business/mining  → https://thewest.com.au/business/mining/rss
+  Media/NewZealand/Infrastructure News NZ                  https://infrastructurenews.co.nz  → https://infrastructurenews.co.nz/feed/
+  Media/PNG_Pacific/Business Advantage PNG                  https://www.businessadvantagepng.com  → https://www.businessadvantagepng.com/feed/
+  Media/PNG_Pacific/Islands Business                        https://islandsbusiness.com  → https://islandsbusiness.com/feed/
+  Media/PNG_Pacific/FBC News Fiji                           https://www.fbcnews.com.fj  → https://www.fbcnews.com.fj/feed/
+  Media/Pakistan/Express Tribune Business                https://tribune.com.pk  → https://tribune.com.pk/feed/business
+  Media/Pakistan/The News Business                       https://www.thenews.com.pk  → https://www.thenews.com.pk/rss/1/10
+  Media/Pakistan/Energy Update                           https://www.energyupdate.com.pk  → https://www.energyupdate.com.pk/feed/
+  Media/Bangladesh/The Business Standard BD                https://www.tbsnews.net  → https://www.tbsnews.net/economy/rss.xml
+  Media/Bangladesh/The Daily Star Business                 https://www.thedailystar.net  → https://www.thedailystar.net/business/rss.xml
+  Media/Bangladesh/Energy Bangla                           https://energybangla.com  → https://energybangla.com/feed/
+  Media/SriLanka/Lanka Business Online                   https://www.lankabusinessonline.com  → https://www.lankabusinessonline.com/feed/
+  Media/Nepal/Nepal News English                      https://english.nepalnews.com  → https://english.nepalnews.com/feed/
+  Media/Bhutan/The Bhutanese                           https://thebhutanese.bt  → https://thebhutanese.bt/feed/
+  Media/Maldives/Corporate Maldives                      https://corporatemaldives.com  → https://corporatemaldives.com/feed/

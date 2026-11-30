@@ -388,3 +388,49 @@ Traditional|Country_Owners|PetroVietnam and EVN|https://www.pvn.vn|5|google_news
 Traditional|Country_Owners|BOTAS|https://www.botas.gov.tr|5|google_news|BOTAS OR BOTAŞ OR "Turkish Petroleum" OR TPAO when:2d
 Traditional|Country_Owners|Pakistan energy owners|https://www.ogdcl.com|5|google_news|OGDCL OR WAPDA OR "Pakistan Petroleum" OR "Sui Northern" OR "Reko Diq" when:2d
 Traditional|Country_Owners|Petroperu and Peru agencies|https://www.petroperu.com.pe|5|google_news|Petroperu OR ProInversion OR "Peru LNG" when:2d
+# -- Oceania + South Asia (not India) 2026-11-30: thin coverage there (mining, power); India already covered.
+#    Local feeds fetched directly only when robots.txt allows us, no TDM reservation and AI crawlers are not blocked
+#    (left out for that reason: RNZ, NZ Herald, Stuff, Newsroom, Business Recorder, Dawn, Rising Nepal, Island).
+#    Everything else via Google News (7th field = raw query).
+Media|Australia|RenewEconomy|https://reneweconomy.com.au|3
+Media|Australia|pv magazine Australia|https://www.pv-magazine-australia.com|3
+Media|Australia|Mining.com.au|https://www.mining.com.au|3
+Media|Australia|Small Caps|https://smallcaps.com.au|3
+Media|Australia|ESD News|https://www.esdnews.com.au|3
+Media|Australia|Australian Mining Review|https://www.australianminingreview.com.au|3
+Media|Australia|The West Australian Mining|https://thewest.com.au/business/mining|3
+Media|NewZealand|Infrastructure News NZ|https://infrastructurenews.co.nz|3
+Media|PNG_Pacific|Business Advantage PNG|https://www.businessadvantagepng.com|3
+Media|PNG_Pacific|Islands Business|https://islandsbusiness.com|3
+Media|PNG_Pacific|FBC News Fiji|https://www.fbcnews.com.fj|3
+Media|Pakistan|Express Tribune Business|https://tribune.com.pk|3
+Media|Pakistan|The News Business|https://www.thenews.com.pk|3
+Media|Pakistan|Energy Update|https://www.energyupdate.com.pk|3
+Media|Bangladesh|The Business Standard BD|https://www.tbsnews.net|3
+Media|Bangladesh|The Daily Star Business|https://www.thedailystar.net|3
+Media|Bangladesh|Energy Bangla|https://energybangla.com|3
+Media|SriLanka|Lanka Business Online|https://www.lankabusinessonline.com|3
+Media|Nepal|Nepal News English|https://english.nepalnews.com|3
+Media|Bhutan|The Bhutanese|https://thebhutanese.bt|3
+Media|Maldives|Corporate Maldives|https://corporatemaldives.com|3
+Media|Australia_Search|Australia mining contracts (search)|https://news.google.com|3|google_news|Australia mining contract when:2d
+Media|Australia_Search|Australia lithium projects (search)|https://news.google.com|3|google_news|Australia lithium project when:2d
+Media|Australia_Search|Australia gold projects (search)|https://news.google.com|3|google_news|Australia gold project construction when:2d
+Media|Australia_Search|Australia mine approvals (search)|https://news.google.com|3|google_news|Australia mine approval when:2d
+Media|Australia_Search|Australia solar contracts (search)|https://news.google.com|3|google_news|Australia solar farm contract when:2d
+Media|Australia_Search|Australia battery storage (search)|https://news.google.com|3|google_news|Australia battery energy storage when:2d
+Media|Australia_Search|Australia wind approvals (search)|https://news.google.com|3|google_news|Australia wind farm approval when:2d
+Media|Australia_Search|Australia investment decisions (search)|https://news.google.com|3|google_news|Australia "final investment decision" when:2d
+Traditional|Australia_Owners|Australian miners (BHP Rio Fortescue)|https://www.bhp.com|5|google_news|(BHP OR "Rio Tinto" OR Fortescue OR "Mineral Resources" OR South32 OR Lynas) (Australia OR Pilbara) (project OR contract OR mine OR approval) when:2d
+Traditional|Australia_Owners|Australian grid and gas owners|https://www.transgrid.com.au|5|google_news|Transgrid OR Powerlink OR "Snowy Hydro" OR ElectraNet OR VicGrid OR "Woodside Energy" OR "Santos Barossa" when:2d
+Media|NewZealand_Search|New Zealand mine fast-track (search)|https://news.google.com|3|google_news|"New Zealand" mine fast-track when:2d
+Traditional|NewZealand_Owners|New Zealand power owners|https://www.transpower.co.nz|5|google_news|Transpower OR "Meridian Energy" OR "Contact Energy" OR "Mercury NZ" OR "Genesis Energy" when:2d
+Media|PNG_Pacific_Search|Papua New Guinea mining (search)|https://news.google.com|3|google_news|"Papua New Guinea" mine when:2d
+Media|PNG_Pacific_Search|Papua New Guinea LNG (search)|https://news.google.com|3|google_news|"Papua New Guinea" LNG when:2d
+Traditional|PNG_Owners|PNG resource projects|https://www.kumulpetroleum.com|5|google_news|"Papua LNG" OR "PNG LNG" OR "Wafi-Golpu" OR "Ok Tedi" OR "Porgera" OR "PNG Power" when:2d
+Media|PNG_Pacific_Search|Pacific and Timor projects (search)|https://news.google.com|3|google_news|(Fiji OR "Solomon Islands" OR Vanuatu OR Samoa OR "New Caledonia" OR "Timor-Leste") (mine OR power OR solar OR hydro OR port OR LNG) (project OR contract) when:2d
+Media|SouthAsia_Search|Bangladesh power plants (search)|https://news.google.com|3|google_news|Bangladesh power plant when:2d
+Traditional|Bangladesh_Owners|Bangladesh energy owners|https://www.petrobangla.org.bd|5|google_news|Petrobangla OR BPDB OR "Power Grid Bangladesh" OR "Bangladesh Power Development Board" OR "Chattogram Port Authority" when:2d
+Media|SouthAsia_Search|Sri Lanka power plants (search)|https://news.google.com|3|google_news|"Sri Lanka" power plant when:2d
+Media|SouthAsia_Search|Nepal and Bhutan power projects (search)|https://news.google.com|3|google_news|(Nepal OR Bhutan) (hydropower OR hydroelectric OR transmission OR "solar plant") (project OR contract OR agreement OR investment) when:2d
+Media|SouthAsia_Search|Maldives energy and port projects (search)|https://news.google.com|3|google_news|Maldives (solar OR power OR port OR harbour OR fuel) (project OR contract OR tender) when:2d
