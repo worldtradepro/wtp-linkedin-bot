@@ -237,12 +237,79 @@ def checked(pj, qs, a):
     print(f"   answers: {len(ans)} given, {n['ok']} confirmed, {n['quiet']} shown without alert, {n['wrong']} dropped", flush=True)
     return out
 
+EVENTS = """A sales person follows ONE capital project. They get a phone message ONLY when something HAPPENED. Today is {today}.
+
+THE PROJECT: {project}
+
+WHAT WE KNEW BEFORE (background, not news):
+{brief}
+
+EVENTS WE ALREADY SENT THEM (never send these again, in any wording):
+{told}
+
+Search the web NOW for what happened on this project from {since} to today: the owner's and partners' own pages and filings first,
+then trade and local press in the local language. Look on purpose for: a final investment decision; a contract signed or
+awarded (FEED, EPC, vessel, yard, main equipment); a tender opened or bids in; financing signed; an owner or share change; a
+permit or government approval; a delay, hold or cancellation; a new official date for any of these (for example "signing set
+for Monday").
+
+An event is something that was done or officially announced on a date inside that window. NOT events: a new article that
+repeats known facts; background (who owns what, how it is contracted, a target date already known); "not yet" or "no news";
+comment, forecasts, interviews with nothing new. Most days the right answer is an empty list.
+
+One entry per happening, however many articles report it. Open the source page and make sure it is about THIS project.
+headline: what happened, as a plain fact of at most 90 characters, the main fact first, no source name, no project name, no
+"reported that". Good: "FID signed: US$50.75bn, two FLNG units, first gas 2030". Bad: "Offshore Energy reported in Aug that...".
+detail: one or two short sentences with what a sales person needs next (who won what, what comes next and when).
+Every fact in headline and detail must be stated on that one source page. Leave out anything it does not state, and leave out
+rumours and unconfirmed reports.
+Never name individual people.
+
+Reply with JSON only:
+{"events": [{"date": "YYYY-MM-DD the thing happened or was announced", "kind": "fid | award | tender | financing | ownership | permit | schedule | hold | cancel | other",
+             "headline": "", "detail": "", "source": "https://... the one page that states it, the owner's own if there is one"}]}
+"""
+
+
+def events(pj, brief, since, told):
+    """What happened since the last check: the only thing a follower is alerted about (2026-11-30)."""
+    global ask_extra
+    ask_extra = ''
+    b = {k: (brief or {}).get(k) for k in ('summary', 'status', 'stage', 'timeline', 'next_steps')}
+    v = ask(EVENTS.replace('{today}', datetime.date.today().isoformat()).replace('{since}', since).replace('{project}', json.dumps(pj, ensure_ascii=False))
+            .replace('{brief}', json.dumps(b, ensure_ascii=False))
+            .replace('{told}', chr(10).join(json.dumps(x, ensure_ascii=False) for x in told) or '(none)'), 25)
+    if v is None:
+        return None
+    ev = [x for x in (v.get('events') or []) if isinstance(x, dict) and str(x.get('headline') or '').strip()
+          and str(x.get('source') or '').startswith('http') and since <= str(x.get('date') or '')[:10] <= datetime.date.today().isoformat()]
+    if not ev:
+        print('   events: none', flush=True)
+        return []
+    # the same check as for answers: only an event its source states is sent
+    qs = [{'key': f'e{i}', 'q': 'What happened on the project?'} for i in range(len(ev))]
+    a = [{'key': f'e{i}', 'answer': f"{x['headline']}. {x.get('detail') or ''} (happened or announced {x['date']})", 'source': x['source'], 'date': x['date']} for i, x in enumerate(ev)]
+    ok = {x['key']: x for x in checked(pj, qs, {'questions': a}) if not x.get('quiet')}
+    return [dict(x, source=ok[f'e{i}']['source']) for i, x in enumerate(ev) if f'e{i}' in ok]
+
+
 def one(r):
     pj = r.get('project') or {}
     today = datetime.date.today().isoformat()
     qs = r.get('questions') or []
     qblock = QUESTIONS.replace('{questions}', chr(10).join(json.dumps(x, ensure_ascii=False) for x in qs)) if qs else ''
     global ask_extra
+    since = r.get('since') or (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+    # the afternoon check of a followed project: events only, the brief itself stays as it is (cheap)
+    if r.get('light') and r.get('previous'):
+        ev = events(pj, r['previous'], since, r.get('told') or [])
+        if ev is None:
+            print(f"#{r['id']} project {pj.get('id')} -> not done, stays queued", flush=True)
+            return None
+        a = dict(r['previous'], questions=[], events=ev)
+        res = pb.site('POST', 'rs-apply', body={'research_id': int(r['id']), 'ok': True, 'report': a})
+        print(f"#{r['id']} project {pj.get('id')} -> {res}", flush=True)
+        return True
     # the ten standard questions go into every brief; followers' open questions get a pass of their own afterwards (answers())
     ask_extra = STD.replace('{std}', chr(10).join(json.dumps(x, ensure_ascii=False) for x in r.get('std') or [])) if r.get('std') else ''
     if r.get('previous'):   # an update: a member's redo, new reports, or the daily web check of a followed project
@@ -259,6 +326,9 @@ def one(r):
     ok = bool(a.get('summary') and a.get('sources'))
     if ok:
         a['questions'] = checked(pj, qs, {'questions': answers(pj, a, qs)}) if qs else []
+        a.pop('events', None)   # never carried over from an earlier brief
+        if r.get('follow'):   # a followed project: what happened since the last check
+            a['events'] = events(pj, r.get('previous') or a, since, r.get('told') or []) or []
     res = pb.site('POST', 'rs-apply', body={'research_id': int(r['id']), 'ok': ok, 'report': a if ok else {}})
     print(f"#{r['id']} project {pj.get('id')} -> {res}", flush=True)   # ids and status only: the repository log is public
     return ok
