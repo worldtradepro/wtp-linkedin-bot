@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "edition": "weekly",
+  "skip": false,
+  "subject": "US$836m award: Tashan Phase III 2x1000 MW coal-fired power…",
+  "preview": "206 new projects in 69 countries · 49 tenders · 122 awards · 189 trade-flow signals, 16 critical",
+  "counts": {
+    "epc": 206,
+    "tenders": 49,
+    "awards": 122,
+    "flow": 189,
+    "critical": 16,
+    "calls": 9,
+    "calendar": 2,
+    "notes": true,
+    "sectors": [
+      "energy:59",
+      "power:78",
+      "metals:12",
+      "agri:11",
+      "chem:4",
+      "infra:4",
+      "shipping:38"
+    ]
+  }
+}
