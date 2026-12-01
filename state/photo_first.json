@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-31",
-      "search": "brave",
-      "checked": 10,
-      "photos": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Gas Power and Battery Storage Buildout",
-          "result": "photo: official photo (owner: Alliant Energy's Interstate Power, alliantenergy.com)"
-        },
-        {
-          "rank": 2,
-          "project": "Galaxy AI Data Center Campus",
-          "result": "official page envision-group.com: no share picture"
-        },
-        {
-          "rank": 3,
-          "project": "Hydrogen Reformers for Fertilizer Complex",
-          "result": "official page tecnicasreunidas.es: no share picture"
-        },
-        {
-          "rank": 4,
-          "project": "AI Data Centre Project in Oman",
-          "result": "no official page found"
-        },
-        {
-          "rank": 5,
-          "project": "Solar Power Procurement",
-          "result": "no official page found"
-        },
-        {
-          "rank": 6,
-          "project": "LNG Supply Agreement",
-          "result": "official photo search: 10 results"
-        },
-        {
-          "rank": 7,
-          "project": "Floating Liquefaction Project",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 8,
-          "project": "Wind Power Projects Approval",
-          "result": "no official page found"
-        },
-        {
-          "rank": 9,
-          "project": "Acquisition of Former LyondellBasell Houston Refinery",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 10,
-          "project": "Maersk Megamax Order",
-          "result": "no official page found"
-        }
-      ],
-      "kept": [
-        "infra-1: Gas Power and Battery Storage Buildout (photo)",
-        "infra-2: Galaxy AI Data Center Campus (fact card)"
-      ]
-    },
-    {
       "date": "2026-11-01",
       "search": "brave",
       "checked": 10,
@@ -3690,6 +3628,173 @@
         "infra-1: Ethiopia – AMEA Power Aysha One Wind Project (photo)",
         "infra-2: India Maritime Package Vessel Pipeline (photo)",
         "infra-3: IJmuiden Ver Gamma-A and Gamma-B Offshore Wind Sites (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "market": "",
+      "deepKind": "ranking",
+      "search": "brave",
+      "checked": 5,
+      "photos": 3,
+      "deep": 1,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Core Scientific Data Center Financing",
+          "result": "photo: news photo (datacenterdynamics, datacenterdynamics.com)"
+        },
+        {
+          "rank": 2,
+          "project": "Lotus Creek Wind Farm",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 3,
+          "project": "Capital Tankers 14-Vessel Newbuild Acquisition",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "El-Menea–Tamanrasset Railway Southern Segment",
+          "result": "deep card (value found in source; capacity found; owner found)"
+        },
+        {
+          "rank": 5,
+          "project": "Unnamed Power Plant Construction Contract",
+          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
+        },
+        {
+          "rank": 6,
+          "project": "Supply and installation of 150 kV HVAC submarine and land links, Phlegraean area (Ischia interconnections)",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "Electricity power line construction works – ENEDIS PFA de Lyon climatic hazards contracts 2027-2032",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Korotoa Solar",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Distribution Network Upgrading Works for Blantyre Water Board in Kabula and Soche Zones",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "AQUA MONTIS – Torrent regulation in mountain basins, Kalampaka Forest Office and Thessaly Y.D. (EL08)",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "800VDC AI Data Center Power Distribution",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "NYK 37,000 dwt Methanol Dual-Fuel Carrier Newbuild",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Bihar Government Buildings Rooftop Solar",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Balder Phase VI",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Orca Project FPSO Gato do Mato",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Kenya Thermal IPP Fuel Supply Tender",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "New South Wales Wind and Solar Tender",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Yang Ming 24,000 TEU LNG Dual-Fuel Containership Programme",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "OS ELITE-600 and OS ELITE-800 Standardised FPSO Hulls",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Kangankunde Rare Earths Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Offshore services – Nautilus Interconnector – Marine Seabed Surveys",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Stabilization of Rock slopes to prevent geomorphic hazards at kadana Dam.",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Kadana - Test Bore hole Between First Row Grouting and Second Row Grouting in Left & Right NOF Sections at Kadana Dam.",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Design and Construction of Cofferdam on downstream of Kadana Dam, also carrying out necessary dewatering and concrete work",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Construction of Dadure Small Scale Irrigation Project for Teticha Woreda at Sororo and Hangae Kebele",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Drilling of exploratory holes through masonry and Earthen Dam of kadana dam for collecting 150 mm Dia & 54 mm Dia Cores/Borehole /Videography /Requiered Testing at Kadana Dam site,Ta.Kadana Dist.Mahisagar",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Changchun–Shijiazhuang gas pipeline and Panjin–Chifeng connecting line, 13 pipeline works, general construction contract (section 4)",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Ramayapatnam Greenfield Refinery and Petrochemical Complex",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "IPTO Dodecanese and North Aegean Interconnections",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Sloanea gas field and FLNG development",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Core Scientific Data Center Financing (photo)",
+        "infra-2: Lotus Creek Wind Farm (photo)",
+        "infra-3: El-Menea–Tamanrasset Railway Southern Segment (deep card + photo)",
+        "infra-4: Unnamed Power Plant Construction Contract (photo)"
       ]
     }
   ]

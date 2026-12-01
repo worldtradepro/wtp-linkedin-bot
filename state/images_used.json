@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-31",
-      "id": "infra-1",
-      "url": "http://www.alliantenergy.com/-/media/alliant/images/alliantenergynews/wood-co-bess--web.jpg",
-      "hash": "55882ed6d3de6043ca93d46502897544626d084c"
-    },
-    {
       "date": "2026-11-04",
       "id": "infra-2",
       "url": "https://www.drax.com/wp-content/uploads/2025/12/AdobeStock_1107050519-1920x1080.jpeg",
@@ -323,6 +317,24 @@
       "id": "infra-2",
       "url": "https://images.unsplash.com/photo-1750074905166-4d139944b868",
       "hash": "0979022660f0bfe7f76bc739702a968ceb5c77f4"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-1",
+      "url": "https://media.datacenterdynamics.com/media/images/core_scientific.2e16d0ba.fill-1200x630.png",
+      "hash": "5d2f888f9d620466f5f48bbdf083f3e180a08c5a"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1616596091194-eaec099773e4",
+      "hash": "e3ed2f9b15967c94eaa2d31204a3785dabec0aaa"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-4",
+      "url": "https://constructionreviewonline.com/wp-content/uploads/2026/11/images-2026-11-30T135210.341.jpg",
+      "hash": "67d61147cc39273d79f0768295ef910249c2c047"
     }
   ]
 }
