@@ -368,13 +368,13 @@
       "at": "2026-11-29T12:07:57.599Z",
       "dueAt": "2026-11-30T13:00:00.000Z"
     },
-    "ts_ordered_early": {
+    "term01_cif": {
       "postId": "6b0d80603c659e6be2aca53f",
       "mode": "schedule",
       "at": "2026-11-30T13:55:44.753Z",
       "dueAt": "2026-12-01T13:00:00.000Z"
     },
-    "term01_cif": {
+    "term02_ce": {
       "postId": "6b0e7148d9c179bf3560ae1b",
       "mode": "schedule",
       "at": "2026-12-01T07:03:36.357Z",
