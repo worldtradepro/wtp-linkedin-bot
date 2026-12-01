@@ -335,6 +335,30 @@
       "id": "infra-4",
       "url": "https://constructionreviewonline.com/wp-content/uploads/2026/11/images-2026-11-30T135210.341.jpg",
       "hash": "67d61147cc39273d79f0768295ef910249c2c047"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1702136502735-5a3bd3597fe7",
+      "hash": "6057b7384e807fdb1edc25750bf89ba7918bfd48"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1768839722298-0491a671634d",
+      "hash": "547d1632f1b087f9748c7ccce4511aabab3db7fd"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1705313378501-cb6a5413bdcf",
+      "hash": "5726a6a96a4dc5a9e9c1bb7926a3da9352ea1579"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "infra-4",
+      "url": "https://reneweconomy.com.au/wp-content/uploads/2025/12/golden-plains-wind-.jpg",
+      "hash": "3304c0ed1af7121e16eade441f4a769a1a1d43c1"
     }
   ]
 }
