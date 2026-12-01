@@ -1,5 +1,37 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-01 06:51 UTC - write, model claude-haiku-5-5, rows 31
+{'page unreadable': 3, 'full': 27, 'differ': 28, 'limited': 1}
+
+- Korotoa Solar (10440) | server None / haiku full | differs: owner [Beximco | Beximco Group], capacity [ | 30 MW]
+- Kangankunde Rare Earths Project (10439) | server None / haiku full | differs: capacity [ | 20,000 tpa target]
+- BarMar Subsea Hydrogen Pipeline (10429) | server None / haiku full | differs: capacity [ | up to 2 million tons of green hydrogen per year], event_type [Study/FEED | Award], contractors [['John Wood Group PLC'] | ['Wood (John Wood Group PLC)']]
+- Noko Solar Project (10428) | server None / haiku full | differs: owner [Lyra Energy (Scatec and STANLIB JV) | Lyra Energy]
+- 800VDC AI Data Center Power Distribution (10424) | server None / haiku full | differs: owner [SK ecoplant and Hyosung Heavy Industries | SK ecoplant]
+- Core Scientific Data Center Financing (10423) | server None / haiku full | differs: value [USD 1 billion | USD 1.125 billion]
+- Donghae Data Center Campus (10422) | server None / haiku full | differs: owner [ | GS Group]
+- El-Menea–Tamanrasset Railway Southern Segment (10421) | server None / haiku full | differs: owner [ | ANESRIF], capacity [ | 341 km], contractors [['Chinese contractors (unnamed)'] | ['Chinese contractors']], financiers [[] | ['Algerian State Budget']]
+- EDT Offshore Subsea Construction Vessel Newbuild (10411) | server None / haiku full | differs: contractors [['ZPMC'] | ['ZPMC', 'Skipsteknisk', 'Schulte Marine Concept']]
+- NYK Methanol Dual-Fuel Carrier Time Charter (10410) | server None / haiku full | differs: capacity [ | 37,000 tons], event_type [Award | Other], contractors [[] | ['HD Hyundai Heavy Industries Co., Ltd.']]
+- Capital Tankers 14-Vessel Newbuild Acquisition (10408) | server None / haiku full | differs: capacity [14 newbuildings | 14 newbuild tankers (11 VLCCs, three suezmaxes)], contractors [[] | ['Hengli Shipbuilding', 'HD Hyundai Samho', 'Daehan Shipbuilding']]
+- OS ELITE-600 and OS ELITE-800 Standardised FPSO Hulls (10406) | server None / haiku full | differs: capacity [ | OS ELITE-800: 600,000 to 1m barrels storage], event_type [Other | Award]
+- Yang Ming 24,000 TEU LNG Dual-Fuel Containership Programme (10405) | server None / haiku full | differs: capacity [144,000 teu | six 24,000 teu LNG dual-fuel containerships (144,000 teu total)], value [ | USD 1.4 billion], event_type [Other | Tender]
+- Capacity Investment Scheme Tender 12 (10401) | server None / haiku full | differs: 
+- Lotus Creek Wind Farm (10399) | server None / haiku full | differs: 
+- Mt Fyans Wind Farm (10398) | server None / haiku full | differs: capacity [ | up to 400MW, up to 81 turbines]
+- Queensland Wind Farm Divestment (10397) | server None / haiku limited | differs: owner [Queensland state-owned generators | ], value [1.3 billion | ], event_type [Acquisition/Sale | ]
+- New South Wales Wind and Solar Tender (10396) | server None / haiku full | differs: capacity [ | 2.5 GW]
+- Unnamed Wind Farm (EPBC Approval) (10395) | server None / haiku full | differs: owner [ | Woolnorth Renewables], capacity [ | 400 MW]
+- Australian Wind Farm Expansion with Battery (10394) | server None / haiku full | differs: owner [ | TagEnergy], capacity [1.06 gigawatts | 1.057 GW]
+- Kenya Thermal IPP Fuel Supply Tender (10389) | server None / haiku full | differs: 
+- Orca Project FPSO Gato do Mato (10388) | server None / haiku full | differs: 
+- Balder Phase VI (10387) | server None / haiku full | differs: owner [Vår Energi | Vår Energi (operator, 90%), Kistos Energy Norway AS (10%)]
+- Dieppe-Le Tréport Offshore Wind Farm (10382) | server None / haiku full | differs: contractors [['Jan De Nul', 'Siemens Gamesa'] | []]
+- Bihar Government Buildings Rooftop Solar (10379) | server None / haiku full | differs: 
+- NTPC Thermal Capacity Expansion (10378) | server None / haiku full | differs: event_type [Tender | Other]
+- ONGC Pipeline Replacement Project X (PRP-X) (10375) | server None / haiku full | differs: 
+- NYK 37,000 dwt Methanol Dual-Fuel Carrier Newbuild (10372) | server None / haiku full | differs: owner [NYK | NYK Line]
+
 ## 2026-11-30 21:25 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
