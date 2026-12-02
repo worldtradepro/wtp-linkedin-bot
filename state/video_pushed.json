@@ -399,6 +399,13 @@
       "at": "2026-12-02T17:10:00.000Z",
       "dueAt": "2026-12-05T13:00:00.000Z",
       "note": "carousel booked by hand (owner 2026-12-02); holds this day's video slot"
+    },
+    "sandbox_fable_copper": {
+      "postId": "6b108791625246225f2ef0b7",
+      "mode": "shareNow",
+      "at": "2026-12-02T21:03:13.238Z",
+      "dueAt": "2026-12-02T21:03:13.238Z",
+      "note": "Commodity Sandbox video 1, shared now by hand (owner 2026-12-02)"
     }
   }
 }
