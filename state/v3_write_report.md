@@ -1,5 +1,32 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-02 13:53 UTC - write, model claude-haiku-5-5, rows 28
+{'page unreadable': 5, 'full': 21, 'differ': 23, 'limited': 2}
+
+- Dama Solar Project (10689) | server None / haiku full | differs: 
+- Rooppur Nuclear Power Plant Fuel Supply (10688) | server None / haiku full | differs: capacity [ | 2 x 1,200 MW], event_type [Other | Delivery/Commissioning]
+- Zambia–DRC Cross-Border Power Interconnection (10687) | server None / haiku full | differs: owner [Exergy Group (Lusitu Transmission and Distribution Company) | Exergy Group], capacity [ | 330 kV]
+- Weda Bay Aluminium Smelter (10686) | server None / haiku full | differs: capacity [ | 800,000 tonnes per year], value [ | USD 108 million]
+- Marathon Copper-Palladium Mine (10675) | server None / haiku full | differs: 
+- MARA Agua Rica Copper Royalty (10665) | server None / haiku full | differs: value [ | USD 265 million]
+- AtlasEdge Leverkusen Data Center (10658) | server None / haiku full | differs: capacity [ | 4.4MW IT], contractors [[] | ['Leadership Datacenter']]
+- Fleeming Jenkin cable-laying vessel (10657) | server None / haiku full | differs: capacity [2GW | 28,000 tonnes loading capacity]
+- Evalend Newcastlemax Newbuild Pair (10654) | server None / haiku full | differs: capacity [211,000 dwt (2 vessels) | 2 x 211,000 dwt newcastlemaxes]
+- Araxá Rare Earths Project Offtake (10652) | server None / haiku full | differs: 
+- Araxá Rare Earth Feedstock Supply to Freedom (10651) | server None / haiku full | differs: owner [St George Mining Limited | St George Mining]
+- South Africa C&I Solar IPP (10646) | server None / haiku limited | differs: capacity [over 125MWp | ], event_type [Construction start | ]
+- Côte d'Ivoire Mine Solar PV Procurement (10645) | server None / haiku full | differs: 
+- KrakaWi FLNG Project (10642) | server None / haiku full | differs: 
+- Subsea7 Trinidad Gas Flexible Pipe Campaign (10641) | server None / haiku full | differs: 
+- East Java Block Farm-out (Hidayah) (10640) | server None / haiku full | differs: owner [PETRONAS | PC North Madura II Ltd. (PETRONAS subsidiary)]
+- Starbase Data Center Fuel Cell Power (10637) | server None / haiku full | differs: owner [SpaceX | Space Exploration Technologies Corp. (SpaceX)]
+- Vito Waterflood Project (10635) | server None / haiku full | differs: capacity [60 MMboe | about 60 MMboe gross recoverable resources]
+- Rio Grande LNG Additional Liquefaction Trains (10634) | server None / haiku full | differs: 
+- Kimanis 100 MW Engine Power Plant (10631) | server None / haiku full | differs: 
+- LNG Carrier Newbuild (Samsung Heavy Industries) (10629) | server None / haiku limited | differs: value [USD 248 million | ], event_type [Equipment/vessel order | ], contractors [['Samsung Heavy Industries'] | []]
+- Capacity Investment Scheme Tender Results (17 projects) (10619) | server None / haiku full | differs: capacity [5.4 GW | 5.4 GW renewable generation; 1.6 GW / 6.5 GWh storage], financiers [['Australian Government (Capacity Investment Scheme)'] | []]
+- Tasmanian Island Wind Farm (900 MW) (10618) | server None / haiku full | differs: owner [ | Acen Australia]
+
 ## 2026-12-02 05:47 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
