@@ -385,6 +385,20 @@
       "mode": "schedule",
       "at": "2026-12-02T07:05:37.048Z",
       "dueAt": "2026-12-03T13:00:00.000Z"
+    },
+    "carousel_03_bank_guarantee": {
+      "postId": "6b104f998ed48685f844cdc9",
+      "mode": "schedule",
+      "at": "2026-12-02T17:10:00.000Z",
+      "dueAt": "2026-12-04T13:00:00.000Z",
+      "note": "carousel booked by hand (owner 2026-12-02); holds this day's video slot"
+    },
+    "carousel_04_few_makers": {
+      "postId": "6b104fca4974c2e1ff63efb5",
+      "mode": "schedule",
+      "at": "2026-12-02T17:10:00.000Z",
+      "dueAt": "2026-12-05T13:00:00.000Z",
+      "note": "carousel booked by hand (owner 2026-12-02); holds this day's video slot"
     }
   }
 }
