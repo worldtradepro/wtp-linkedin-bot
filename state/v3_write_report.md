@@ -1,5 +1,33 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-03 18:11 UTC - write, model claude-haiku-5-5, rows 28
+{'page unreadable': 4, 'full': 23, 'differ': 24, 'project_only': 1}
+
+- PARCO Refinery Upgrade (10930) | server None / haiku full | differs: 
+- Grønnedal Rare Earths Project (10929) | server None / haiku full | differs: contractors [['Traxys'] | []]
+- Vicuña Copper-Gold Project Stage One (10928) | server None / haiku full | differs: owner [BHP; Lundin Mining | BHP; Lundin Mining (50/50 joint venture)], capacity [ | around 300,000 tonnes per annum copper equivalent in first five years of stage one (100% basis)]
+- OQ Natural Gas Liquids Extraction Project (10911) | server None / haiku full | differs: capacity [ | 48 million cubic meters of natural gas per day]
+- Australian 1.3 GW Wind Farm (10899) | server None / haiku full | differs: owner [ | TagEnergy], capacity [1.3 GW | 1.33 GW], value [ | AUD 4 billion], contractors [[] | ['Vestas']]
+- CIS Tender 9 Renewable Projects (10897) | server None / haiku full | differs: 
+- Golden Plains Wind Farm Expansion (10896) | server None / haiku full | differs: owner [ | TagEnergy], capacity [1.33 GW | 1.057GW expansion (Golden Plains 3)], value [2.65 billion | ], event_type [Delivery/Commissioning | Permit/Approval]
+- Bryant Ranch AI Data Center Campus (10891) | server None / haiku full | differs: owner [Vistra, Diamondback Energy and Helix Digital Infrastructure (joint venture) | Vistra, Diamondback Energy and Helix Digital Infrastructure], contractors [[] | ['Vistra']]
+- Fleetzero–AET Hybrid-Electric Offshore Vessel Retrofit (10890) | server None / haiku full | differs: owner [ | AET], capacity [ | about 10 MWh battery storage], contractors [[] | ['Fleetzero']]
+- Rem Offshore CSOV Delivery (Third Vessel) (10887) | server None / haiku full | differs: capacity [ | accommodation for up to 120 people]
+- Sabodala-Massawa Underground Mining Phase 2 (10883) | server None / haiku full | differs: contractors [['African Underground Mining Services'] | ['African Underground Mining Services (AUMS)']]
+- Southwest Nigeria Gas Pipeline Compressors (10882) | server None / haiku full | differs: event_type [Delivery/Commissioning | Other]
+- Lusitu Copperbelt Interconnectors (10879) | server None / haiku full | differs: 
+- Bryant Ranch 486 MW Bridge-to-Grid Power (10876) | server None / haiku full | differs: owner [Vistra, Diamondback Energy and Helix (joint venture) | Vistra, Diamondback Energy and Helix Digital Infrastructure (joint venture)], value [ | USD 2.3 billion], event_type [Offtake/Supply agreement | Other], financiers [[] | ['Vistra', 'Diamondback Energy', 'Helix Digital Infrastructure']]
+- Project Argo (10875) | server None / haiku full | differs: event_type [Offtake/Supply agreement | Other]
+- Corpus Christi LNG Export Increase (10873) | server None / haiku full | differs: 
+- Botas LNG Carrier Charter (10872) | server None / haiku full | differs: capacity [ | 1 LNG carrier], event_type [Other | Award], contractors [[] | ['Mercuria']]
+- Abadi LNG Offtake Agreement (10871) | server None / haiku full | differs: capacity [approximately 600 cargoes | ]
+- Teja and Pepulut Gas Fields Development (10868) | server None / haiku full | differs: 
+- Asyad LNG Carrier Newbuild Order (10867) | server None / haiku full | differs: capacity [ | three 174,000 cu m LNG carriers]
+- OranjeWind Inter-Array Cable Installation (10857) | server None / haiku full | differs: owner [ | RWE and TotalEnergies], capacity [ | 53 wind turbines]
+- IMA Gasfield Platform (10851) | server None / haiku full | differs: 
+- Adani Transmission Conductor Supply MoU (10848) | server None / haiku project_only | differs: capacity [51,187 km of AL-59 conductor | ], contractors [['Diamond Power'] | ['Diamond Power Infrastructure']]
+- Bhivpuri Pumped Hydro Storage (10847) | server None / haiku full | differs: capacity [330 MW | 1,000 MW project; 330 MW / 2,640 MWh awarded]
+
 ## 2026-12-03 10:15 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
