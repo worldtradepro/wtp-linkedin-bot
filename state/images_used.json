@@ -359,6 +359,30 @@
       "id": "infra-4",
       "url": "https://reneweconomy.com.au/wp-content/uploads/2025/12/golden-plains-wind-.jpg",
       "hash": "3304c0ed1af7121e16eade441f4a769a1a1d43c1"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1572454450295-69d0c63a6db2",
+      "hash": "5459e41dce53ff46c80d30eaa024760694b7b854"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "infra-2",
+      "url": "https://rezolv.energy/wp-content/uploads/2022/11/Dama-Header-1.webp",
+      "hash": "9ab35cf175af90a5132b98525f8b12ed0251af52"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "infra-3",
+      "url": "https://reneweconomy.com.au/wp-content/uploads/2021/12/RobbinsIslandWindFarmPhotoMontage.jpg",
+      "hash": "1e46bc1f35d05cdca080af7129afd2b68125f508"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1784915474323-6b84bb2ed040",
+      "hash": "4da7a0b9d96c2eef1ed011bd7960b740ece7df5c"
     }
   ]
 }
