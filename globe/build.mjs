@@ -42,7 +42,8 @@ async function feed() {
 let ep, meta;
 if (type === 'project') {
   const no = state.projectNo + 1;
-  const r = await projectEpisode({ items: await feed(), day: dayBefore, no });
+  const past = Object.values(state.runs || {}).filter((x) => x.postId && x.picks).flatMap((x) => x.picks);
+  const r = await projectEpisode({ items: await feed(), day: dayBefore, no, past });
   write('checked.json', r.checked);
   if (r.skip) { write('manifest.json', { date: P, type, skip: r.skip }); console.log('SKIP:', r.skip); process.exit(3); }
   ep = r; meta = { no, day: dayBefore };
@@ -66,5 +67,5 @@ sh('ffmpeg', ['-y', '-loglevel', 'error', '-i', path.join(out, 'silent.mp4'), '-
 const mb = fs.statSync(path.join(out, file)).size / 1e6;
 if (mb > 19) throw new Error(`video is ${mb.toFixed(1)} MB, over the jsDelivr limit`);
 fs.rmSync(path.join(out, 'silent.mp4')); fs.rmSync(path.join(out, 'music.wav'));
-write('manifest.json', { date: P, type, ...meta, file, mb: +mb.toFixed(1), duration: script.duration, caption: ep.caption });
+write('manifest.json', { date: P, type, ...meta, picks: type === 'project' ? script.picks.map((p) => p.name) : undefined, file, mb: +mb.toFixed(1), duration: script.duration, caption: ep.caption });
 console.log('built', file, mb.toFixed(1) + ' MB', script.duration + ' s');

@@ -21,7 +21,8 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 let postId = null, dueAt = null;
 const url = man.file ? `https://cdn.jsdelivr.net/gh/${repo}@${process.env.IMAGES_SHA}/globe/${P}/${man.file}` : null;
-if (man.file && cfg.post && !process.argv.includes('--no-buffer')) {
+const postOn = cfg.post && (!cfg.postFrom || new Date().toISOString().slice(0, 10) >= cfg.postFrom || P >= cfg.postFrom);
+if (man.file && postOn && !process.argv.includes('--no-buffer')) {
   const KEY = process.env.BUFFER_API_KEY;
   const gql = async (query, variables) => {
     const r = await fetch('https://api.buffer.com', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY }, body: JSON.stringify({ query, variables }) });
@@ -40,8 +41,15 @@ if (man.file && cfg.post && !process.argv.includes('--no-buffer')) {
     if (hit) { channelId = hit.id; break; }
   }
   if (!channelId) throw new Error('Buffer LinkedIn channel not found');
+  // owner 2026-12-04: post every day at slotUtc. Scheduled runs on this repo start hours late, so book the NEXT FREE slot:
+  // today's if it is still 45+ min away, else tomorrow's; a day that already has a main-page post (scheduled) is skipped.
+  const busy = new Set((await gql('query($id:OrganizationId!){posts(input:{organizationId:$id,filter:{status:[scheduled,sending]}},first:100){edges{node{dueAt channelId}}}}',
+    { id: (await gql('query { account { organizations { id } } }')).account.organizations[0].id })).posts.edges.filter((e) => e.node.channelId === channelId).map((e) => e.node.dueAt.slice(0, 10)));
   let due = Date.parse(`${P}T${cfg.slotUtc}:00Z`);
-  if (due < Date.now() + 15 * 60000) { console.log('slot already passed today - not booked'); }
+  if (due < Date.now() + 45 * 60000) due += 86400000;
+  for (let k = 0; k < 3 && busy.has(new Date(due).toISOString().slice(0, 10)); k++) due += 86400000;
+  if (cfg.postFrom && new Date(due).toISOString().slice(0, 10) < cfg.postFrom) due = Date.parse(`${cfg.postFrom}T${cfg.slotUtc}:00Z`);
+  if (busy.has(new Date(due).toISOString().slice(0, 10))) { console.log('next three slots are taken - not booked'); }
   else {
     const input = { text: man.caption, channelId, schedulingType: 'automatic', mode: 'customScheduled', dueAt: new Date(due).toISOString(),
       assets: [{ video: { url, metadata: { thumbnailOffset: 100 } } }] };
@@ -65,7 +73,7 @@ ${url ? `<p><a href="${url}">Watch the video</a> (${man.duration} s, ${man.mb} M
 ${man.caption ? `<p><b>Post text</b></p><pre style="white-space:pre-wrap;font-family:Arial,sans-serif">${esc(man.caption)}</pre>` : ''}
 ${checked.length ? `<p><b>Fact check</b> (each item was checked against its sources before it could go on a card)</p><ul>${checked.map((c) =>
     `<li>${c.ok ? '✅' : '❌'} ${esc(c.name)} - ${esc(c.reason || c.skip || '')}${(c.sources || []).slice(0, 2).map((s) => ` <a href="${esc(s)}">source</a>`).join('')}</li>`).join('')}</ul>` : ''}
-<p style="color:#777">${cfg.post ? 'Posting is ON.' : 'Posting is OFF (preview only). Turn on: config.json globe.post = true.'} If something is wrong after it posts, delete the post on LinkedIn.</p></div>`;
+<p style="color:#777">${postOn ? 'Posting is ON.' : 'Posting is OFF (preview only). Turn on: config.json globe.post = true.'} If something is wrong after it posts, delete the post on LinkedIn.</p></div>`;
   await sendMail({ to: cfg.previewTo, subject: title, html });
   console.log('preview mailed');
 }
@@ -75,5 +83,5 @@ if (man.file) {
   if (postId) { if (man.type === 'project') state.projectNo = man.no; else state.supplierNo = man.no; }
   if (man.type === 'supplier') state.catIndex = man.catIndex + 1;
 }
-state.runs[P] = { type: man.type, no: man.no || null, file: man.file || null, skip: man.skip || null, url, postId, dueAt };
+state.runs[P] = { type: man.type, no: man.no || null, file: man.file || null, skip: man.skip || null, url, postId, dueAt, picks: man.picks || undefined };
 fs.writeFileSync(STATE, JSON.stringify(state, null, 1));

@@ -85,7 +85,7 @@ function cardOk(v) {
     && CHIPS[v.chip] && Number.isFinite(+v.lat) && Number.isFinite(+v.lng) && Math.abs(+v.lat) <= 85 && len(v.caption_line, 260);
 }
 
-export async function projectEpisode({ items, day, no, log = console.log }) {
+export async function projectEpisode({ items, day, no, past = [], log = console.log }) {
   const today = new Date().toISOString().slice(0, 10);
   const dayItems = items.filter((i) => i.report_date === day);
   const cand = dayItems.filter((i) => EVENTS.has(i.event_type) && usd(i) >= 20e6).sort((a, b) => usd(b) - usd(a)).slice(0, 14);
@@ -102,9 +102,12 @@ export async function projectEpisode({ items, day, no, log = console.log }) {
     return (sameMoney && inter >= 1) || (inter >= 2 && inter >= 0.6 * Math.min(A.size, B.size));
   };
   const taken = [];
+  // owner 2026-12-04: never show a project again that an earlier episode already showed (Argentina LNG came back in a test)
+  const shownBefore = (it) => past.some((n) => { const A = words(it.project_name), B = words(n); const inter = [...A].filter((w) => B.has(w)).length; return inter >= 2 || (inter >= 1 && Math.min(A.size, B.size) <= 1); });
   for (const it of cand) {
     if (picks.length === 5) break;
     if (it.dup_of) continue;
+    if (shownBefore(it)) { checked.push({ id: it.id, name: it.project_name, skip: 'shown in an earlier episode' }); continue; }
     if (taken.some((t) => same(it, t))) { checked.push({ id: it.id, name: it.project_name, skip: 'same event as a card already made' }); continue; }
     if ((per[it.country] || 0) >= 2) { checked.push({ id: it.id, name: it.project_name, skip: 'country already twice' }); continue; }
     const v = askClaude(PROMPT(it, today));
@@ -115,6 +118,7 @@ export async function projectEpisode({ items, day, no, log = console.log }) {
     // second guard after the check: a card at (almost) the same place with the same figure is the same event
     const near = (p) => Math.abs(p.lat - v.lat) < 3 && Math.abs(p.lng - v.lng) < 3 && p.big === v.big;
     if (picks.some(near)) { checked[checked.length - 1].ok = false; checked[checked.length - 1].reason = 'same event as a card already made'; taken.push(it); continue; }
+    if (past.some((n) => { const A = words(v.name), B = words(n); return [...A].filter((w) => B.has(w)).length >= 2; })) { checked[checked.length - 1].ok = false; checked[checked.length - 1].reason = 'shown in an earlier episode'; taken.push(it); continue; }
     picks.push({ ...v, country: it.country, id: it.id });
     taken.push(it);
     per[it.country] = (per[it.country] || 0) + 1;

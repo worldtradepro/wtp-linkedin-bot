@@ -210,9 +210,11 @@
   },
   "globe": {
     "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
-    "post": false,
+    "post": true,
+    "postFrom": "2026-12-07",
+    "_post": "2026-12-04 owner: fully automatic, every day at slotUtc from postFrom; a late run books the next free slot.",
     "account": "main",
-    "slotUtc": "13:30",
+    "slotUtc": "13:00",
     "previewTo": "contact@worldtradepro.com",
     "startDate": "2026-12-01",
     "cycle": ["project", "project", "project", "supplier"],
