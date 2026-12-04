@@ -144,7 +144,8 @@ h1{font:900 ${fs}px/.95 'Barlow Condensed';color:var(--ink);text-transform:upper
 <div class="top"><div class="k">${flag(f.country) ? `<img src="${flag(f.country)}">` : ''}${esc(kicker)}</div><div class="lg"><img src="${LOGO}"></div></div>
 <h1>${esc(head)}</h1>
 ${parties ? `<div class="pt">${esc(parties)}</div>` : ''}
-${bars.length > 1 ? `<div class="ch"><h3>${esc(chart.title)}</h3><div class="rows">${bars.map((b) => `<div class="row${b.me ? ' me' : ''}"><p>${esc(b.label)}</p><div><i>${flag(b.country) ? `<img src="${flag(b.country)}">` : ''}</i><u style="width:${Math.max(4, Math.round((b.m / max) * 480))}px"></u><b>${esc(b.show ?? money(b.m))}</b></div></div>`).join('')}</div><div class="lgd">${esc(chart.legend || "Flag = the project's country" + (chart.title.includes('approx') ? ' · other currencies converted at approximate rates' : ''))}</div></div>` : '<div style="flex:1"></div>'}
+${bars.length > 1 ? `<div class="ch"><h3>${esc(chart.title)}</h3><div class="rows">${bars.map((b) => `<div class="row${b.me ? ' me' : ''}"><p>${esc(b.label)}</p><div><i>${flag(b.country) ? `<img src="${flag(b.country)}">` : ''}</i><u style="width:${Math.max(4, Math.round((b.m / max) * 480))}px"></u><b>${esc(b.show ?? money(b.m))}</b></div></div>`).join('')}</div><div class="lgd">${esc(chart.legend || "Flag = the project's country" + (chart.title.includes('approx') ? ' · other currencies converted at approximate rates' : ''))}</div></div>` : ''}
+<div style="flex:1 1 0"></div>
 ${timeline.length > 1 ? `<div class="tl">${timeline.slice(0, 5).map((t) => `<div><i></i><b>${esc(t.when)}</b><span>${esc(t.what)}</span></div>`).join('')}</div>` : ''}
 <div class="kp">${tiles.map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
 <div class="so"><b>So what:</b> ${esc(soIn || soWhat(f).replace(/^[^:]+:\s*/, ''))}</div>
@@ -197,7 +198,7 @@ h1{font:800 ${fsHead}px/.98 'Barlow Condensed';color:var(--navy);padding:10px 36
 .big{display:flex;align-items:center;gap:22px;padding:6px 36px 0}
 .big b{font:800 100px/1 'Barlow Condensed';color:var(--blue);white-space:nowrap}
 .big span{border-left:3px solid var(--line);padding-left:18px;font:600 27px/1.15 'Barlow Condensed';color:#41516b}
-.ph{margin-top:10px;height:${(tiles.length ? 330 : 420) - Math.max(0, bars.length + table.length - 9) * 26}px;position:relative;overflow:hidden;background:#dfe8f3;flex:none}
+.ph{margin-top:10px;flex:1 1 0;min-height:170px;max-height:${tiles.length ? 380 : 440}px;position:relative;overflow:hidden;background:#dfe8f3}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .ph img.bg{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(24px) brightness(.5)}
 .ph img.fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
@@ -209,12 +210,12 @@ h1{font:800 ${fsHead}px/.98 'Barlow Condensed';color:var(--navy);padding:10px 36
 table{margin:12px 36px 0;width:calc(100% - 72px);border-collapse:collapse;table-layout:fixed}
 td{padding:7px 14px;font:600 25px/1.1 'Barlow Condensed';border-bottom:2px solid #fff;background:var(--bg);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 td:first-child{width:190px;background:var(--navy);color:#fff;text-transform:uppercase;letter-spacing:.04em;font-size:22px}
-.ch{margin:12px 36px 0;flex:1;min-height:0;display:flex;flex-direction:column}
+.ch{margin:12px 36px 0;flex:none;display:flex;flex-direction:column}
 .ch h3{font:800 25px/1.05 'Barlow Condensed';color:var(--navy);margin-bottom:6px}
-.rows{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+.rows{display:flex;flex-direction:column;gap:${bars.length > 6 ? 2 : 5}px}
 .bar{display:grid;grid-template-columns:420px 1fr;align-items:center;gap:10px;height:${bars.length > 6 ? 25 : 30}px}
 .bar p{font:600 18px/1 'IBM Plex Sans';white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:7px}
-.bar p img{height:15px;border-radius:2px}
+.bar p img{height:15px;border-radius:2px;flex:none}.bar p span{overflow:hidden;text-overflow:ellipsis;line-height:1.25}
 .bar div{display:flex;align-items:center;gap:8px;font:800 26px/1 'Barlow Condensed';white-space:nowrap}
 .bar u{display:block;height:${bars.length > 6 ? 17 : 20}px;background:#7f9cc4;border-radius:0 4px 4px 0;min-width:3px}
 .bar.f u{background:var(--blue)}.bar.f p{color:var(--navy);font-weight:700}
@@ -235,7 +236,7 @@ td:first-child{width:190px;background:var(--navy);color:#fff;text-transform:uppe
 <div class="big"><b>${esc(v.big + (v.unit ? ' ' + v.unit.replace('BN', 'bn').replace('M', 'm') : ''))}</b><span>${esc(v.label)}<br>${esc(reported ? 'reported ' + reported : '')}</span></div>
 ${strip}
 <table>${table.map(([k, x]) => `<tr><td>${esc(k)}</td><td>${esc(x)}</td></tr>`).join('')}</table>
-${bars.length > 1 ? `<div class="ch"><h3>${esc(chart.title)}</h3><div class="rows">${bars.map((b) => `<div class="bar${b.me ? ' f' : ''}"><p>${flag(b.country) ? `<img src="${flag(b.country)}">` : ''}${esc(b.label)}</p><div><u style="width:${Math.max(3, Math.round((b.m / max) * (bars.some((x) => String(x.show || '').length > 6) ? 330 : 470)))}px"></u>${esc(b.show ?? (b.m >= 100 ? Math.round(b.m) : b.m).toLocaleString('en-US'))}</div></div>`).join('')}</div>${chart.legend ? `<div class="lgd">${esc(chart.legend)}</div>` : ''}</div>` : '<div style="flex:1"></div>'}
+${bars.length > 1 ? `<div class="ch"><h3>${esc(chart.title)}</h3><div class="rows">${bars.map((b) => `<div class="bar${b.me ? ' f' : ''}"><p>${flag(b.country) ? `<img src="${flag(b.country)}">` : ''}<span>${esc(b.label)}</span></p><div><u style="width:${Math.max(3, Math.round((b.m / max) * (bars.some((x) => String(x.show || '').length > 6) ? 330 : 470)))}px"></u>${esc(b.show ?? (b.m >= 100 ? Math.round(b.m) : b.m).toLocaleString('en-US'))}</div></div>`).join('')}</div>${chart.legend ? `<div class="lgd">${esc(chart.legend)}</div>` : ''}</div>` : '<div style="flex:1"></div>'}
 ${tiles.length ? `<div class="kp">${tiles.map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>` : ''}
 ${cta ? `<div class="so cta"><b>Project Alerts:</b> ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>` : `<div class="so"><b>So what:</b> ${esc(soIn || soWhat(f).replace(/^[^:]+:\s*/, ''))}</div>`}
 <div class="ft"><div>Sources: ${esc(f.source || 'public filings and releases')}${reported ? ', ' + esc(reported) : ''}. ${esc(footnote || 'Chart and tiles: World Trade Pro project tracker (verified rows; other currencies at approx. rates).')}</div><div><b>Own infographic © World Trade Pro Research</b><br>Share with credit · worldtradepro.com</div></div>
