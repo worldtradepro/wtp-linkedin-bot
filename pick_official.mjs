@@ -14,6 +14,7 @@ import { newsPhoto } from './news_photo.mjs';
 import { closeOcr, pictureWords, isLogoShot } from './image_search.mjs';
 import { stockPhoto } from './stock_photo.mjs';
 import { deepScore, checkAgainstSource, trackerRows, chartFor } from './deep_card.mjs';
+import { benchKind } from './bench_card.mjs';
 import { pickHero } from './deep_variants.mjs';
 import { pickTheme } from './who_builds.mjs';
 
@@ -66,7 +67,8 @@ const PREV_KIND = (() => { try { const d = JSON.parse(readFileSync(join(HERE, 's
 async function tryDeep(p) {
   if (!p.meta?.facts || !deepScore(p.meta.facts) || [...deep, ...hits].some((h) => sameSlot(h, p))) return false;
   const bars = chartFor(p.meta.facts, TRACKER, DATE).bars.length;
-  if (bars < 3) { p.deepCheck = `only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, ${p.deepCheck}`); return false; }
+  p.benchKind = A.benchCard === false ? '' : benchKind(p.meta.facts);
+  if (bars < 3 && !p.benchKind) { p.deepCheck = `only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, ${p.deepCheck}`); return false; }
   const chk = await checkAgainstSource(ctx, p.sourceUrl, p.meta.facts).catch((e) => ({ ok: false, notes: ['check failed: ' + String(e.message || e).slice(0, 60)] }));
   p.deepCheck = chk.notes.join('; ');
   console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: deep card check: ${p.deepCheck}`);
@@ -76,7 +78,8 @@ async function tryDeep(p) {
   p.deepKind = h?.kind || 'ranking';
   p.deep = true; deep.push(p); return true;
 }
-for (const p of cands) { if (deep.length >= DEEP || Date.now() - start > BUDGET_MS / 3) break; await tryDeep(p); }
+// 2026-12-04 owner ("选题要向对标账号学习"): an open tender with named bidders ("who will build") is tried before the awards
+for (const p of [...cands.filter((p) => p.meta?.facts?.bidders?.length), ...cands.filter((p) => !p.meta?.facts?.bidders?.length)]) { if (deep.length >= DEEP || Date.now() - start > BUDGET_MS / 3) break; await tryDeep(p); }
 async function findPhoto(p) {
   const log = (m) => { console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: ${m}`); p.photoNote = m; };
   const r = (await officialPhoto(ctx, p.meta.facts, { seen: imgSeen, timeoutMs: 90000 }, log).catch((e) => { log('failed: ' + String(e.message || e).slice(0, 80)); return null; }))

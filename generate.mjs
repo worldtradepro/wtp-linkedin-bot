@@ -15,6 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dayShift, fetchJson, ISO, regionNames, isoOf, flagOf, countryName, SECTOR_EMOJI, emojiOf, LANES, laneOf, clean, summaryOf, hostOf, STOP, tokens, similar, score } from './common.mjs';
 import { factsOf } from './fact_card.mjs';
+import { biddersOf } from './bench_card.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const cfg = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
@@ -242,7 +243,7 @@ function projectPost(it, i, date, slot) {
     firstComment: !INFRA_LINKS ? '' : commentFor(it, [`🗂️ All projects with filters: ${utm('infrastructure', 'proj', date, i)}`, BODY_LINKS ? '' : countryLine(it, date, i)].filter(Boolean).join('\n')),
     image: 'screenshot', sourceUrl: it.source_url, sourceName: it.source_name || hostOf(it.source_url),
     meta: { stage: it.stage, sector: it.sector, subsector: it.subsector, country: countryName(it.country), company: it.company_name || null, scale: it.scale || null, reportDate: it.report_date,
-      facts: { ...factsOf(it), audience: audienceOf(it) } },   // render.mjs draws the fact card from these (fact_card.mjs)
+      facts: { ...factsOf(it), bidders: biddersOf(it), audience: audienceOf(it) } },   // render.mjs draws the fact card from these (fact_card.mjs)
   };
 }
 

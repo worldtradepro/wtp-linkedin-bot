@@ -114,7 +114,7 @@ export function artKey(sector = '', subsector = '', name = '', capacity = '') {
     [/battery|bess|energy storage/, 'battery'], [/hydrogen|ammonia|electroly/, 'hydrogen'], [/solar|photovolt|\bpv\b/, 'solar'], [/wind|offshore wind/, 'wind'],
     [/\blng\b|liquef|regas|fsru/, 'lng'], [/refin|petrochem|chemical/, 'refinery'], [/fertili[sz]|urea|potash|phosphate/, 'fertilizer'],
     [/combined.cycle|gas.fired|ccgt|gas turbine|thermal power/, 'gaspower'], [/pipeline|storage terminal|tank farm/, 'pipeline'], [/power|transmission|grid|substation|hydro/, 'power'],
-    [/shipyard|fleet|vessel|newbuild|\bships?\b|carrier/, 'ship'], [/port|terminal|harbou?r|container/, 'port'], [/rail|metro|tram|train/, 'rail'],
+    [/shipyard|fleet|vessel|newbuild|\bships?\b|carrier/, 'ship'], [/\bports?\b|terminal|harbou?r|container/, 'port'], [/rail|metro|tram|train/, 'rail'],
     [/smelt|refinery.*(copper|alumin)|processing|separation|rare earth oxide/, 'smelter'], [/mine|mining|critical mineral|lithium|copper|gold|iron ore/, 'mine'], [/grain|food|silo/, 'silos'],
     [/oil|gas|upstream|offshore/, 'oilgas'], [/renewable|clean energy|green/, 'renewables'],
   ];

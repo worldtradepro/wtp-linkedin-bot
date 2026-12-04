@@ -15,7 +15,7 @@ const co = (s) => shortCo(s).replace(/(\s+(Co|S|S\.A)\.?)+$/, '').replace(/[\s,]
 const norm = (s) => co(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const poss = (s) => (/s$/.test(s) ? s + "'" : s + "'s");
 const place = (c) => (c && !/^(unknown|global|international|various|worldwide)$/i.test(c) ? c : '');
-const ownerOf = (f) => co(String(f.owner || '').split(/\s*[,;]\s*/)[0]);
+export const ownerOf = (f) => co(String(f.owner || '').split(/\s*[,;]\s*/)[0]);
 
 // the first contractor, when it is the one building or supplying (not an offtaker, buyer or the owner itself)
 export function builderOf(f) {
@@ -28,8 +28,9 @@ export function builderOf(f) {
 // a contract won now - not a delivery, construction start, offtake or financing that happens to sit at stage S5
 export const isWin = (f) => !!builderOf(f) && (/^(Award|Study\/FEED|Equipment\/vessel order)$/.test(f.eventType || '') || (!f.eventType && String(f.stage || '').startsWith('S5')));
 const isShip = (f) => artKey(f.sector, f.subsector, f.name, f.capacity) === 'ship' || f.eventType === 'Equipment/vessel order';
-const valueText = (f) => { const v = valueTile(f); return v ? v.big + (v.unit ? (v.unit === 'BN' ? 'bn' : v.unit === 'M' ? 'm' : ' ' + v.unit) : '') : ''; };
+export const valueText = (f) => { const v = valueTile(f); return v ? v.big + (v.unit ? (v.unit === 'BN' ? 'bn' : v.unit === 'M' ? 'm' : ' ' + v.unit) : '') : ''; };
 
+const shipWhat = (f) => { const c = String(f.capacity || '').replace(/\s+/g, ' ').trim(); return c.length <= 48 && /^(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b/i.test(c) && /(carrier|tanker|vessel|ship|vlcc|bulker|ferr|fpso|fsru|rig)s?\b/i.test(c) ? c : ''; };
 // "Saipem wins Offshore Manifold and Pipeline EPCI from Aramco"; value:true -> "Saipem wins US$650m Offshore ... from Aramco".
 // Anything else than a contract won by a named builder -> the usual event headline (owner as subject).
 export function whoTitle(f, { value = false } = {}) {
@@ -37,7 +38,7 @@ export function whoTitle(f, { value = false } = {}) {
   const con = builderOf(f), who = ownerOf(f), from = unnamed(who) ? '' : who;
   const what = eventWhat(f), val = value && valueText(f) ? valueText(f) + ' ' : '';
   if (f.eventType === 'Study/FEED') return `${con} picked for FEED on ${from ? poss(from) + ' ' : ''}${what}`;
-  if (isShip(f)) return `${con} to build ${val}${what}${from ? ' for ' + from : ''}`;
+  if (isShip(f)) return `${con} to build ${val}${shipWhat(f) || what}${from ? ' for ' + from : ''}`;
   return `${con} wins ${val}${what}${from ? ' from ' + from : ''}`;
 }
 
@@ -77,41 +78,51 @@ export function otherWins(f, rows) {
 }
 
 // post blocks (render.mjs joins them with blank lines and adds the photo credit and the Project Alerts line before the hashtags)
+// 2026-12-04 owner (a Gulf BD VP's "$8bn. Abu Dhabi's next big gas plant has three teams in the race." post, "你要模仿下"): number first,
+// very short lines, arrow lists under three small headings (Who Is In / The Details / Bottom Line), a question for the reader, a repost
+// line, a follow line. One source line at the end instead of a source in brackets on every fact.
+const THE = /^(United|Netherlands|Philippines|UAE|UK|US|USA|Democratic|Czech|Dominican|Bahamas|Maldives|Gambia)\b/;
 export function deepPostBlocks(f, { rows90 = [], source = '', flagPrefix = '' } = {}) {
-  const win = isWin(f), con = win ? builderOf(f) : '', who = ownerOf(f), owner = unnamed(who) ? 'The owner' : who, where = place(f.country);
-  const src = source || f.source || 'public reports', reported = dayText(f.reportDate), val = valueText(f), v = valueTile(f), what = eventWhat(f);
+  const win = isWin(f), con = win ? builderOf(f) : '', who = ownerOf(f), where = place(f.country), ship = isShip(f);
+  const src = source || f.source || 'public reports', reported = dayText(f.reportDate), val = valueText(f), what = eventWhat(f);
   const fin = (f.financing || '').split(', ').filter(Boolean).map(co);
-  const head = `${flagPrefix ? flagPrefix + ' ' : ''}${whoTitle(f, { value: true })}`.trim();
-  const valWords = val ? `, ${(v.label || 'value').toLowerCase()} ${val}` : '';
-  const money = fin.length ? ` Money comes from ${listOf(fin)}.` : '';
-  const hook = (win
-    ? (isShip(f) ? `${owner} has ordered ${what} from ${con}${where ? ' (' + where + ')' : ''}` : `${owner} has picked ${con} for its ${what}${where ? ' in ' + where : ''}`)
-    : `${what}${where ? ', ' + where : ''}`) + `${valWords}.${win ? money : ''}`
-    + (win ? '' : (() => {   // not a contract won: name every company with its role instead
-      const c = co((f.contractors || '').split(', ')[0]), role = String(f.contractorRole || '').replace(/\s*\(.*\)$/, '').toLowerCase();
-      const who2 = [!unnamed(who) && `${who} (owner)`, c && !unnamed(c) && norm(c) !== norm(who) && `${c}${role && role.length <= 30 ? ` (${role})` : ''}`, ...fin.map((x) => `${x.replace(/\s+(financing|funding|loans?)$/i, '')} (financing)`)].filter(Boolean);
-      return who2.length ? ` Companies involved: ${listOf(who2)}.` : '';
-    })()) + (win ? ' Who is involved, and what gets bought next:' : ' The facts, and what usually comes next:');
-
-  const facts = [`• ${reported ? reported + ': ' : ''}${eventTitle(f)}${val ? ', ' + val : ''} (${src})`];
-  if (f.capacity && f.capacity.length <= 90) facts.push(`• Capacity: ${f.capacity} (${src})`);
-  if (fin.length) facts.push(`• Financing: ${f.financing} (${src})`);
-  let kd = f.keyDates; if (typeof kd === 'string') { try { kd = JSON.parse(kd); } catch { kd = []; } }
-  for (const x of (Array.isArray(kd) ? kd : []).filter((x) => /^\d{4}/.test(x?.date || '') && x?.label).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 3))
-    facts.push(`• ${dayText(x.date)}: ${String(x.label).replace(/\s+/g, ' ').trim()} (${src})`);
   const others = otherWins(f, rows90);
+  const nB = Array.isArray(f.bidders) && !win ? f.bidders.length : 0;
+  const head = `${flagPrefix ? flagPrefix + ' ' : ''}${val ? val + '. ' : ''}${nB >= 2 ? `${nB} bidders are in the race for ${ownerOf(f) && !unnamed(ownerOf(f)) ? poss(ownerOf(f)) + ' ' : 'the '}${eventWhat(f)}` : whoTitle(f)}.`.trim()
+    + (con && others.length ? `\nAnd ${con} now has ${others.length + 1} projects in our tracker in 90 days.` : '');
+  const ev = win ? (ship ? 'order' : f.eventType === 'Study/FEED' ? 'FEED award' : 'award') : String(f.eventType || 'news').toLowerCase().replace(/\/.*$/, '');
+  const capNew = f.capacity && f.capacity.length <= 90 && !head.includes(f.capacity) ? f.capacity : '';   // not twice when the headline already says it
+  const lead = `${reported ? 'On ' + reported + ' the ' + ev + ' was reported' : 'The ' + ev + ' is reported'}${capNew ? ': ' + capNew : ' by ' + src}.`;
+
+  const c0 = co((f.contractors || '').split(', ')[0]), role = String(f.contractorRole || '').replace(/\s*\(.*\)$/, '');
+  const whoIn = [], bidders = Array.isArray(f.bidders) ? f.bidders : [], race = !win && bidders.length >= 2;
+  if (win) whoIn.push(`→ ${ship ? 'Shipyard' : f.eventType === 'Study/FEED' ? 'FEED' : 'Contractor'}: ${con}`);
+  if (!unnamed(who)) whoIn.push(`→ ${win ? 'Client' : 'Owner'}: ${who}${where ? ' (' + where + ')' : ''}`);
+  if (!win && !race && c0 && !unnamed(c0) && norm(c0) !== norm(who)) whoIn.push(`→ ${role && role.length <= 30 ? role[0].toUpperCase() + role.slice(1) : 'Also named'}: ${c0}`);
+  if (fin.length) whoIn.push(`→ Money: ${listOf(fin.map((x) => x.replace(/\s+(financing|funding|loans?)$/i, '')))}`);
   if (con && others.length) {
-    const countries = new Set([f.country, ...others.map((r) => r.country)].map(place).filter(Boolean)).size;
     const eg = others.slice(0, 2).map((r) => { const n = String(r.project_name).replace(/\s+/g, ' ').trim(), c = place(r.country); return c && !n.includes(c) ? `${n} (${c})` : n; });
-    facts.push(`• ${con} is named as contractor on ${others.length + 1} projects in our tracker in the last 90 days${countries > 1 ? `, in ${countries} countries` : ''}, including ${listOf(eg)} (World Trade Pro project tracker, our count)`);
+    whoIn.push(`→ ${poss(con)} other work in our tracker: ${listOf(eg)}`);
   }
 
-  const why = [soWhat(f)];
+  const details = [];
+  let kd = f.keyDates; if (typeof kd === 'string') { try { kd = JSON.parse(kd); } catch { kd = []; } }
+  for (const x of (Array.isArray(kd) ? kd : []).filter((x) => /^\d{4}/.test(x?.date || '') && x?.label).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 3))
+    details.push(`→ ${dayText(x.date)}: ${String(x.label).replace(/\s+/g, ' ').trim()}`);
   const ref = refFor(f);
-  if (ref) why.push(`On a ${ref.label.replace(/\s*\(.*\)$/, '').toLowerCase()}, the biggest packages are usually ${listOf(ref.packages.slice(0, 3).map((p) => `${p.name.toLowerCase()} (about ${p.share}% of build cost)`))}.`);
-  if (win) why.push(`If you supply ${ref ? 'those packages' : 'equipment, materials or services for this kind of work'}, the vendor list to get on is ${poss(con)}, not only ${unnamed(who) ? "the owner's" : poss(who)}.`);
+  if (ref) details.push(`→ Biggest packages on a ${ref.label.replace(/\s*\(.*\)$/, '').toLowerCase()}, typically: ${listOf(ref.packages.slice(0, 3).map((p) => `${p.name.toLowerCase()} (about ${p.share}%)`))}.`);
 
-  const tags = [...new Set([tagOf(con), tagOf(who), tagOf(f.subsector || ''), tagOf(where), /\bEPC/i.test(f.contractorRole || f.contractorLabel || '') ? 'EPC' : 'Infrastructure'].filter(Boolean))].slice(0, 5);
-  return [head, hook, ['Key facts', ...facts].join('\n'), ['Why it matters', ...why].join('\n'),
-    `Source: ${src}${reported ? ', ' + reported : ''}. Tracker counts: World Trade Pro project tracker.`, tags.map((t) => '#' + t).join(' ')];
+  const bottom = [race ? 'No award yet.' : soWhat(f)];
+  if (race) bottom.push('Vendor lists form now, before the award: bidders ask suppliers for quotes at this stage.');
+  if (win) bottom.push(`Vendor lists form now. The one to get on is ${poss(con)}${unnamed(who) ? '' : ', not only ' + poss(who)}.`);
+
+  const ask = win ? (f.eventType === 'Study/FEED' ? 'who wins the EPC after this FEED?' : ship ? 'which yard takes the next order like this?' : `which suppliers will ${con} bring in?`)
+    : race ? 'which team wins it?' : /^S[1-4]/.test(String(f.stage || '')) ? `who will build ${what}?` : 'what gets bought next on this one?';
+  const repost = win ? `♻️ Repost if your team sells to ${ship ? 'shipyards' : 'EPC contractors'}.`
+    : where ? `♻️ Repost if your team bids in ${THE.test(where) ? 'the ' : ''}${where}.` : '♻️ Repost if your team bids on work like this.';
+
+  const tags = [...new Set([tagOf(con), tagOf(who), tagOf(where)].filter(Boolean))].slice(0, 3);
+  return [head, lead, race ? ['Who Bid', ...bidders.map((b) => '→ ' + b)].join('\n') : '', whoIn.length ? ['Who Is In', ...whoIn].join('\n') : '', details.length ? ['The Details', ...details].join('\n') : '', ['Bottom Line', ...bottom].join('\n'),
+    `Your Turn: ${ask}`, `${repost}\n✅ Follow this page: project awards and tenders every day.`,
+    `Source: ${src}${reported ? ', ' + reported : ''}. Counts: World Trade Pro project tracker.`, tags.map((t) => '#' + t).join(' ')].filter(Boolean);
 }

@@ -132,11 +132,14 @@ export function whoBuildsPost(pick, ctaLine = '') {
   const { theme, deals: rows, all } = pick;
   const builders = [...new Set(rows.flatMap((d) => d.builders))];
   const total = all.reduce((s, d) => s + d.usd, 0), priced = all.filter((d) => d.usd).length;
-  const lead = `${builders.length > 4 ? builders.slice(0, 4).join(', ') + ' and others are' : listOf(builders) + (builders.length > 1 ? ' are' : ' is')} ${theme.title.replace(/^Who builds /, 'building ')}: ${all.length} contracts in our tracker in the last 30 days${priced ? `, ${money(total)} published across ${priced} of them` : ''}.`;
-  const facts = rows.map((d) => `• ${day(d.date)}: ${d.client === 'Unnamed owner' ? 'An unnamed owner' : d.client} awards ${d.project.toLowerCase().startsWith(d.client.toLowerCase() + ' ') ? 'its ' + d.project.slice(d.client.length + 1) : d.project} to ${d.builders.join(' and ')}${d.country ? ' (' + d.country + ')' : ''}${d.usd ? ', ' + money(d.usd) : ''}${d.source ? ' (' + d.source + ')' : ''}`);
-  const why = `${theme.buys} are usually bought through the builder, not the client. The vendor lists that matter this month are ${listOf(builders.slice(0, 4).map((b) => b + "'s"))}.`;
-  const tags = [...new Set([...builders.map(tag), 'Infrastructure'].filter(Boolean))].slice(0, 5).map((t) => '#' + t).join(' ');
-  return [lead, ['Key facts', ...facts].join('\n'), ['Why it matters', why].join('\n'), 'Details and sources on the card. Counts and sums: World Trade Pro project tracker.', ctaLine, tags].filter(Boolean).join('\n\n');
+  // 2026-12-04: same short-line shape as the deep posts (number first, arrow list, Bottom Line, a question, repost + follow)
+  const what = theme.title.replace(/^Who builds /, '');
+  const lead = `${priced ? money(total) + '. ' : ''}${all.length} contracts for ${what} in 30 days.\n${builders.length} builders took the work.`;
+  const facts = rows.map((d) => `→ ${d.builders.join(' + ')}: ${d.project}${d.client === 'Unnamed owner' || d.project.toLowerCase().startsWith(d.client.toLowerCase() + ' ') ? '' : ' for ' + d.client}${d.country ? ' (' + d.country + ')' : ''}${d.usd ? ', ' + money(d.usd) : ''}, ${day(d.date)}`);
+  const why = `${theme.buys} are usually bought through the builder, not the client.\nThe vendor lists that matter this month: ${listOf(builders.slice(0, 4).map((x) => x + "'s"))}.`;
+  const tags = [...new Set(builders.map(tag).filter(Boolean))].slice(0, 3).map((t) => '#' + t).join(' ');
+  return [lead, ['Who Won', ...facts].join('\n'), ['Bottom Line', why].join('\n'), 'Your Turn: who takes the next one?', '♻️ Repost if your team sells to these builders.\n✅ Follow this page: project awards and tenders every day.',
+    'Sources on the card. Counts and sums: World Trade Pro project tracker.', ctaLine, tags].filter(Boolean).join('\n\n');
 }
 
 // Card v2 (owner 2026-11-28 '学习一下他的设计感' -> '换新版'): layout learned from a "Mozambique: the global race for gas"

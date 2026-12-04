@@ -52,6 +52,8 @@
       "deepPerDay": 1,
       "marketCardDays": [1, 3, 5],
       "_marketCard": "2026-11-27 owner ('每周 2–3 次', '其他时间还是发单个项目卡'): on these UTC weekdays (0 = Sunday) the first slot is a 'Who builds X' market card (who_builds.mjs, one market, several builders, our verified awards of the last 30 days); the other slots stay single project cards. [] = off.",
+      "benchCard": true,
+      "_benchCard": "2026-12-04 owner ('推送'): deep cards use the who-builds / who-will-build card (bench_card.mjs: one accent colour per project type, heavy capitals, outlined rows) for a bid race or a won contract; false = the old brief card for all.",
       "deepWhoText": true,
       "_deepWhoText": "true = deep cards use the contractor-led headline and the Key facts / Why it matters post text (deep_post.mjs). Owner switched it on 2026-11-27 ('深度卡的新文字也打开吧').",
       "ctaLine": "🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.",

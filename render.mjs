@@ -19,6 +19,7 @@ import { officialPhoto } from './official_photo.mjs';
 import { deepBriefHtml, trackerRows, chartFor } from './deep_card.mjs';
 import * as variants from './deep_variants.mjs';
 import { deepPostBlocks } from './deep_post.mjs';
+import { benchCardHtml, benchKind } from './bench_card.mjs';
 import { THEMES, renderWhoBuilds, whoBuildsPost } from './who_builds.mjs';
 let trackerCache90 = null;
 let trackerCache = null;   // our tracker's last 30 days, fetched once per run for the deep cards' charts
@@ -543,14 +544,16 @@ for (const f of files) {
     const hero = k === 'ranking' ? null : k === 'pipeline' ? variants.pipeline(facts, trackerCache) : variants[k]?.(facts, trackerCache90);
     const opts = hero ? { ...hero } : { chart: chartFor(facts, trackerCache, DATE) };
     await page.setViewportSize({ width: 1080, height: 1350 });
-    await drawOwn(page, deepBriefHtml(facts, { ...opts, who: cfg.accounts.infra.deepWhoText === true, today: DATE, timeline: variants.timelineOf(facts.keyDates), photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
+    const bench = cfg.accounts.infra.benchCard === false ? '' : benchKind(facts);
+    if (bench) await drawOwn(page, benchCardHtml(facts, { photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
+    else await drawOwn(page, deepBriefHtml(facts, { ...opts, who: cfg.accounts.infra.deepWhoText === true, today: DATE, timeline: variants.timelineOf(facts.keyDates), photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: out, clip: { x: 0, y: 0, width: 1080, height: 1350 } });
     if (ph) { imageCredit = '📷 ' + credit; rmSync(join(IMG, p.officialPhoto.file), { force: true }); }
     // 2026-11-27 owner ("改深度卡和帖子文字"): the post text is a short brief - hook naming the companies, dated Key facts, Why it matters
     // switch: accounts.infra.deepWhoText (off until the owner approves; 2026-11-27 he moved on to the market card first)
     if (cfg.accounts.infra.deepWhoText === true) p.blocks = deepPostBlocks(facts, { rows90: trackerCache90 || [], source: facts.source, flagPrefix: p.headPrefix || '' });
-    kind = 'card'; deepDone = true; factCard = false; why = 'deep data card (' + (hero ? k : 'ranking') + (ph ? ', ' + p.officialPhoto.note : ', no photo') + ')' + (p.deepCheck ? '; ' + p.deepCheck : '');
+    kind = 'card'; deepDone = true; factCard = false; why = 'deep data card (' + (bench ? 'who-builds card, ' + bench : hero ? k : 'ranking') + (ph ? ', ' + p.officialPhoto.note : ', no photo') + ')' + (p.deepCheck ? '; ' + p.deepCheck : '');
   }
   if (factCard && kind === 'card' && cfg.accounts.infra.officialPhotos !== false) {
     if (p.officialPhoto && existsSync(join(IMG, p.officialPhoto.file))) {   // already found by pick_official.mjs (photo first)

@@ -282,5 +282,8 @@ export async function checkAgainstSource(ctx, url, f) {
   const ow = String(f.owner || '').replace(/\([^)]*\)/g, ' ').split(/[\s,;]+/).find((w) => w.length >= 3 && !/^(the|and|of|group|limited|company|corp|inc|ltd)$/i.test(w)) || '';
   const oOk = ow && new RegExp(String.raw`\b` + escRe(ow), 'i').test(text);
   notes.push(oOk ? 'owner found' : `owner "${ow}" NOT found`);
-  return { ok: !!(vOk && cOk && oOk), notes };
+  let bOk = true;
+  for (const b of f.bidders || []) { const w = String(b).split(/[\s,;()]+/).find((x) => x.length >= 3) || ''; if (!w || !text.toLowerCase().includes(w.toLowerCase())) { bOk = false; notes.push(`bidder "${b}" NOT found`); } }
+  if ((f.bidders || []).length && bOk) notes.push('bidders found');
+  return { ok: !!(vOk && cOk && oOk && bOk), notes };
 }
