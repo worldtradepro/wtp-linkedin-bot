@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-04",
+ "slug": "buyer-briefing-2026-w49",
+ "model": "claude-opus-5-5 (Claude subscription)",
+ "blocked": false,
+ "why": "",
+ "before": {
+  "suppliers": 14,
+  "flows": 3,
+  "top": 3
+ },
+ "after": {
+  "suppliers": 14,
+  "flows": 3,
+  "top": 3
+ },
+ "removed": {
+  "suppliers": [],
+  "flows": [],
+  "top": [],
+  "question": false,
+  "guide": false
+ },
+ "notes": [
+  "Deal 1 Prysmian/IPTO: the material supports cable engineering, manufacture and installation for the Dodecanese and North Aegean links. Keep.",
+  "Deal 3 Prysmian/Terna: a new framework contract for grid work, not marked as an extension. Keep.",
+  "Deals 5 and 6 Siemens Gamesa: two separate offshore turbine orders from different buyers. The 1,035 MW figure matches deal 6. Keep both.",
+  "Deals 8 and 2 Vestas: different capacities (292.5 MW vs 141 MW) and different dates, so they are not the same deal. Deal 2 has no named buyer, but the turbine supply is supported. Keep both.",
+  "Deal 4 Baker Hughes LNG Canada Phase 2: compression equipment matches the role. Keep.",
+  "Deal 7 Baker Hughes/INPEX: the 'Subsea contract' text is vague but matches the material. Keep.",
+  "Deal 9 Samsung E&A: EPC work on a fertiliser plant, as the material says. Keep.",
+  "Deal 15 Doosan/KOSPO: consortium-lead EPC for a 500 MW plant is supported. The duplicate SNT row (deal 14) was rightly left out. Keep.",
+  "Deal 12 HD Hyundai Samho/Asyad: matches the material on vessels and value. Keep.",
+  "Deal 16 Perenti/Endeavour: 'Phase 2' could mean a follow-on contract, but the material does not call it an extension or renewal. Keep.",
+  "Deal 10 Chinese contractors/ANESRIF: the supplier is not named, but this is construction work and the 341 km figure is supported. Keep.",
+  "Deal 52 Sungrow/Actuate: equipment for a 1.5 GWh storage pipeline is supported. Keep.",
+  "The editor correctly left out the charters (23, 27, 31), the in-house deal (35), the fuel supply (38), the losing bidder (46) and the contract awarder (55).",
+  "Top 1: the steel pipe and switchgear figures match the price index data. There is no price forecast. Keep.",
+  "Top 2: buyers_this_week is 2 for both turbine makers, and the 1,035 MW figure is supported. Keep.",
+  "Top 3: the Hormuz mines, the projectile strike and Brent at $96.20 are supported by flows 7, 8 and 9. Keep.",
+  "Flow 9: the facts match the source and the topic is shipping-route risk. The added line is general advice with no new claim. Keep.",
+  "Flow 14: tariffs and freight rates match the source. Keep.",
+  "Flow 10: the canal easing and short window of relief match the source. 'Routings could change' is a mild inference from 'short-lived'. Keep.",
+  "Question: the 7.1% and 21.7% figures are in the price data, and it accuses no supplier. Keep.",
+  "Guide: the blurb matches the guide summary (what it covers, fee types, lock-in, exit and data risks). Keep."
+ ]
+}
