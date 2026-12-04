@@ -1,0 +1,70 @@
+// Builds one globe episode for a publication date: DAILY PROJECT GLOBE (list of the day before) or WHO MAKES IT? (supplier counts),
+// in the 3 : 1 rotation set in config.json "globe" (owner 2026-12-03: 项目地球为主, supplier 为辅, 三比一).
+//   node globe/build.mjs [--date YYYY-MM-DD] [--type project|supplier] [--out dir]
+// Writes <out>/manifest.json + episode.mp4 + caption.txt (+ script/dots json). Exit 0 built · 3 nothing to post today (reason in manifest) · 1 error.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { addTimeline } from './timeline.mjs';
+import { supplierEpisode } from './supplier_episode.mjs';
+import { projectEpisode } from './project_episode.mjs';
+const H = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.join(H, '..');
+const arg = (k) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : null; };
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8')).globe;
+const STATE = path.join(ROOT, 'state', 'globe.json');
+const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : { projectNo: 0, supplierNo: 0, catIndex: 0, runs: {} };
+const P = arg('date') || new Date().toISOString().slice(0, 10);
+const dayBefore = new Date(Date.parse(P + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10);
+const cycleIdx = Math.floor((Date.parse(P) - Date.parse(cfg.startDate)) / 86400000);
+const type = arg('type') || cfg.cycle[((cycleIdx % cfg.cycle.length) + cfg.cycle.length) % cfg.cycle.length];
+const out = arg('out') || path.join(ROOT, 'reports', 'out', 'globe', P);
+fs.mkdirSync(out, { recursive: true });
+const write = (f, v) => fs.writeFileSync(path.join(out, f), typeof v === 'string' ? v : JSON.stringify(v, null, 1));
+
+async function feed() {
+  const secret = process.env.WTP_BOT_SECRET ? '&secret=' + encodeURIComponent(process.env.WTP_BOT_SECRET) : '';
+  const url = `https://worldtradepro.com/wp-json/wtp/v1/opportunities?report_type=epc${secret}`;
+  const headers = { 'user-agent': 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)', ...(process.env.WTP_CF_BYPASS ? { 'x-wtp-bot': process.env.WTP_CF_BYPASS } : {}) };
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch(url, { headers });
+      const t = await r.text();
+      if (r.ok && t.includes('"items"')) return JSON.parse(t).items;
+      console.log('feed answered', r.status, t.length, 'bytes');
+    } catch (e) { console.log('feed error', e.message); }
+    await new Promise((res) => setTimeout(res, 15000 * (i + 1)));
+  }
+  throw new Error('site feed not reachable (host firewall?)');
+}
+
+let ep, meta;
+if (type === 'project') {
+  const no = state.projectNo + 1;
+  const r = await projectEpisode({ items: await feed(), day: dayBefore, no });
+  write('checked.json', r.checked);
+  if (r.skip) { write('manifest.json', { date: P, type, skip: r.skip }); console.log('SKIP:', r.skip); process.exit(3); }
+  ep = r; meta = { no, day: dayBefore };
+} else {
+  const no = state.supplierNo + 1;
+  const cats = cfg.categories;
+  let lastErr;
+  for (let k = 0; k < cats.length; k++) {   // a category that no longer passes the rules is skipped, not fatal
+    const idx = (state.catIndex + k) % cats.length;
+    try { ep = supplierEpisode(cats[idx], no); meta = { no, category: cats[idx], catIndex: idx }; break; } catch (e) { lastErr = e; console.log('skip category:', e.message); }
+  }
+  if (!ep) throw lastErr;
+}
+const script = addTimeline(ep.script);
+write('script.json', script); write('dots.json', ep.dots); write('caption.txt', ep.caption);
+const sh = (cmd, args) => execFileSync(cmd, args, { stdio: 'inherit' });
+sh(process.env.PYTHON || 'python3', [path.join(H, 'music.py'), path.join(out, 'script.json'), path.join(out, 'music.wav')]);
+sh('node', [path.join(H, 'record.mjs'), path.join(out, 'script.json'), path.join(out, 'dots.json'), path.join(out, 'silent.mp4')]);
+const file = `${type === 'project' ? 'daily-project-globe' : 'who-makes-it'}-${String(meta.no).padStart(3, '0')}.mp4`;
+sh('ffmpeg', ['-y', '-loglevel', 'error', '-i', path.join(out, 'silent.mp4'), '-i', path.join(out, 'music.wav'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', path.join(out, file)]);
+const mb = fs.statSync(path.join(out, file)).size / 1e6;
+if (mb > 19) throw new Error(`video is ${mb.toFixed(1)} MB, over the jsDelivr limit`);
+fs.rmSync(path.join(out, 'silent.mp4')); fs.rmSync(path.join(out, 'music.wav'));
+write('manifest.json', { date: P, type, ...meta, file, mb: +mb.toFixed(1), duration: script.duration, caption: ep.caption });
+console.log('built', file, mb.toFixed(1) + ' MB', script.duration + ' s');

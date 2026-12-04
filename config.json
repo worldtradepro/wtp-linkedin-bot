@@ -207,5 +207,18 @@
     "publicBase": "https://pub-78bdb7e1a97f4bb899a3aa9aa5b99372.r2.dev",
     "pushMode": "schedule",
     "paused": false
+  },
+  "globe": {
+    "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
+    "post": false,
+    "account": "main",
+    "slotUtc": "13:30",
+    "previewTo": "contact@worldtradepro.com",
+    "startDate": "2026-12-01",
+    "cycle": ["project", "project", "project", "supplier"],
+    "categories": ["Pipes, fittings and flanges", "Valves and actuators", "Pumps and compressors", "Transformers and reactors", "Cables and wires",
+      "Solar modules, inverters and parts", "Energy storage and batteries", "Explosion-proof (Ex) equipment", "Instruments and automation",
+      "Castings, forgings and fasteners", "Port, lifting and conveying equipment", "Drilling, wellhead and downhole", "Marine equipment",
+      "Boilers and turbines", "Pressure vessels and reactors", "Hydrogen and CCUS"]
   }
 }

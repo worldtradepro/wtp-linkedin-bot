@@ -1,0 +1,150 @@
+name: globe
+
+# Daily globe video for the main LinkedIn page (owner 2026-12-03): DAILY PROJECT GLOBE (5 checked "money moved" projects of the
+# day before) and WHO MAKES IT? (supplier counts by place), 3 : 1 rotation from config.json "globe".
+# Steps: [project days: probe the site] -> build (Claude checks each project on the web, software-WebGL render, music) ->
+# mp4 on the images branch (jsDelivr URL) -> preview e-mail to the owner -> Buffer ONLY when config.json globe.post is true.
+# Scheduled runs start hours late on this repo, so there are several triggers; a run that finds the day done stops at once.
+# Pause switch: Settings -> Secrets and variables -> Actions -> Variables -> GLOBE_PAUSED = true
+
+on:
+  schedule:
+    - cron: '41 0 * * *'
+    - cron: '41 3 * * *'
+    - cron: '41 6 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Publication date YYYY-MM-DD (default: today UTC)'
+        required: false
+      type:
+        description: 'Force project or supplier (default: the rotation)'
+        required: false
+      dry_run:
+        description: 'Test: build + preview mail, no Buffer, state not saved'
+        type: boolean
+        default: false
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: globe
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: ${{ vars.GLOBE_PAUSED != 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      WTP_BOT_SECRET: ${{ secrets.WTP_BOT_SECRET }}
+      WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}   # owner's Claude subscription: web check of every project card
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}               # SES: preview mail to the owner
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Date, type, already done?
+        id: d
+        run: |
+          DATE="${{ github.event.inputs.date }}"; [ -z "$DATE" ] && DATE=$(date -u +%F)
+          TYPE="${{ github.event.inputs.type }}"
+          if [ -z "$TYPE" ]; then
+            TYPE=$(node -e "const c=require('./config.json').globe;const i=Math.floor((Date.parse('$DATE')-Date.parse(c.startDate))/864e5);console.log(c.cycle[((i%c.cycle.length)+c.cycle.length)%c.cycle.length])")
+          fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "type=$TYPE" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event.inputs.dry_run }}" != "true" ] && node -e "process.exit(require('./state/globe.json').runs?.['$DATE'] ? 0 : 1)" 2>/dev/null; then
+            echo "$DATE already done"; echo "todo=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "todo=yes" >> "$GITHUB_OUTPUT"; echo "$DATE: $TYPE"
+      - name: Probe the site (project days only)
+        id: probe
+        if: ${{ steps.d.outputs.todo == 'yes' && steps.d.outputs.type == 'project' }}
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
+      - uses: actions/setup-node@v4
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        with:
+          node-version: 22
+      - name: Install
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg python3-numpy python3-scipy
+          if [ "${{ steps.d.outputs.type }}" = project ]; then npm install -g @anthropic-ai/claude-code@latest && claude --version; fi
+      - name: Build the episode
+        id: build
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        run: |
+          set +e
+          node globe/build.mjs --date ${{ steps.d.outputs.date }} --type ${{ steps.d.outputs.type }}
+          code=$?
+          set -e
+          if [ $code -eq 3 ]; then echo "::notice::nothing to post today (see the preview mail)"; echo "built=skip" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ $code -eq 0 ] || exit $code
+          echo "built=yes" >> "$GITHUB_OUTPUT"
+      - name: Put the video on the images branch
+        id: img
+        if: ${{ steps.build.outputs.built == 'yes' }}
+        run: |
+          set -e
+          DATE=${{ steps.d.outputs.date }}
+          git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
+          git fetch origin images
+          git worktree add -B images ../_images origin/images
+          mkdir -p "../_images/globe/$DATE"
+          cp reports/out/globe/$DATE/*.mp4 "../_images/globe/$DATE/"
+          cd ../_images
+          git add -A
+          git diff --cached --quiet || git commit -m "globe $DATE"
+          git push origin HEAD:images
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Preview mail (+ Buffer when globe.post is on)
+        if: ${{ steps.build.outputs.built != '' }}
+        env:
+          IMAGES_SHA: ${{ steps.img.outputs.sha }}
+        run: node globe/publish.mjs --date ${{ steps.d.outputs.date }} ${{ github.event.inputs.dry_run == 'true' && '--no-buffer' || '' }}
+      - name: Save state
+        if: ${{ steps.build.outputs.built != '' && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
+          git add state/globe.json
+          git diff --cached --quiet && exit 0
+          git commit -m "globe state ${{ steps.d.outputs.date }}"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+
+  retry:
+    needs: run
+    if: ${{ failure() && needs.run.outputs.blocked == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+        run: |
+          case "$ATTEMPT" in
+            1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+            *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+          esac
+          gh workflow run globe.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT -f date="${{ github.event.inputs.date }}" -f type="${{ github.event.inputs.type }}" -f dry_run="${{ github.event.inputs.dry_run || 'false' }}"

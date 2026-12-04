@@ -1,0 +1,79 @@
+// After globe/build.mjs and the images-branch upload: e-mails the owner a preview (video link + caption + what was checked) and,
+// ONLY when config.json globe.post is true, books the video on the main LinkedIn page via Buffer at globe.slotUtc.
+// Owner 2026-12-03: deploy on GitHub; posting starts after the one-week series test (~12-09) - until then post stays false.
+//   IMAGES_SHA=<sha> node globe/publish.mjs --date YYYY-MM-DD [--no-buffer] [--no-mail]
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { sendMail } from '../ses_mail.mjs';
+const H = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.join(H, '..');
+const arg = (k) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : null; };
+const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
+const cfg = all.globe;
+const P = arg('date') || new Date().toISOString().slice(0, 10);
+const dir = path.join(ROOT, 'reports', 'out', 'globe', P);
+const man = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.json'), 'utf8'));
+const STATE = path.join(ROOT, 'state', 'globe.json');
+const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : { projectNo: 0, supplierNo: 0, catIndex: 0, runs: {} };
+const repo = process.env.GITHUB_REPOSITORY || 'worldtradepro/wtp-linkedin-bot';
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+let postId = null, dueAt = null;
+const url = man.file ? `https://cdn.jsdelivr.net/gh/${repo}@${process.env.IMAGES_SHA}/globe/${P}/${man.file}` : null;
+if (man.file && cfg.post && !process.argv.includes('--no-buffer')) {
+  const KEY = process.env.BUFFER_API_KEY;
+  const gql = async (query, variables) => {
+    const r = await fetch('https://api.buffer.com', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY }, body: JSON.stringify({ query, variables }) });
+    const b = await r.json().catch(() => ({}));
+    if (!r.ok || b.errors) throw new Error(`Buffer ${r.status}: ${JSON.stringify(b.errors || b).slice(0, 300)}`);
+    return b.data;
+  };
+  const head = await fetch(url, { method: 'HEAD' });
+  if (!head.ok || !/video/.test(head.headers.get('content-type') || '')) throw new Error(`video URL not ready: ${head.status} ${head.headers.get('content-type')}`);
+  const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const want = norm(all.buffer.channels[cfg.account || 'main']);
+  let channelId = null;
+  for (const o of (await gql('query { account { organizations { id } } }')).account.organizations) {
+    const ch = (await gql('query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id name service } }', { id: o.id })).channels;
+    const hit = ch.filter((c) => /linkedin/i.test(c.service)).find((c) => norm(c.name) === want);
+    if (hit) { channelId = hit.id; break; }
+  }
+  if (!channelId) throw new Error('Buffer LinkedIn channel not found');
+  let due = Date.parse(`${P}T${cfg.slotUtc}:00Z`);
+  if (due < Date.now() + 15 * 60000) { console.log('slot already passed today - not booked'); }
+  else {
+    const input = { text: man.caption, channelId, schedulingType: 'automatic', mode: 'customScheduled', dueAt: new Date(due).toISOString(),
+      assets: [{ video: { url, metadata: { thumbnailOffset: 100 } } }] };
+    const res = (await gql(`mutation($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }`, { input })).createPost;
+    if (!res.post) throw new Error('Buffer refused: ' + (res.message || res.__typename));
+    postId = res.post.id; dueAt = res.post.dueAt;
+    // a green run is not proof (2026-10-01 lesson): read the post back
+    const back = (await gql('query($id: PostId!) { post(input: { id: $id }) { id status dueAt } }', { id: postId })).post;
+    if (!back || !back.dueAt) throw new Error('booked post not found on read-back');
+    console.log('booked', postId, back.status, back.dueAt);
+  }
+}
+
+if (!process.argv.includes('--no-mail')) {
+  const checked = fs.existsSync(path.join(dir, 'checked.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'checked.json'), 'utf8')) : [];
+  const title = man.skip ? `Globe ${P}: nothing posted - ${man.skip}`
+    : `${man.type === 'project' ? 'Daily Project Globe' : 'WHO MAKES IT?'} No. ${String(man.no).padStart(3, '0')} - ${postId ? 'booked for ' + dueAt : 'preview, not posted'}`;
+  const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5">
+<p><b>${esc(title)}</b></p>
+${url ? `<p><a href="${url}">Watch the video</a> (${man.duration} s, ${man.mb} MB)</p>` : ''}
+${man.caption ? `<p><b>Post text</b></p><pre style="white-space:pre-wrap;font-family:Arial,sans-serif">${esc(man.caption)}</pre>` : ''}
+${checked.length ? `<p><b>Fact check</b> (each item was checked against its sources before it could go on a card)</p><ul>${checked.map((c) =>
+    `<li>${c.ok ? '✅' : '❌'} ${esc(c.name)} - ${esc(c.reason || c.skip || '')}${(c.sources || []).slice(0, 2).map((s) => ` <a href="${esc(s)}">source</a>`).join('')}</li>`).join('')}</ul>` : ''}
+<p style="color:#777">${cfg.post ? 'Posting is ON.' : 'Posting is OFF (preview only). Turn on: config.json globe.post = true.'} If something is wrong after it posts, delete the post on LinkedIn.</p></div>`;
+  await sendMail({ to: cfg.previewTo, subject: title, html });
+  console.log('preview mailed');
+}
+
+if (man.file) {
+  // episode numbers count only what really went out (previews keep No. 001 until posting starts); categories rotate anyway
+  if (postId) { if (man.type === 'project') state.projectNo = man.no; else state.supplierNo = man.no; }
+  if (man.type === 'supplier') state.catIndex = man.catIndex + 1;
+}
+state.runs[P] = { type: man.type, no: man.no || null, file: man.file || null, skip: man.skip || null, url, postId, dueAt };
+fs.writeFileSync(STATE, JSON.stringify(state, null, 1));
