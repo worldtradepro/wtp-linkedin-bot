@@ -1,5 +1,26 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-04 23:16 UTC - write, model claude-haiku-5-5, rows 26
+{'page unreadable': 9, 'full': 17, 'differ': 17}
+
+- Hualilán Gold Mine (11142) | server None / haiku full | differs: value [ | 30.3 million], contractors [[] | ['Hannam & Partners']]
+- Infinite Loop European Facility (11127) | server None / haiku full | differs: capacity [ | 70,000 metric tons per year], event_type [Award | Study/FEED], contractors [[] | ['Técnicas Reunidas, S.A.', 'Loop Industries, Inc.']]
+- APMC India Renewable Platform – Karnataka Solar (11125) | server None / haiku full | differs: owner [A.P. Moller Capital | A.P. Moller Capital (Aften Energy platform)]
+- SoftBank Rockdale Data Center Campus (11116) | server None / haiku full | differs: event_type [Other | Permit/Approval]
+- Sabodala-Massawa Underground Mining Phase 2 (11114) | server None / haiku full | differs: contractors [['African Underground Mining Services'] | ['African Underground Mining Services (AUMS), a Perenti Ltd unit']]
+- Baltica 2 Offshore Wind Farm (11106) | server None / haiku full | differs: owner [ | PGE and Ørsted (project partners)], contractors [['Van Oord'] | ['Van Oord', 'Grupa Przemysłowa Baltic']]
+- Troilus Gold-Copper Mining Fleet (11102) | server None / haiku full | differs: capacity [40 haul trucks | 40 haul trucks (320 t class) and four hydraulic shovels], value [ | CAD 455 million]
+- Bellville Graphene Plant (11100) | server None / haiku full | differs: capacity [ | approximately 60 tons per year initially (six Hyperion reactors)], contractors [['Western International Gas & Cylinders, Inc.'] | ['ARCO/Murray', 'Western International Gas & Cylinders, Inc.']]
+- ERock Generators for Texas Data Center Campus (11099) | server None / haiku full | differs: capacity [486 MW | 486 MW of load]
+- McCloud Generation Facility (Meta El Paso) (11098) | server None / haiku full | differs: capacity [366 MW | 366 MW natural gas-fired], value [ | USD 500 million], contractors [[] | ['Enchanted Rock']]
+- Delfin FLNG Project (11097) | server None / haiku full | differs: event_type [Permit/Approval | Renewal/Extension]
+- Kenai LNG Import Facility (11096) | server None / haiku full | differs: contractors [['Chugach Electric Association'] | []]
+- Hartlepool Advanced Nuclear Plant (Xe-100) (11093) | server None / haiku full | differs: owner [X-energy and Centrica | Centrica and X-energy], event_type [Permit/Approval | Other], contractors [['X-energy'] | []]
+- Upper Calliope Solar Farm (11085) | server None / haiku full | differs: 
+- Co-located Battery at Australia's Largest Solar Farm (11084) | server None / haiku full | differs: owner [ | Energy Vault], capacity [ | 200 MW / 400 MWh]
+- RWE Weisweiler Combined-Cycle Gas Plant (11078) | server None / haiku full | differs: contractors [[] | ['Técnicas Reunidas']]
+- TePu-TuNai Gas Field Cluster (11067) | server None / haiku full | differs: owner [Shell | Sarawak Shell Berhad], capacity [ | 180 MMcfd peak (Teja-Pepulut)]
+
 ## 2026-12-04 17:00 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
