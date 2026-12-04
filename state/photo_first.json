@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-02",
-      "search": "brave",
-      "checked": 10,
-      "photos": 0,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Dangote Refinery",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "Greenfield Refinery",
-          "result": "no official page found"
-        },
-        {
-          "rank": 3,
-          "project": "Dangote Refinery",
-          "result": "no official page found"
-        },
-        {
-          "rank": 4,
-          "project": "Petro Rabigh Bottom-of-the-Barrel Upgrade",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 5,
-          "project": "Høyanger K5 Hydropower Plant",
-          "result": "no official page found"
-        },
-        {
-          "rank": 6,
-          "project": "HDF Energy BaseBlue Hydrogen Project",
-          "result": "official page hdf-energy.com: only the site's default banner"
-        },
-        {
-          "rank": 7,
-          "project": "DayOne and Sembcorp MoU",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 8,
-          "project": "Construction works on a connection line between Subotica - Bogojevo - State Border rail line and Novi Sad - Odzaci - Bogojevo rail line with reconstruction of Bogojevo railway station",
-          "result": "no official page found"
-        },
-        {
-          "rank": 9,
-          "project": "Supply and delivery of chemical fertilizers (urea and NPK) for the 2026-2027 rice season – Alaotra Mangoro and Sofia",
-          "result": "no official page found"
-        },
-        {
-          "rank": 10,
-          "project": "Construction of Bulking Facility for Feed Storage, Pasture Area with Solar Powered Boreholes and Perimeter Fencing for No. Producer-Clusters in Jalingo",
-          "result": "no official page found"
-        }
-      ],
-      "kept": [
-        "infra-1: Dangote Refinery (fact card)",
-        "infra-2: Greenfield Refinery (fact card)"
-      ]
-    },
-    {
       "date": "2026-11-03",
       "search": "brave",
       "checked": 10,
@@ -3900,6 +3838,172 @@
         "infra-2: Dama Solar Project (photo)",
         "infra-3: Tasmanian Island Wind Farm (900 MW) (photo)",
         "infra-4: Shaft deepening at JSW S.A. KWK Borynia-Zofiówka, Borynia shaft II, two-sided inlet at 1120 m (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "market": "offshoreog",
+      "deepKind": "ranking",
+      "search": "brave",
+      "checked": 4,
+      "photos": 2,
+      "deep": 1,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Asyad LNG Carrier Newbuild Order",
+          "result": "deep card (value found in source; owner found)"
+        },
+        {
+          "rank": 2,
+          "project": "Adani Transmission Conductor Supply MoU",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "Project Argo",
+          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
+        },
+        {
+          "rank": 4,
+          "project": "Starbase Data Center Fuel Cell Power",
+          "result": "not checked"
+        },
+        {
+          "rank": 5,
+          "project": "Golden Plains Wind Farm Expansion",
+          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
+        },
+        {
+          "rank": 6,
+          "project": "Žilina–Košice railway modernisation, Liptovský Mikuláš–Poprad-Tatry, stage 5: Liptovský Hrádok–Paludza",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "Fleeming Jenkin cable-laying vessel",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Bhivpuri Pumped Hydro Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Evalend Newcastlemax Newbuild Pair",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Eastern Minor Signalling Works Framework",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Marine works – Szczecin seaport access: ship passing siding on Świnoujście–Szczecin waterway",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Aqueduct works – Maintenance of distribution networks and structures, Romagna Acque Società delle Fonti",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Corpus Christi LNG Export Increase",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "OQ Natural Gas Liquids Extraction Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Vicuña Copper-Gold Project Stage One",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Grønnedal Rare Earths Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "PARCO Refinery Upgrade",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Rio Grande LNG Additional Liquefaction Trains",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "East Java Block Farm-out (Hidayah)",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "IMA Gasfield Platform",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "OranjeWind Inter-Array Cable Installation",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Teja and Pepulut Gas Fields Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Botas LNG Carrier Charter",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Southwest Nigeria Gas Pipeline Compressors",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Rem Offshore CSOV Delivery (Third Vessel)",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Fleetzero–AET Hybrid-Electric Offshore Vessel Retrofit",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "CIS Tender 9 Renewable Projects",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Travaux de construction de la ligne 161 kV LEGBASSITO - NOTSE - KPALIME",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Kimanis 100 MW Engine Power Plant",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Asyad LNG Carrier Newbuild Order (deep card + photo)",
+        "infra-2: Project Argo (photo)",
+        "infra-3: Golden Plains Wind Farm Expansion (photo)"
       ]
     }
   ]
