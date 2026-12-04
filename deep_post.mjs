@@ -77,6 +77,9 @@ export function otherWins(f, rows) {
   return out;
 }
 
+// named bidders of an open tender: from the tracker row, else from the checked research brief
+const CLS_ORDER = ['builder', 'owner', 'partner', 'feed', 'licensor', 'money', 'offtaker', 'other'];
+export const raceBidders = (f) => { if (Array.isArray(f.bidders) && f.bidders.length >= 2) return f.bidders; const b = /^S5/.test(String(f.stage || '')) ? [] : (f.brief?.parties || []).filter((p) => p.cls === 'bidder').map((p) => p.company); return b.length >= 2 ? b.slice(0, 5) : []; };
 // post blocks (render.mjs joins them with blank lines and adds the photo credit and the Project Alerts line before the hashtags)
 // 2026-12-04 owner (a Gulf BD VP's "$8bn. Abu Dhabi's next big gas plant has three teams in the race." post, "你要模仿下"): number first,
 // very short lines, arrow lists under three small headings (Who Is In / The Details / Bottom Line), a question for the reader, a repost
@@ -87,15 +90,16 @@ export function deepPostBlocks(f, { rows90 = [], source = '', flagPrefix = '' } 
   const src = source || f.source || 'public reports', reported = dayText(f.reportDate), val = valueText(f), what = eventWhat(f);
   const fin = (f.financing || '').split(', ').filter(Boolean).map(co);
   const others = otherWins(f, rows90);
-  const nB = Array.isArray(f.bidders) && !win ? f.bidders.length : 0;
+  const nB = win ? 0 : raceBidders(f).length;
   const head = `${flagPrefix ? flagPrefix + ' ' : ''}${val ? val + '. ' : ''}${nB >= 2 ? `${nB} bidders are in the race for ${ownerOf(f) && !unnamed(ownerOf(f)) ? poss(ownerOf(f)) + ' ' : 'the '}${eventWhat(f)}` : whoTitle(f)}.`.trim()
     + (con && others.length ? `\nAnd ${con} now has ${others.length + 1} projects in our tracker in 90 days.` : '');
-  const ev = win ? (ship ? 'order' : f.eventType === 'Study/FEED' ? 'FEED award' : 'award') : String(f.eventType || 'news').toLowerCase().replace(/\/.*$/, '');
+  const ev = win ? (ship ? 'order' : f.eventType === 'Study/FEED' ? 'FEED award' : 'award') : String(f.eventType || 'news').toLowerCase().replace(/\/.*$/, '').replace(/^other$/, 'news');
   const capNew = f.capacity && f.capacity.length <= 90 && !head.includes(f.capacity) ? f.capacity : '';   // not twice when the headline already says it
   const lead = `${reported ? 'On ' + reported + ' the ' + ev + ' was reported' : 'The ' + ev + ' is reported'}${capNew ? ': ' + capNew : ' by ' + src}.`;
 
   const c0 = co((f.contractors || '').split(', ')[0]), role = String(f.contractorRole || '').replace(/\s*\(.*\)$/, '');
-  const whoIn = [], bidders = Array.isArray(f.bidders) ? f.bidders : [], race = !win && bidders.length >= 2;
+  const whoIn = [], bidders = raceBidders(f), race = !win && bidders.length >= 2;
+  const bp = (f.brief?.parties || []).filter((p) => !(race && p.cls === 'bidder'));
   if (win) whoIn.push(`→ ${ship ? 'Shipyard' : f.eventType === 'Study/FEED' ? 'FEED' : 'Contractor'}: ${con}`);
   if (!unnamed(who)) whoIn.push(`→ ${win ? 'Client' : 'Owner'}: ${who}${where ? ' (' + where + ')' : ''}`);
   if (!win && !race && c0 && !unnamed(c0) && norm(c0) !== norm(who)) whoIn.push(`→ ${role && role.length <= 30 ? role[0].toUpperCase() + role.slice(1) : 'Also named'}: ${c0}`);
@@ -105,12 +109,19 @@ export function deepPostBlocks(f, { rows90 = [], source = '', flagPrefix = '' } 
     whoIn.push(`→ ${poss(con)} other work in our tracker: ${listOf(eg)}`);
   }
 
+  // the research brief names more companies than the tracker row: each with its role and, when the sources state it, a share or scope
+  if (bp.length >= 3) {
+    const have = whoIn.join(' ').toLowerCase();
+    for (const p of [...bp].sort((a, b) => CLS_ORDER.indexOf(a.cls) - CLS_ORDER.indexOf(b.cls)).slice(0, 7)) if (!have.includes(p.company.toLowerCase())) whoIn.push(`→ ${p.company}: ${p.role}${p.note ? ', ' + p.note : ''}`);
+  }
   const details = [];
+  for (const x of (f.brief?.packages || []).filter((x) => x.status !== 'awarded').slice(0, 3)) details.push(`→ ${x.package}: ${x.status}${x.date ? ', ' + x.date : ''}`);
+  for (const x of (f.brief?.next || []).slice(0, 2)) details.push(`→ ${x.when}: ${x.what}`);
   let kd = f.keyDates; if (typeof kd === 'string') { try { kd = JSON.parse(kd); } catch { kd = []; } }
   for (const x of (Array.isArray(kd) ? kd : []).filter((x) => /^\d{4}/.test(x?.date || '') && x?.label).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 3))
     details.push(`→ ${dayText(x.date)}: ${String(x.label).replace(/\s+/g, ' ').trim()}`);
   const ref = refFor(f);
-  if (ref) details.push(`→ Biggest packages on a ${ref.label.replace(/\s*\(.*\)$/, '').toLowerCase()}, typically: ${listOf(ref.packages.slice(0, 3).map((p) => `${p.name.toLowerCase()} (about ${p.share}%)`))}.`);
+  if (ref && !(f.brief?.packages || []).length) details.push(`→ Biggest packages on a ${ref.label.replace(/\s*\(.*\)$/, '').toLowerCase()}, typically: ${listOf(ref.packages.slice(0, 3).map((p) => `${p.name.toLowerCase()} (about ${p.share}%)`))}.`);
 
   const bottom = [race ? 'No award yet.' : soWhat(f)];
   if (race) bottom.push('Vendor lists form now, before the award: bidders ask suppliers for quotes at this stage.');
@@ -122,7 +133,7 @@ export function deepPostBlocks(f, { rows90 = [], source = '', flagPrefix = '' } 
     : where ? `♻️ Repost if your team bids in ${THE.test(where) ? 'the ' : ''}${where}.` : '♻️ Repost if your team bids on work like this.';
 
   const tags = [...new Set([tagOf(con), tagOf(who), tagOf(where)].filter(Boolean))].slice(0, 3);
-  return [head, lead, race ? ['Who Bid', ...bidders.map((b) => '→ ' + b)].join('\n') : '', whoIn.length ? ['Who Is In', ...whoIn].join('\n') : '', details.length ? ['The Details', ...details].join('\n') : '', ['Bottom Line', ...bottom].join('\n'),
+  return [head, lead, race ? ['Who Bid', ...bidders.map((b) => '→ ' + b + ((x) => (x?.note ? ` (${x.note})` : ''))((f.brief?.parties || []).find((p) => p.company === b)))].join('\n') : '', whoIn.length ? ['Who Is In', ...whoIn].join('\n') : '', details.length ? ['The Details', ...details].join('\n') : '', ['Bottom Line', ...bottom].join('\n'),
     `Your Turn: ${ask}`, `${repost}\n✅ Follow this page: project awards and tenders every day.`,
-    `Source: ${src}${reported ? ', ' + reported : ''}. Counts: World Trade Pro project tracker.`, tags.map((t) => '#' + t).join(' ')].filter(Boolean);
+    `Source: ${src}${reported ? ', ' + reported : ''}${f.brief ? `; World Trade Pro research brief (${f.brief.pages} public source pages read)` : ''}. Counts: World Trade Pro project tracker.`, tags.map((t) => '#' + t).join(' ')].filter(Boolean);
 }

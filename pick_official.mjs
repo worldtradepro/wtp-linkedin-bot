@@ -15,6 +15,7 @@ import { closeOcr, pictureWords, isLogoShot } from './image_search.mjs';
 import { stockPhoto } from './stock_photo.mjs';
 import { deepScore, checkAgainstSource, trackerRows, chartFor } from './deep_card.mjs';
 import { benchKind } from './bench_card.mjs';
+import { fetchBrief, checkedBrief } from './brief_facts.mjs';
 import { pickHero } from './deep_variants.mjs';
 import { pickTheme } from './who_builds.mjs';
 
@@ -67,12 +68,22 @@ const PREV_KIND = (() => { try { const d = JSON.parse(readFileSync(join(HERE, 's
 async function tryDeep(p) {
   if (!p.meta?.facts || !deepScore(p.meta.facts) || [...deep, ...hits].some((h) => sameSlot(h, p))) return false;
   const bars = chartFor(p.meta.facts, TRACKER, DATE).bars.length;
-  p.benchKind = A.benchCard === false ? '' : benchKind(p.meta.facts);
-  if (bars < 3 && !p.benchKind) { p.deepCheck = `only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, ${p.deepCheck}`); return false; }
+  const benchOn = A.benchCard !== false, briefOn = benchOn && A.briefFacts !== false && !!process.env.WTP_BOT_SECRET;
+  p.benchKind = benchOn ? benchKind(p.meta.facts) : '';
+  if (bars < 3 && !p.benchKind && !briefOn) { p.deepCheck = `only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, ${p.deepCheck}`); return false; }
   const chk = await checkAgainstSource(ctx, p.sourceUrl, p.meta.facts).catch((e) => ({ ok: false, notes: ['check failed: ' + String(e.message || e).slice(0, 60)] }));
   p.deepCheck = chk.notes.join('; ');
   console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: deep card check: ${p.deepCheck}`);
   if (!chk.ok) return false;
+  // 2026-12-04 owner ("接进来"): the project's research brief adds the other companies (bidders, partners, FEED) and the open packages;
+  // only what the brief's own source pages support is kept (brief_facts.mjs)
+  if (briefOn) {
+    const rid = p.meta.reportId || TRACKER.find((r) => String(r.project_name || '').replace(/\s+/g, ' ').trim() === p.headline && r.report_date === p.meta.reportDate)?.id;
+    const cb = await checkedBrief(ctx, await fetchBrief(cfg.site, process.env.WTP_BOT_SECRET, rid), { today: DATE, log: (m) => console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: ${m}`) }).catch(() => null);
+    if (cb) { p.meta.facts.brief = cb; p.deepCheck += `; research brief: ${cb.parties.length} companies found in ${cb.pages} source pages`; }
+    p.benchKind = benchKind(p.meta.facts);
+    if (bars < 3 && !p.benchKind) { p.deepCheck += `; only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, only ${bars} priced projects to compare`); return false; }
+  }
   if (!(await findPhoto(p))) { p.deepCheck += '; no real photo found'; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, no real photo`); return false; }
   const h = pickHero(p.meta.facts, { rows30: TRACKER, rows90: TRACKER90, peerChart: chartFor(p.meta.facts, TRACKER, DATE), avoid: PREV_KIND });
   p.deepKind = h?.kind || 'ranking';

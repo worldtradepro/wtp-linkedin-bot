@@ -21,6 +21,9 @@ const co = (s) => shortCo(s).replace(/(\s+(Co|S|S\.A|Ltd|Limited)\.?)+$/i, '').r
 
 // named bidders of a row that is still open (raw contractors JSON: [{name, role}]); a loser or the winner of a closed tender is not a bidder
 export function biddersOf(row) {
+  if (Array.isArray(row?.bidders) && row.bidders.length) return row.bidders;
+  const bb = /^S5/.test(String(row?.stage || '')) ? [] : (row?.brief?.parties || []).filter((p) => p.cls === 'bidder').map((p) => p.company);
+  if (bb.length >= 2) return bb.slice(0, 5);
   if (Array.isArray(row?.bidders)) return row.bidders;
   let c = row?.contractors; if (typeof c === 'string') { try { c = JSON.parse(c); } catch { c = []; } }
   if (!Array.isArray(c) || /^S5/.test(String(row.stage || ''))) return [];
@@ -28,7 +31,8 @@ export function biddersOf(row) {
   for (const x of c) { const n = co(x?.name || ''), role = String(x?.role || ''); if (n && /bid|shortlist|prequal|contender|consortium/i.test(role) && !/unsuccessful|lost|winning|successful/i.test(role) && !out.includes(n)) out.push(n); }
   return out.length >= 2 ? out.slice(0, 5) : [];
 }
-export const benchKind = (f, row = f) => (biddersOf(row).length ? 'race' : isWin(f) && !/^(chinese|local|foreign|various|several|multiple)\b|\b(contractors|companies|firms)$/i.test(builderOf(f)) && !/^$|unnamed|undisclosed|unknown/i.test(ownerOf(f)) && (f.capacity || f.financing || /d{4}/.test(String(f.keyDates || ''))) ? 'award' : '');
+const isOpen = (f) => !isWin(f) && !/^S5/.test(String(f.stage || '')) && (f.brief?.parties || []).length >= 3;
+export const benchKind = (f, row = f) => (biddersOf(row).length ? 'race' : isOpen(f) ? 'open' : isWin(f) && !/^(chinese|local|foreign|various|several|multiple)\b|\b(contractors|companies|firms)$/i.test(builderOf(f)) && !/^$|unnamed|undisclosed|unknown/i.test(ownerOf(f)) && (f.capacity || f.financing || /d{4}/.test(String(f.keyDates || ''))) ? 'award' : '');
 
 // owner 2026-12-04: "一个颜色有点过度单调" -> "每一个类型的项目可以是一个颜色": the accent belongs to the project type, so the feed changes
 // colour from post to post and a reader learns that blue is ships, green is solar. All dark enough for white type on the bars.
@@ -42,15 +46,21 @@ export const accentFor = (f) => ACCENTS[artKey(f.sector, f.subsector, f.name, f.
 export function benchCardHtml(f, { row = null, accent = '', photo = '', photoCredit = '', cta = 'projects like this that match your product, sent the same day on WhatsApp.' } = {}) {
   const bidders = biddersOf(row || f), race = bidders.length > 0, con = builderOf(f), owner = ownerOf(f), val = valueText(f), what0 = eventWhat(f).replace(/\u00a0/g, ' '), what = owner && what0.toLowerCase().startsWith(owner.toLowerCase() + ' ') ? what0.slice(owner.length + 1) : what0;
   const reported = day(f.reportDate), ship = /^Shipyard/.test(f.contractorLabel || '');
-  const head = `Who ${race ? 'will build' : 'builds'} ${owner && !/unnamed|undisclosed|unknown/i.test(owner) ? poss(owner) + ' ' : 'the '}${val ? val + ' ' : ''}${what}?`;
-  const sub = [f.country, race ? `bids reported ${reported}` : `${ship ? 'order' : 'award'} reported ${reported}`, f.capacity && f.capacity.length <= 44 ? f.capacity : ''].filter(Boolean).join(' · ');
+  const open = !race && isOpen(f), bp = f.brief?.parties || [], grp = (c) => bp.filter((p) => p.cls === c);
+  const names = (a) => a.slice(0, 4).map((p) => p.company + (a.length <= 2 && p.note ? ` (${p.note})` : '')).join(a.length <= 2 ? ' + ' : ' · ');
+  const head = `Who ${race || open ? 'will build' : 'builds'} ${owner && !/unnamed|undisclosed|unknown/i.test(owner) ? poss(owner) + ' ' : 'the '}${val ? val + ' ' : ''}${what}?`;
+  const sub = [f.country, race ? `bids reported ${reported}` : open ? `${stageName(f.stage) || 'before award'}, reported ${reported}` : `${ship ? 'order' : 'award'} reported ${reported}`, f.capacity && f.capacity.length <= 44 ? f.capacity : ''].filter(Boolean).join(' · ');
   let kd = f.keyDates; if (typeof kd === 'string') { try { kd = JSON.parse(kd); } catch { kd = []; } }
   const dates = (Array.isArray(kd) ? kd : []).filter((x) => /^\d{4}/.test(x?.date || '') && x?.label).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 3)
     .map((x) => `${/^\d{4}-\d{2}-\d{2}/.test(x.date) ? day(x.date) : x.date}: ${String(x.label).replace(/\s+/g, ' ').trim().toLowerCase()}`).join(' · ');
-  const rows = race ? bidders.map((b, i) => [`Team ${i + 1}`, b])
-    : [[ship ? 'Shipyard' : f.eventType === 'Study/FEED' ? 'FEED' : 'Contractor', con], ['Client', owner], ['Money', f.financing], ['Scope', f.capacity && f.capacity.length <= 60 ? f.capacity : ''], ['Dates', dates]].filter(([, x]) => x).slice(0, 5);
-  const ref = refFor(f), packs = ref ? ref.packages.slice(0, 3) : [];
-  const bottom = race ? 'No award yet. Vendor lists form now, before the award: bidders ask suppliers for quotes at this stage.'
+  const others = grp('builder').filter((p) => !con || p.company.toLowerCase() !== con.toLowerCase());
+  const rows = race ? [...bidders.map((b, i) => [`Team ${i + 1}`, b + ((x) => (x?.note ? ` (${x.note})` : ''))(bp.find((p) => p.company === b))]), ['FEED', names(grp('feed'))]].filter(([, x]) => x).slice(0, 5)
+    : open ? [['Owner', names(grp('owner')) || owner], ['Partners', names(grp('partner'))], ['FEED', names(grp('feed'))], ['Licensor', names(grp('licensor'))], ['Picked so far', names(grp('builder'))], ['Money', names(grp('money')) || f.financing], ['Scope', f.capacity && f.capacity.length <= 60 ? f.capacity : '']].filter(([, x]) => x).slice(0, 5)
+    : [[ship ? 'Shipyard' : f.eventType === 'Study/FEED' ? 'FEED' : 'Contractor', con], ['Also building', names(others)], ['Client', owner], ['Partners', names(grp('partner'))], ['FEED', f.eventType === 'Study/FEED' ? '' : names(grp('feed'))], ['Money', names(grp('money')) || f.financing], ['Scope', f.capacity && f.capacity.length <= 60 ? f.capacity : ''], ['Dates', dates]].filter(([, x]) => x).slice(0, 5);
+  const openPk = (f.brief?.packages || []).filter((x) => x.status !== 'awarded').slice(0, rows.length >= 4 ? 2 : 3);
+  const dense = rows.length + (openPk.length >= 2 ? openPk.length : 0) >= 6;
+  const ref = openPk.length >= 2 ? null : refFor(f), packs = ref ? ref.packages.slice(0, 3) : [];
+  const bottom = open ? `${soWhat(f)} No builder is named yet: vendor lists form before the award.` : race ? 'No award yet. Vendor lists form now, before the award: bidders ask suppliers for quotes at this stage.'
     : `${soWhat(f)} The vendor list to get on is ${poss(con)}.`;
   const ac = accent || accentFor(f);
   const fs = head.length <= 40 ? 76 : head.length <= 58 ? 64 : head.length <= 82 ? 54 : 46;
@@ -73,8 +83,8 @@ h1{font:900 ${fs}px/1.0 'Montserrat';text-transform:uppercase;letter-spacing:-.0
 .sub{padding:10px 40px 0;font:700 25px/1.2 'Montserrat';color:var(--grey);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sec{margin:16px 28px 0;background:var(--or);color:#fff;border-radius:14px 14px 0 0;padding:10px 20px;font:800 30px/1.1 'Montserrat';display:flex;justify-content:space-between;align-items:center;gap:12px}
 .sec small{font:700 12px/1 'Montserrat';white-space:nowrap}
-.box{margin:0 28px;border:3px solid var(--or);border-top:0;border-radius:0 0 14px 14px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
-.r{border:3px solid var(--or);border-radius:16px;display:grid;grid-template-columns:290px 1fr;align-items:center;min-height:${rows.length <= 3 ? 82 : 66}px}
+.box{margin:0 28px;border:3px solid var(--or);border-top:0;border-radius:0 0 14px 14px;padding:${dense ? '9px 12px' : '12px 14px'};display:flex;flex-direction:column;gap:${dense ? 7 : 10}px}
+.r{border:3px solid var(--or);border-radius:16px;display:grid;grid-template-columns:290px 1fr;align-items:center;min-height:${dense ? 56 : rows.length <= 3 ? 82 : 66}px}
 .r b{font:900 30px/1 'Montserrat';color:var(--or);text-transform:uppercase;padding:0 0 0 22px}
 .r span{font:800 ${rowFs}px/1.05 'Montserrat';padding:8px 18px 8px 24px;border-left:3px solid var(--or);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .r span.s{font-size:${Math.min(rowFs, 28)}px;font-weight:700}
@@ -93,12 +103,13 @@ h1{font:900 ${fs}px/1.0 'Montserrat';text-transform:uppercase;letter-spacing:-.0
 ${photoCredit ? `<i>${esc(photoCredit)}</i>` : ''}</div>
 <h1>${esc(head)}</h1>
 <div class="sub">${esc(sub)}</div>
-<div class="sec">${esc(race ? `Bidders named, as reported ${reported}` : `Who is in, reported ${reported}`)}<small>© World Trade Pro Research</small></div>
+<div class="sec">${esc(race ? `Bidders named, as reported ${reported}` : open ? `Who is in so far, reported ${reported}` : `Who is in, reported ${reported}`)}<small>© World Trade Pro Research</small></div>
 <div class="box">${rows.map(([k, x]) => `<div class="r"><b>${esc(k)}</b><span${String(x).length > 34 ? ' class="s"' : ''}>${esc(x)}</span></div>`).join('')}</div>
+${openPk.length >= 2 ? `<div class="sec">Packages still to be let<small>Research brief, ${esc(day(f.brief.date))}</small></div><div class="box">${openPk.map((x) => `<div class="r"><b>${esc(x.status)}</b><span class="s">${esc(x.package)}${x.date ? ' · ' + esc(x.date) : ''}</span></div>`).join('')}</div>` : ''}
 ${packs.length ? `<div class="sec">What gets bought, typical share of build cost<small>Not this project’s contract</small></div><div class="box"><div class="pk">${packs.map((p) => `<div><b>${esc(p.share)}%</b><span>${esc(p.name)}</span></div>`).join('')}</div></div>` : ''}
 <div style="flex:0 1 20px"></div>
 <div class="bl"><b>Bottom line:</b> ${esc(bottom)}</div>
 <div class="cta"><b>Project Alerts:</b> ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>
-<div class="ft"><div>Sources: ${esc(f.source || 'public reports')}${reported ? ', ' + esc(reported) : ''}${ref ? '; package shares: ' + esc(ref.source || 'published reference') : ''}.</div><div><b>Own infographic © World Trade Pro Research</b><br>Share with credit · worldtradepro.com</div></div>
+<div class="ft"><div>Sources: ${esc(f.source || 'public reports')}${reported ? ', ' + esc(reported) : ''}${ref ? '; package shares: ' + esc(ref.source || 'published reference') : ''}${f.brief ? `; World Trade Pro research brief, ${esc(day(f.brief.date))} (${f.brief.pages} public source pages read)` : ''}.</div><div><b>Own infographic © World Trade Pro Research</b><br>Share with credit · worldtradepro.com</div></div>
 </body></html>`;
 }

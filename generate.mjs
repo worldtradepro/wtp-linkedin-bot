@@ -242,7 +242,7 @@ function projectPost(it, i, date, slot) {
     text: blocks.filter(Boolean).join('\n\n'),
     firstComment: !INFRA_LINKS ? '' : commentFor(it, [`🗂️ All projects with filters: ${utm('infrastructure', 'proj', date, i)}`, BODY_LINKS ? '' : countryLine(it, date, i)].filter(Boolean).join('\n')),
     image: 'screenshot', sourceUrl: it.source_url, sourceName: it.source_name || hostOf(it.source_url),
-    meta: { stage: it.stage, sector: it.sector, subsector: it.subsector, country: countryName(it.country), company: it.company_name || null, scale: it.scale || null, reportDate: it.report_date,
+    meta: { reportId: it.id || null, stage: it.stage, sector: it.sector, subsector: it.subsector, country: countryName(it.country), company: it.company_name || null, scale: it.scale || null, reportDate: it.report_date,
       facts: { ...factsOf(it), bidders: biddersOf(it), audience: audienceOf(it) } },   // render.mjs draws the fact card from these (fact_card.mjs)
   };
 }
