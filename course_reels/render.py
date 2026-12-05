@@ -3,7 +3,8 @@
 Page 1 (0-8.7 s): white boxes with the buyer / seller / "You connected them." lines, a dark box with the
 two numbers lines, an orange box with the monthly total (held ~2.5 s, cover frame at 7.8 s).
 Page 2 (8.7-12 s): dimmed footage, orange "Buying or selling X?", "Comment below 👇", a white form card
-(📦 What / ⚖️ How much / 📍 Where), then "This is the place to find your next buyer or seller. We take no cut."
+(📦 What / ⚖️ How much / 📍 Where), then one line "🤝 Find your next buyer or seller here."
+2026-12-05 owner: drop "We take no cut" (saying it makes people suspect it), fewer words, bigger form text.
 Works on Windows (Segoe UI Emoji) and on the Ubuntu runner (Noto Color Emoji, a bitmap font that only
 loads at size 109, so every emoji is drawn at 109 and scaled)."""
 import os, subprocess
@@ -93,7 +94,7 @@ def draw_cta_page(im, cta):
     cx = W // 2
     im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
     d = ImageDraw.Draw(im)
-    orange, ink, grey = (255, 140, 20, 245), (17, 17, 17), (110, 110, 110)
+    orange, ink, grey = (255, 140, 20, 245), (17, 17, 17), (85, 85, 85)
     for k, t in cta:
         if k == "cta":
             head, examples = t.split("|")
@@ -102,23 +103,22 @@ def draw_cta_page(im, cta):
             tw = d.textlength(head, font=fh)
             d.rounded_rectangle([cx - tw / 2 - 40, 400, cx + tw / 2 + 40, 520], 24, fill=orange)
             d.text((cx, 460), head, font=fh, fill=ink, anchor="mm")
-            rdraw(im, d, (cx, 600), "Comment below 👇", F(800, 58), (255, 255, 255))
+            rdraw(im, d, (cx, 610), "Comment below 👇", F(800, 62), (255, 255, 255))
             rows = [("📦", "What", examples), ("⚖️", "How much", "tonnes a month"), ("📍", "Where", "port or country")]
-            x0, x1, y0, rh = 110, 970, 670, 118
-            d.rounded_rectangle([x0, y0, x1, y0 + rh * 3 + 30], 26, fill=(255, 255, 255, 240))
+            x0, x1, y0, rh = 80, 1000, 690, 150
+            d.rounded_rectangle([x0, y0, x1, y0 + rh * 3 + 30], 28, fill=(255, 255, 255, 242))
             for i, (emo, lab, ex) in enumerate(rows):
                 yc = y0 + 15 + rh * (i + 0.5)
-                rdraw(im, d, (x0 + 40, yc), emo, F(700, 60), ink, anchor="lm")
-                d.text((x0 + 130, yc - 20), lab, font=F(800, 46), fill=ink, anchor="lm")
-                fe = F(500, 38)
-                while d.textlength(ex, font=fe) > x1 - x0 - 170: fe = F(500, fe.size - 2)
-                d.text((x0 + 130, yc + 26), ex, font=fe, fill=grey, anchor="lm")
-                if i < 2: d.line([x0 + 130, y0 + 15 + rh * (i + 1), x1 - 40, y0 + 15 + rh * (i + 1)], fill=(225, 225, 225), width=2)
+                rdraw(im, d, (x0 + 40, yc), emo, F(700, 72), ink, anchor="lm")
+                d.text((x0 + 150, yc - 28), lab, font=F(800, 56), fill=ink, anchor="lm")
+                fe = F(600, 48)
+                while d.textlength(ex, font=fe) > x1 - x0 - 190: fe = F(600, fe.size - 2)
+                d.text((x0 + 150, yc + 32), ex, font=fe, fill=grey, anchor="lm")
+                if i < 2: d.line([x0 + 150, y0 + 15 + rh * (i + 1), x1 - 40, y0 + 15 + rh * (i + 1)], fill=(220, 220, 220), width=2)
         else:
-            ls = t.split("|")
-            for i, x in enumerate(ls):
-                last = i == len(ls) - 1
-                rdraw(im, d, (cx, 1150 + 72 * i), x, F(800 if last else 700, 54), (255, 196, 90) if last else (255, 255, 255))
+            f2 = F(800, 56)
+            while rlen(d, t, f2) > 960: f2 = F(800, f2.size - 2)
+            rdraw(im, d, (cx, 1290), t, f2, (255, 196, 90))
 
 def state_png(ALL, lines, path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -161,7 +161,7 @@ def lines_for(row):
             (4.5, "small", f"📦 {t:,} T EVERY MONTH"), (5.3, "small", f"💵 {money(fee)} PER TONNE FINDER'S FEE"),
             (6.2, "total", f"💰 {money(t * fee)} a month"),
             (8.7, "cta", f"Buying or selling {row['head']}?|{row['ex']}"),
-            (9.9, "cta2", "🤝 This is the place to find|your next buyer or seller.|✅ We take no cut.")]
+            (9.9, "cta2", "🤝 Find your next buyer or seller here.")]
 
 def caption_for(row):
     plain = lambda x: x.split(" ", 1)[1]
@@ -179,7 +179,7 @@ Buying or selling {row['head']} right now? Put it in the comments 👇
 • how many tonnes a month
 • which port or country
 
-This is the place to find your next buyer or seller. We take no cut and vouch for no one."""
+This is the place to find your next buyer or seller. Always check who you deal with."""
 
 def render(row, shots, out, work):
     """shots: [(path, start_s, end_s), ...] adding up to 12 s"""
