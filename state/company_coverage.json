@@ -116,7 +116,15 @@
   "note": "Only web-search summaries of trade and financial press worked, and I did not open the NSE filings or BHEL's own site. Other possible wins (Hindalco power project Feb 2026, Ukai 800 MW, NLC Talcher) ha"
  },
  "Bilfinger": {
-  "note": "failed: model answer unusable: d UK maintenance and Ennskraftwerke jobs were left out as maintenance or unverified.\\\"}\",\"ttft_ms\":830,\"type\":\"result\",\"duration_ms\":2270"
+  "added": 3,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 3,
+  "had": 4,
+  "kinds": {
+   "press": 3
+  },
+  "note": "Trade press via web search worked. Bilfinger's own site, TED and exchange filings were not opened. The Hinkley Point C order (reported 2026-10-14) was left out because the source named no client or sc"
  },
  "Black & Veatch": {
   "added": 2,
@@ -130,7 +138,15 @@
   "note": "Business Wire press releases worked. Searches found no filings or tender portals for this unlisted company. Several results were only US Army Corps design IDIQs or municipal services, which I left out"
  },
  "Boskalis": {
-  "note": "failed: model answer unusable: ject is unclear. The Boskalis site and the TED portal were not opened directly.\\\"}\\n```\",\"ttft_ms\":896,\"type\":\"result\",\"duration_ms\":2078"
+  "added": 1,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 1,
+  "had": 5,
+  "kinds": {
+   "owner": 1
+  },
+  "note": "Web search worked and the Port of Gothenburg press release was found; Splash247 and AJOT blocked fetching, so I didn't open them. The news date comes from a search summary and the page itself was not "
  },
  "Burns & McDonnell": {
   "added": 1,
@@ -330,6 +346,61 @@
   },
   "note": "Web search and page fetches worked for Egyptian and Arabic press and for Zawya. Elsewedy's own news page and the EGX filings were not opened directly. A Kuwait 400 kV cable contract from Jan 2026 for "
  },
+ "Engineers India (EIL)": {
+  "added": 3,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 3,
+  "had": 2,
+  "kinds": {
+   "company": 1,
+   "press": 2
+  },
+  "note": "Press and EIL's own press page worked. NSE filings were not opened directly. Value figures for the Dangote items differ across secondary sources, and the country, date and value of the fertiliser item"
+ },
+ "Enppi": {
+  "added": 1,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 1,
+  "had": 2,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Trade press (MEED, Zawya, Algerian media) worked. Enppi has no exchange filings. No dated source gave the client or date for Enppi's Egyptian or other Gulf contracts. The Technip Energies JV plan was "
+ },
+ "FLSmidth": {
+  "added": 0,
+  "checked": "2026-12-05",
+  "dropped": 2,
+  "found": 2,
+  "had": 3,
+  "kinds": {},
+  "note": "Web search and trade press worked. FLS's own announcements page was too large to load, and GlobeNewswire returned 403, so I skipped both. The client and country are unnamed in both items, so they may "
+ },
+ "Fluor": {
+  "added": 3,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 3,
+  "had": 18,
+  "kinds": {
+   "company": 2,
+   "press": 1
+  },
+  "note": "Search results from Fluor's investor and newsroom pages, Business Wire releases, and trade press worked. I did not open EDGAR filings directly, so the Q3 backlog mention of gas power and critical mine"
+ },
+ "GE Vernova": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 15,
+  "kinds": {
+   "company": 2
+  },
+  "note": "GE Vernova's press pages and web search worked. I didn't find a tender portal or filing item beyond the earnings 8-Ks, which give no project-level detail. The Upper Sileru item comes from a search sum"
+ },
  "GS Engineering & Construction": {
   "added": 2,
   "checked": "2026-11-16",
@@ -340,6 +411,26 @@
    "press": 2
   },
   "note": "Press search worked. The DART filing mirror (chickstockfi, KRW 597.6bn amended supply contract dated 2026-11-11) returned 403, so it was skipped and its subject is unknown. Korean reports mention expe"
+ },
+ "GTT": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 16,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Only press coverage of GTT announcements was found, via web search. GTT's own pages and Euronext filings were not opened. The Hudong-Zhonghua five-LNGC order (MISC) looks like the existing 'MISC LNG C"
+ },
+ "Gulf Asia Contracting (GAC)": {
+  "added": 0,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 0,
+  "had": 1,
+  "kinds": {},
+  "note": "Searches found only the North Field West LNG EPC award (Feb 2026), which is already on your list. No other dated public source named Gulf Asia Contracting in a new in-scope project. I did not open the"
  },
  "HD Hyundai Heavy Industries": {
   "added": 3,
@@ -373,6 +464,29 @@
   },
   "note": "Only one aggregator article (itiger, 2025-11-21) gave a dated, usable contract. Other leads were left out: Phu Tan I in Vietnam has no named owner, the Tarbela and Cambodia pumped-storage items fall o"
  },
+ "Hassan Allam": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 2,
+  "kinds": {
+   "press": 2
+  },
+  "note": "MEED and Zawya via search worked. Zawya's Nefer Benban and NEOM port pages had no usable date or owner (the NEOM page returned 404), so I left them out. The Abu Qir desalination award (July 2025) fall"
+ },
+ "Hitachi Energy": {
+  "added": 5,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 5,
+  "had": 2,
+  "kinds": {
+   "company": 4,
+   "press": 1
+  },
+  "note": "Web search and Hitachi Energy press releases worked. The Hitachi Energy release pages were not opened directly, so some dates come from URL months, and values were found only for Elmed. Filings and te"
+ },
  "Hudong-Zhonghua Shipbuilding": {
   "added": 1,
   "checked": "2026-11-21",
@@ -395,8 +509,28 @@
   },
   "note": "Trade press and Korean media (Herald Corp, Korea Times, Korea Herald, LNG Prime) worked. I did not reach DART or the company news page, and found no dated source for 2026 data centre or Saudi transmis"
  },
+ "IHI": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 0,
+  "kinds": {
+   "company": 2
+  },
+  "note": "IHI's Japanese news pages loaded and gave dated items. I did not search TDnet or trade press in depth, so other awards may be missing. The ICEYE satellite deal and the ST Engineering nuclear MoU were "
+ },
  "JGC": {
-  "note": "failed: model answer unusable: te. Results were otherwise limited to items already known (Coral Norte, LNG Canada).\\\"}\",\"ttft_ms\":909,\"type\":\"result\",\"duration_ms\":2425"
+  "added": 0,
+  "checked": "2026-12-05",
+  "dropped": 1,
+  "found": 1,
+  "had": 9,
+  "kinds": {},
+  "note": "JGC's own news pages (JP/EN) and trade press worked. The TDnet filing was not opened directly. Only one new item turned up. Other 2026 awards are already on your list, and the 2025 Masela FEED and ENE"
+ },
+ "Jan De Nul": {
+  "note": "failed: model answer unusable: L date. Only three items were confirmed, so the list is probably incomplete.\\\"}\\n```\",\"ttft_ms\":1830,\"type\":\"result\",\"duration_ms\":24350,"
  },
  "Jiangnan Shipyard": {
   "added": 4,
@@ -408,6 +542,119 @@
    "press": 4
   },
   "note": "Trade press (Baird Maritime, LNG Prime) and a Tiger Brokers repost worked; I did not reach the company site, exchange filings or tender portals. Only some pages were opened, and the Southwest item is "
+ },
+ "KBR": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 20,
+  "kinds": {
+   "company": 2
+  },
+  "note": "KBR's own press releases and trade press worked. I did not check SEC filings or tender portals. Other 2026 awards found were government services work or already on your list."
+ },
+ "KEC International": {
+  "added": 1,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 1,
+  "had": 0,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Search results and trade press worked. KEC's exchange order filings are mostly unnamed (client types only, e.g. 'private developer', 'Africa'), so only the PGCIL award met the named-client and named-c"
+ },
+ "Kalpataru Projects International": {
+  "added": 0,
+  "checked": "2026-12-05",
+  "dropped": 1,
+  "found": 1,
+  "had": 1,
+  "kinds": {},
+  "note": "Trade and aggregator press worked. Several pages (Business Standard, EPR Magazine, SaudiGulfProjects) returned 403 and were skipped. KPIL's own update page loaded but names no clients. Other 2026 batc"
+ },
+ "Kent": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 2,
+  "had": 7,
+  "kinds": {
+   "company": 2
+  },
+  "note": "Kent's own news pages and trade press (Hydrocarbon Engineering, Zawya) worked. Most other items on its project page were dated 2023 or Oct 2025 (Khafji FEED), so they fall outside the window. No filin"
+ },
+ "Kiewit": {
+  "added": 2,
+  "checked": "2026-12-05",
+  "dropped": 1,
+  "found": 3,
+  "had": 3,
+  "kinds": {
+   "company": 1,
+   "press": 1
+  },
+  "note": "Kiewit's newsroom, the owner's board resolution and trade press worked. I used the Kiewit newsroom page only as it appeared in search, not by opening it. The Texas LNG value (about $5.7B) came only fr"
+ },
+ "Larsen & Toubro": {
+  "added": 3,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 3,
+  "had": 42,
+  "kinds": {
+   "company": 3
+  },
+  "note": "L&T's own press release pages and trade press worked. A Tashkent airport order (reported in October, over INR 15,000 crore) and a Noida Metro Aqua Line extension order (reported in November) were not "
+ },
+ "Linde Engineering": {
+  "note": "failed: model answer unusable: he Phoenix semiconductor gas deal was skipped because the client is unnamed.\\\"}\\n```\",\"ttft_ms\":1816,\"type\":\"result\",\"duration_ms\":48046,"
+ },
+ "MAN Energy Solutions": {
+  "added": 6,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 6,
+  "had": 5,
+  "kinds": {
+   "company": 6
+  },
+  "note": "Everllence's press pages worked; the page only showed releases from Nov–Dec 2026, so other months were found via search and may be incomplete. No filings or tender portals were checked. The Dec 4, 202"
+ },
+ "Maire Tecnimont": {
+  "added": 1,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 1,
+  "had": 3,
+  "kinds": {
+   "company": 1
+  },
+  "note": "Trade press and Maire press releases worked. Several other 2026 awards (USD 1.3bn petrochemical EPC in March, €485m West African fertilizer licensing package in March, Indonesia SAF early engineering "
+ },
+ "McDermott": {
+  "added": 4,
+  "checked": "2026-12-05",
+  "dropped": 1,
+  "found": 5,
+  "had": 9,
+  "kinds": {
+   "company": 3,
+   "press": 1
+  },
+  "note": "McDermott's news page and trade press (OE Digital, World Oil, P&GJ, PR Newswire) worked. Values are mostly undisclosed. Monkey Island's date falls outside the window, so drop it. The Aramco project-ma"
+ },
+ "Megha Engineering & Infrastructures (MEIL)": {
+  "added": 1,
+  "checked": "2026-12-05",
+  "dropped": 0,
+  "found": 1,
+  "had": 3,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Trade press and supplier exchange filings worked. I did not open MEIL's own site or tender portals. The Kaiga EPC award (April 2025) is outside the window. The Aug 2026 Transformers & Rectifiers order"
  },
  "Metallurgical Corporation of China (MCC)": {
   "added": 1,
