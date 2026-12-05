@@ -3,7 +3,37 @@
  "supplierNo": 1,
  "catIndex": 1,
  "runs": {
-  "2026-12-03": { "type": "project", "no": 1, "file": "daily_project_globe_001.mp4", "postId": "6b11de14b1cc518ea18214c0", "picks": ["Vicuña copper and gold mine", "Argentina LNG", "UTM floating LNG", "3 LNG carriers for Asyad", "Saigon Hi-Tech Park data centre"], "note": "made by hand on the owner's PC, posted 2026-12-03 21:24 UTC via Buffer shareNow (post 6b11de14b1cc518ea18214c0)" },
-  "2026-12-04": { "type": "supplier", "no": 1, "category": "Pipes, fittings and flanges", "catIndex": 0, "file": "who_makes_it_001_pipe_fittings.mp4", "postId": "6b1324fbd295acd3383b0ad0", "note": "made by hand on the owner's PC, posted 2026-12-04 20:39 UTC via Buffer shareNow" }
+  "2026-12-03": {
+   "type": "project",
+   "no": 1,
+   "file": "daily_project_globe_001.mp4",
+   "postId": "6b11de14b1cc518ea18214c0",
+   "picks": [
+    "Vicuña copper and gold mine",
+    "Argentina LNG",
+    "UTM floating LNG",
+    "3 LNG carriers for Asyad",
+    "Saigon Hi-Tech Park data centre"
+   ],
+   "note": "made by hand on the owner's PC, posted 2026-12-03 21:24 UTC via Buffer shareNow (post 6b11de14b1cc518ea18214c0)"
+  },
+  "2026-12-04": {
+   "type": "supplier",
+   "no": 1,
+   "category": "Pipes, fittings and flanges",
+   "catIndex": 0,
+   "file": "who_makes_it_001_pipe_fittings.mp4",
+   "postId": "6b1324fbd295acd3383b0ad0",
+   "note": "made by hand on the owner's PC, posted 2026-12-04 20:39 UTC via Buffer shareNow"
+  },
+  "2026-12-05": {
+   "type": "project",
+   "no": null,
+   "file": null,
+   "skip": "only 1 items passed the check",
+   "url": null,
+   "postId": null,
+   "dueAt": null
+  }
  }
 }
