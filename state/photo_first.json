@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-03",
-      "search": "brave",
-      "checked": 10,
-      "photos": 0,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "1.2 GW Solar-Plus-Storage Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "Alliant Energy Data Center Contracts",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 3,
-          "project": "GSFC Phosphoric Acid–Sulfuric Acid Complex",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 4,
-          "project": "Ruwais Diyab Unconventional Gas Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 5,
-          "project": "GE Vernova Gas Turbine Orders",
-          "result": "no official page found"
-        },
-        {
-          "rank": 6,
-          "project": "Sea Link Development",
-          "result": "no official page found"
-        },
-        {
-          "rank": 7,
-          "project": "Teesside Electricity Substation",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 8,
-          "project": "Illinois Nuclear Plant Upgrades",
-          "result": "official picture on constellationenergy.com rejected"
-        },
-        {
-          "rank": 9,
-          "project": "Texas Offshore LNG Port",
-          "result": "no official page found"
-        },
-        {
-          "rank": 10,
-          "project": "Pakistan LNG Terminal and Pipeline Project",
-          "result": "search: 10 results, none on a project party's own website"
-        }
-      ],
-      "kept": [
-        "infra-1: 1.2 GW Solar-Plus-Storage Project (fact card)",
-        "infra-2: Alliant Energy Data Center Contracts (fact card)"
-      ]
-    },
-    {
       "date": "2026-11-04",
       "search": "brave",
       "checked": 10,
@@ -4004,6 +3942,173 @@
         "infra-1: Asyad LNG Carrier Newbuild Order (deep card + photo)",
         "infra-2: Project Argo (photo)",
         "infra-3: Golden Plains Wind Farm Expansion (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "market": "",
+      "deepKind": "ranking",
+      "search": "brave",
+      "checked": 6,
+      "photos": 3,
+      "deep": 1,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Žilina–Košice railway modernisation, Liptovský Mikuláš–Poprad-Tatry, stage 5: Liptovský Hrádok–Paludza",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 2,
+          "project": "Adani Transmission Conductor Supply MoU",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "Hartlepool Advanced Nuclear Plant (Xe-100)",
+          "result": "photo: official photo (owner: Centrica, centrica.com)"
+        },
+        {
+          "rank": 4,
+          "project": "APMC India Renewable Platform – Karnataka Solar",
+          "result": "photo: news photo (ET EnergyWorld, energy.economictimes.indiatimes.com)"
+        },
+        {
+          "rank": 5,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 6,
+          "project": "RWE Weisweiler Combined-Cycle Gas Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "ERock Generators for Texas Data Center Campus",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Bhivpuri Pumped Hydro Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Eastern Minor Signalling Works Framework",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Kenai LNG Import Facility",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Delfin FLNG Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "McCloud Generation Facility (Meta El Paso)",
+          "result": "deep card (value found in source; capacity found; owner found)"
+        },
+        {
+          "rank": 13,
+          "project": "Hualilán Gold Mine",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Structures construction – Market dialogue invitation, Contract 2215 Helicopter Platform, Nye Aker",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Corpus Christi LNG Export Increase",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "OQ Natural Gas Liquids Extraction Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Vicuña Copper-Gold Project Stage One",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Grønnedal Rare Earths Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "PARCO Refinery Upgrade",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "TePu-TuNai Gas Field Cluster",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Co-located Battery at Australia's Largest Solar Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Bellville Graphene Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Troilus Gold-Copper Mining Fleet",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Baltica 2 Offshore Wind Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Development of 2,000 ha irrigated perimeter in Dionkélé plain, including related social infrastructure",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Gasholder works – Low-pressure gas holder",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Construction work for power plant – Turnkey design, supply and build of PV Lubieszów, 38 MW",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "IMA Gasfield Platform",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "OranjeWind Inter-Array Cable Installation",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Teja and Pepulut Gas Fields Development",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Žilina–Košice railway modernisation, Liptovský Mikuláš–Poprad-Tatry, stage 5: Liptovský Hrádok–Paludza (photo)",
+        "infra-2: Hartlepool Advanced Nuclear Plant (Xe-100) (photo)",
+        "infra-3: APMC India Renewable Platform – Karnataka Solar (photo)",
+        "infra-4: McCloud Generation Facility (Meta El Paso) (deep card + photo)"
       ]
     }
   ]

@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-04",
-      "id": "infra-2",
-      "url": "https://www.drax.com/wp-content/uploads/2025/12/AdobeStock_1107050519-1920x1080.jpeg",
-      "hash": "2f1f8b1aee6c7dac5eb4c3b3d9bc3414e8f2f570"
-    },
-    {
       "date": "2026-11-05",
       "id": "infra-1",
       "url": "https://princetondg.com/wp-content/uploads/2026/11/Web-Banner_800x450.jpg",
@@ -395,6 +389,24 @@
       "id": "infra-3",
       "url": "https://constructionreviewonline.com/wp-content/uploads/2026/12/Golden-Plains-Wind-Farm.jpeg",
       "hash": "4973b812ace2a399e1ebb0fc32a657d14bc17384"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1597342272580-53f4f8b88e8f",
+      "hash": "4b8540a01bd3e571ec29eeefe69f7613576583ff"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "infra-2",
+      "url": "https://www.centrica.com/media/3vcbij2t/nuclear-signing-at-embassy.jpg",
+      "hash": "60770eaf0d903844315aca884eee8d2e0cd5fa33"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "infra-3",
+      "url": "https://etimg.etb2bimg.com/thumb/msid-136443457,imgsize-157030,width-1200,height=627,overlay-etenergy,resizemode-75/renewable/a-p-moller-capital-launches-india-renewable-platform-with-5-gw-target.jpg",
+      "hash": "9b2407d84d9f3784904f6eeec8854c2356889fc5"
     }
   ]
 }
