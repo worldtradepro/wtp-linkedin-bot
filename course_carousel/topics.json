@@ -1,0 +1,38 @@
+{
+ "note": "Seed topics per type for course carousels. generate.py rotates types (avoid -> concept -> news -> howto) and takes the first topic of that type not yet done. news has no fixed topics: the writer finds one item from the last 14 days. Add new rows at the end of a list.",
+ "order": ["avoid", "concept", "news", "howto"],
+ "avoid": [
+  {"id": "a01_fake_offer_5_signs", "topic": "5 signs an offer is fake (sugar offer example)", "done_by_hand": true},
+  {"id": "a02_proof_of_funds", "topic": "A 'proof of funds' bank message sent to strangers: signs it is not what it looks like (MT799 / comfort letter templates)"},
+  {"id": "a03_tank_fee", "topic": "The diesel tank storage fee before any product test: why the buyer pays first is the sign"},
+  {"id": "a04_gold_discount", "topic": "Gold from a 'small mining company' at 10-12% under the London price: the signs (no fee first, then 'the buyer must come')"},
+  {"id": "a05_last_small_fee", "topic": "The 'last small fee' that keeps coming back: how the fee chain works and when to stop"},
+  {"id": "a06_cloned_site", "topic": "Cloned company and terminal websites, look-alike e-mail addresses: 4 checks you can do in 5 minutes"},
+  {"id": "a07_commission_papers", "topic": "'Your commission is protected by NCNDA/IMFPA': what those papers do not protect"},
+  {"id": "a08_recovery_scam", "topic": "After losing money: the 'we can recover it for a fee' offer is the second scam"},
+  {"id": "a09_real_certificate", "topic": "A real inspection certificate can still prove nothing about this cargo: 3 ways"},
+  {"id": "a10_bank_forms", "topic": "Forms that ask your buyer to authorise a 'soft probe' of their bank account: why not to pass them on"}
+ ],
+ "concept": [
+  {"id": "k01_papers_order", "topic": "LOI, ICPO, FCO, SPA: what each paper is and the order real deals use them"},
+  {"id": "k02_lc_pays_documents", "topic": "How a letter of credit really pays: money against documents, not against the cargo"},
+  {"id": "k03_cif_aswp", "topic": "CIF ASWP explained: one price to 'any safe world port' and why real offers name one port"},
+  {"id": "k04_fob_cif", "topic": "FOB vs CIF: who pays which part of the journey and who carries the risk"},
+  {"id": "k05_where_commission_comes_from", "topic": "Where the 1% commission comes from in a real trade (a trader's margin) and who pays it"},
+  {"id": "k06_ncnda_imfpa", "topic": "NCNDA and IMFPA explained: what they are for, and what they cannot do"},
+  {"id": "k07_inspection_certificate", "topic": "What an inspection certificate (SGS, Bureau Veritas...) proves and what it does not"},
+  {"id": "k08_kyc", "topic": "KYC in commodity deals: what real counterparties ask for, and when"},
+  {"id": "k09_spec_sheet", "topic": "Reading a product spec line: what a buyer looks at first (one product example)"}
+ ],
+ "news": [],
+ "howto": [
+  {"id": "h01_diesel_route", "topic": "How a diesel cargo really moves: tank, inspection, loading, bill of lading, payment (5 stops)"},
+  {"id": "h02_check_company", "topic": "How to check a seller company in a public register in 5 minutes"},
+  {"id": "h03_check_vessel", "topic": "How to check a ship by its IMO number before you believe 'the vessel is nominated'"},
+  {"id": "h04_check_terminal", "topic": "How to check a tank or terminal claim yourself (contact details from the terminal's own site)"},
+  {"id": "h05_sugar_route", "topic": "How a sugar cargo gets from a mill to a buyer: mill, warehouse, port, ship, payment"},
+  {"id": "h06_commission_paid", "topic": "How a broker's commission is paid in a real deal: a principal agrees in writing, then pays after the deal"},
+  {"id": "h07_small_first_deal", "topic": "What a realistic small first deal looks like (containers, one buyer, one seller), and why it teaches more"},
+  {"id": "h08_first_30_days", "topic": "The first 30 days of a real deal: who does what, week by week"}
+ ]
+}

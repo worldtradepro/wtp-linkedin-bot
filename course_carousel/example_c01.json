@@ -1,0 +1,22 @@
+{
+ "id": "c01_fake_offer_5_signs",
+ "type": "avoid",
+ "cover": {"tag": "INDEPENDENT BROKERS · SAVE THIS", "title": "5 signs an offer is *fake.*", "sub": "Check them before you forward it to your buyer.",
+  "art": [{"type": "doc", "title": "FULL CORPORATE OFFER", "lines": [{"text": "Product: ICUMSA 45 sugar"}, {"text": "Seller: our seller, full authority", "mark": 1}, {"text": "Qty: 12,500 MT x 12 months", "mark": 2}, {"text": "Price: $372/MT CIF ASWP", "mark": 3}]},
+          {"type": "chat", "messages": [{"text": "From my mandate. He is direct with the seller.", "mark": 4}, {"text": "Pay the $4,500 document fee first. Then the seller signs.", "mark": 5}]}]},
+ "items": [
+  {"label": "SIGN 01", "title": "The seller has *no name.*", "body": "\u201cOur seller\u201d is not a company. We read 8 sugar offers going round online. Not one named the mill.", "box_label": "Check", "box": "Get the company name. Look it up yourself, not through a link they send.",
+   "art": {"type": "doc", "title": "THE OFFER SAYS", "lines": [{"text": "\u201cOUR SELLER can supply"}, {"text": "with full power and authority.\u201d"}, {"text": "Seller: [[XXXXXXXXXXXXXX]]"}]}},
+  {"label": "SIGN 02", "title": "The volume is *huge* from day one.", "body": "A year of supply, from someone you have never traded with.", "box_label": "Real deals", "box": "Real first deals usually start small: one trial load or a few containers. Big volume comes after it works.",
+   "art": {"type": "number", "value": "150,000", "unit": "t", "caption": "12,500 t \u00d7 12 MONTHS \u00b7 FIRST DEAL"}},
+  {"label": "SIGN 03", "title": "The price beats *the market.*", "body": "One 2023 sugar offer was 25\u201350% under the London price. With the ship paid.", "box_label": "Before you read on", "box": "Look up the London white sugar price. Any market site shows it free.",
+   "art": {"type": "bars", "rows": [{"label": "LONDON WHITE SUGAR, MARCH 2023", "value": "$566\u2013630", "pct": 100}, {"label": "THE OFFER, SHIPPING INCLUDED", "value": "$315\u2013421", "pct": 62, "hi": true}]}},
+  {"label": "SIGN 04", "title": "Five people. *Nobody* has met the seller.", "body": "You, three brokers and a \u201cmandate\u201d: someone who says the seller hired them. Each one says \u201cmy seller\u201d.", "box_label": "Ask", "box": "\u201cCan I see the seller\u2019s signed letter naming you, on their letterhead?\u201d",
+   "art": {"type": "chain", "nodes": ["YOU", "BROKER", "BROKER", "BROKER", "MANDATE"], "end": "SELLER"}},
+  {"label": "SIGN 05", "title": "You pay a fee *just to see* papers.", "body": "A fee for documents. A fee to \u201cverify\u201d. Each one is \u201cthe last one\u201d before the cargo moves.", "box_label": "Real deals", "box": "Money pays for the goods, through a bank, against shipping and inspection papers. Nobody charges you to see a document.",
+   "art": {"type": "invoice", "title": "INVOICE", "rows": [["Document fee", "$1,500"], ["Verification fee", "$3,000"]], "total": ["DUE TODAY", "$4,500"]}}
+ ],
+ "question": {"title": "\u201cWho is the seller, and *how can I check them myself?*\u201d", "weak_label": "Fake offers", "weak": "\u201cSend your passport and bank details. You get the seller\u2019s name later.\u201d", "real_label": "Real offers", "real": "\u201cHere is our company and registration number. We check you, you check us.\u201d"},
+ "close": {"tag": "WHY GOOD PEOPLE FORWARD FAKE OFFERS", "quote": "The person you trust is probably honest. *But that person may not have checked.*"},
+ "caption": "5 signs an offer is fake. Save this before you forward your next one.\n\nHave you ever been asked for a \u201cdocument fee\u201d? Yes or no, tell us below.\n\n#commoditytrading #commoditybroker #physicaltrading #tradefinance #sugartrade"
+}
