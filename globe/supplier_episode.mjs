@@ -48,7 +48,7 @@ export function supplierEpisode(cat, no) {
   const script = {
     series: 'WHO MAKES IT?', episode: no, style: 'paper', accent: '#B3251D', dateLabel: UPPER(label).slice(0, 28),
     title: `Who makes ${SHORT[cat] || label}?<br><span class="y">${line2}</span>`,
-    introSub: `<b>${fmt(C.total)} companies</b> in ${C.countries} countries on our list.`,
+    introSub: `<b>${fmt(C.total)} companies</b> in ${C.countries} countries on our list.`, subIn: 0.4,
     outroTitle: 'Pick an industry<br><span class="y">and a country.</span>',
     outroSub: '<b>Free supplier search:</b> worldtradepro.com/suppliers',
     picks: cards.map(({ _u, ...c }) => c),

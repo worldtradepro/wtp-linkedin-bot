@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url';
 import { addTimeline } from './timeline.mjs';
 import { supplierEpisode } from './supplier_episode.mjs';
 import { projectEpisode } from './project_episode.mjs';
+import { rankEpisode, photoFor } from './rank_episode.mjs';
+import { rankCardHtml } from '../rank_card.mjs';
 const H = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(H, '..');
 const arg = (k) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : null; };
@@ -40,6 +42,29 @@ async function feed() {
 }
 
 let ep, meta;
+if (type === 'rank') {
+  // owner 2026-12-05: the daily project post is a ranking IMAGE of one industry (rank_episode.mjs), not the fly-to globe video
+  const r = await rankEpisode({ items: await feed(), today: dayBefore, state });
+  write('checked.json', r.checked);
+  if (r.skip) { write('manifest.json', { date: P, type, skip: r.skip }); console.log('SKIP:', r.skip); process.exit(3); }
+  const no = (state.rankNo || 0) + 1, turn = (state.rankTurns?.[r.group.key] || 0);
+  const html = rankCardHtml({ industry: r.group.label, lead: r.lead, week: r.week, rows: r.rows, accent: r.group.accent, photo: photoFor(r.group.key, turn) });
+  const { chromium } = await import('playwright');
+  const browser = await chromium.launch(); const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
+  await page.setContent(html, { waitUntil: 'networkidle' }); await page.evaluate(() => document.fonts.ready); await page.waitForFunction(() => document.body.dataset.fit === '1');
+  // the card must be whole: nothing below the frame, no block running into the next one, no cut text
+  const bad = await page.evaluate(() => { const o = [], kids = [...document.body.children].filter((e) => !e.classList.contains('ph') && e.tagName !== 'SCRIPT');
+    kids.forEach((e, n) => { const b = e.getBoundingClientRect(), nx = kids[n + 1]?.getBoundingClientRect(); if (nx && b.bottom > nx.top + 1) o.push(e.className + ' runs into the next block'); if (b.bottom > 1350) o.push(e.className + ' below the card'); });
+    document.querySelectorAll('.r .w,.r .c,h1').forEach((e) => { if (e.scrollWidth > e.clientWidth + 1) o.push('cut: ' + e.textContent.slice(0, 40)); });
+    const h = document.querySelector('h1').getBoundingClientRect(), c = document.querySelector('.one').getBoundingClientRect(); if (h.right > c.left - 10) o.push('headline runs into the No.1 figure'); return o; });
+  if (bad.length) { await browser.close(); throw new Error('rank card layout: ' + bad.join('; ')); }
+  const file = `top3-${r.group.key}-${String(no).padStart(3, '0')}.jpg`;
+  await page.screenshot({ path: path.join(out, file), type: 'jpeg', quality: 92 }); await browser.close();
+  write('caption.txt', r.caption);
+  write('manifest.json', { date: P, type, no, group: r.group.key, groupIndex: r.groupIndex, days: r.days, picks: r.rows.map((x) => x.name), file, mb: +(fs.statSync(path.join(out, file)).size / 1e6).toFixed(2), caption: r.caption });
+  console.log('built', file, r.group.key, r.days + ' days');
+  process.exit(0);
+}
 if (type === 'project') {
   const no = state.projectNo + 1;
   const past = Object.values(state.runs || {}).filter((x) => x.postId && x.picks).flatMap((x) => x.picks);

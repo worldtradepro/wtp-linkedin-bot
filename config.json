@@ -219,13 +219,19 @@
   "globe": {
     "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
     "post": true,
-    "postFrom": "2026-12-07",
+    "postFrom": "2026-12-06",
     "_post": "2026-12-04 owner: fully automatic, every day at slotUtc from postFrom; a late run books the next free slot.",
     "account": "main",
     "slotUtc": "13:00",
     "previewTo": "contact@worldtradepro.com",
     "startDate": "2026-12-01",
-    "cycle": ["project", "project", "project", "supplier"],
+    "cycle": [
+      "rank",
+      "rank",
+      "rank",
+      "supplier"
+    ],
+    "_cycle": "2026-12-05 owner: the daily project post is a ranking IMAGE of one industry ('rank': globe/rank_episode.mjs + rank_card.mjs, the three biggest checked deals, window 7 -> 14 -> 30 days), not the fly-to globe video ('project', judged too thin). 'supplier' = WHO MAKES IT? globe, about two a week.",
     "categories": ["Pipes, fittings and flanges", "Valves and actuators", "Pumps and compressors", "Transformers and reactors", "Cables and wires",
       "Solar modules, inverters and parts", "Energy storage and batteries", "Explosion-proof (Ex) equipment", "Instruments and automation",
       "Castings, forgings and fasteners", "Port, lifting and conveying equipment", "Drilling, wellhead and downhole", "Marine equipment",

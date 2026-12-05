@@ -1,0 +1,115 @@
+{
+ "_note": "Photos behind the ranking card (rank_card.mjs). ONLY photos we may put text on: CC0 or public domain (owner rules: free sources only, no Envato, no CC BY-SA because text on a photo is an adaptation). Add a file <group>-N.jpg and its row here; a group with no photo gets the plain dark card.",
+ "lng-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Ship_Transgas_Force.jpg",
+  "author": "Tvabutzku1234",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "LNG vessel moored at a quay"
+ },
+ "lng-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Caribbean_Air_and_Marine_Branch_monitors_seas_around_Puerto_Rico_(32746890877).jpg",
+  "author": "CBP Photography",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "retrieved": "2026-09-30",
+  "what": "LNG carrier with tug escort at sea off Puerto Rico"
+ },
+ "oilgas-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Marco_Polo_at_Dusk.jpg",
+  "author": "GuavaTrain",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "Offshore oil platform lit up at dusk with gas flare"
+ },
+ "oilgas-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Oil_Platform_Crew_Transfer.jpg",
+  "author": "GuavaTrain",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "Offshore oil platform with a support vessel alongside"
+ },
+ "power-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Phase2_HVDC_Transmission_Line.jpg",
+  "author": "Eduardo Sanchez",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "HVDC transmission line towers above wooded hills"
+ },
+ "power-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pont-l%27Abb%C3%A9_high-voltage_substation_13_-_Circuits_breaker.jpg",
+  "author": "PtiBzh",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "circuit breakers at a high-voltage substation in Pont-l'Abbé, France"
+ },
+ "ship-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Nordic_Bern_(ship,_2008)_IMO_9407287,_Port_of_Rotterdam_pic1.JPG",
+  "author": "Alf van Beem",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "container ship passing a container terminal in the Port of Rotterdam"
+ },
+ "ship-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Ceres_(ship,_2010)_IMO_9429211,_Nieuwe_Waterweg,_Port_of_Rotterdam_pic4.JPG",
+  "author": "Alf van Beem",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "retrieved": "2026-09-30",
+  "what": "container feeder ship on the Nieuwe Waterweg, Port of Rotterdam"
+ },
+ "refining-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Refinery.jpg",
+  "author": "isakarakus",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "refinery with flare stacks seen across the water"
+ },
+ "clean-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Desert_Sunlight_Battery_Energy_Storage_System_(52945816430).jpg",
+  "author": "blmcalifornia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "retrieved": "2026-09-30",
+  "what": "aerial view of the Desert Sunlight battery energy storage system beside a solar farm"
+ },
+ "clean-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Reid_Gardner_BESS.jpg",
+  "author": "Sig. Chiocciola",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "rows of battery storage units at the Reid Gardner BESS site in a desert setting"
+ },
+ "mining-1.jpg": {
+  "page": "https://www.flickr.com/photos/60455048@N02/36616471792",
+  "author": "Queensland State Archives",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "retrieved": "2026-09-30",
+  "what": "ore stockpiles, conveyor and stacker at a nickel mining operation, Greenvale"
+ },
+ "transport-1.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Gantry_cranes_of_the_port_of_Quebec,_Quebec_City.png",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "row of gantry cranes at the port of Quebec City"
+ },
+ "transport-2.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:China_National_Highway_312_construction_site_(20240924)_P2.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "retrieved": "2026-09-30",
+  "what": "China National Highway 312 construction site"
+ }
+}

@@ -12,16 +12,18 @@ import { fileURLToPath } from 'node:url';
 const H = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(H, '..');
 const MODEL = process.env.GLOBE_MODEL || 'claude-sonnet-5-5';
-const EVENTS = new Set(['Award', 'FID', 'Construction start', 'Equipment/vessel order', 'Financing', 'Offtake/Supply agreement']);
+export const EVENTS = new Set(['Award', 'FID', 'Construction start', 'Equipment/vessel order', 'Financing', 'Offtake/Supply agreement']);
 const FX = { USD: 1, EUR: 1.08, GBP: 1.27, AUD: 0.65, CAD: 0.73, NZD: 0.6, INR: 0.012, MYR: 0.22, JPY: 0.0067, CNY: 0.14, RMB: 0.14, KRW: 0.00075,
   BRL: 0.18, SAR: 0.27, AED: 0.27, QAR: 0.27, OMR: 2.6, KWD: 3.25, NOK: 0.093, SEK: 0.095, DKK: 0.145, CHF: 1.13, ZAR: 0.055, IDR: 0.000063,
   PHP: 0.017, THB: 0.029, VND: 0.000039, PLN: 0.25, TRY: 0.029, EGP: 0.02, NGN: 0.00065, MXN: 0.055, CLP: 0.00105, COP: 0.00025, PKR: 0.0036 };
 const MULT = { thousand: 1e3, million: 1e6, billion: 1e9, trillion: 1e12, m: 1e6, bn: 1e9 };
-const CHIPS = { 'FINAL GO-AHEAD': 'go', 'CONTRACT AWARDED': 'go', 'CONSTRUCTION STARTS': 'build', 'SHIP ORDER': 'order', 'EQUIPMENT ORDER': 'order',
+export const CHIPS = { 'FINAL GO-AHEAD': 'go', 'CONTRACT AWARDED': 'go', 'CONSTRUCTION STARTS': 'build', 'SHIP ORDER': 'order', 'EQUIPMENT ORDER': 'order',
   'BUYER SIGNED': 'money', 'FINANCING SIGNED': 'money' };
 const fmt = (n) => n.toLocaleString('en-US');
-const STOP = new Set(['project', 'projects', 'the', 'and', 'for', 'new', 'phase', 'stage', 'plant', 'order', 'contract', 'contracts', 'award', 'awards']);
+export const STOP = new Set(['project', 'projects', 'the', 'and', 'for', 'new', 'phase', 'stage', 'plant', 'order', 'contract', 'contracts', 'award', 'awards']);
 
+// the checked figure on a card ("$8.7bn", "$483m") in dollars, for a ranking
+export const bigUsd = (s) => { const m = String(s || '').replace(/,/g, '').match(/\$\s*([\d.]+)\s*(trn|tn|bn|b|m|k)?/i); return m ? parseFloat(m[1]) * ({ trn: 1e12, tn: 1e12, bn: 1e9, b: 1e9, m: 1e6, k: 1e3 }[(m[2] || '').toLowerCase()] || 1) : 0; };
 export function usd(it) {
   const a = parseFloat(it.value_amount), c = String(it.value_currency || '').toUpperCase().trim(), u = String(it.value_unit || '').toLowerCase().trim();
   if (!a || !FX[c] || !(u in MULT)) return 0;
@@ -34,7 +36,7 @@ export function centroids() {
   return out;
 }
 
-const PROMPT = (it, today) => `You check ONE capital-project news item for a short public video. Today is ${today}.
+export const PROMPT = (it, today, days = 10) => `You check ONE capital-project news item for a short public post. Today is ${today}.
 Open the source page below and, if it does not settle everything, search the web for the original announcement (company release,
 filing, regulator, or two independent trade-press reports). Only facts stated by a source you opened count. Never use memory.
 
@@ -43,7 +45,7 @@ ${JSON.stringify({ name: it.project_name, country: it.country, event: it.event_t
   owner: it.owner, contractors: it.contractors, description: it.description, source: it.source_url }, null, 1)}
 
 Decide "ok": true ONLY if ALL hold:
-- the event really happened (or is officially set for a stated date within 7 days) and was first reported within the last 10 days;
+- the event really happened (or is officially set for a stated date within 7 days) and was first reported within the last ${days} days;
 - it is one of: final investment decision, contract award, construction start / ground-breaking, equipment or vessel order,
   financing signed, or offtake / purchase agreement signed;
 - a source states a money figure for THIS event or project. Say exactly what the figure covers (e.g. "Stage 1 cost", "over the
@@ -66,7 +68,7 @@ Reply with JSON only:
 {"ok": true or false, "reason": "one line", "name": "", "where": "", "big": "", "what": "", "next": "", "chip": "", "lat": 0, "lng": 0,
  "caption_line": "", "sector": "", "sources": ["https://..."]}`;
 
-function askClaude(prompt) {
+export function askClaude(prompt) {
   const env = { ...process.env };
   if (env.CLAUDE_CODE_OAUTH_TOKEN) env.CLAUDE_CODE_OAUTH_TOKEN = env.CLAUDE_CODE_OAUTH_TOKEN.replace(/\s+/g, '');
   const r = spawnSync('claude', ['-p', 'Follow the instructions in the input; check on the web; reply with the JSON only.', '--model', MODEL,
@@ -79,7 +81,7 @@ function askClaude(prompt) {
   } catch (e) { return { trouble: 'no usable answer: ' + (r.stderr || '').slice(0, 120) }; }
 }
 
-function cardOk(v) {
+export function cardOk(v) {
   const len = (s, n) => typeof s === 'string' && s.trim().length > 0 && s.length <= n;
   return v && v.ok === true && len(v.name, 34) && len(v.where, 32) && len(v.big, 8) && /\$/.test(v.big) && len(v.what, 50) && len(v.next, 62)
     && CHIPS[v.chip] && Number.isFinite(+v.lat) && Number.isFinite(+v.lng) && Math.abs(+v.lat) <= 85 && len(v.caption_line, 260);

@@ -140,7 +140,7 @@ for a, z in FLIGHTS: add(riser(z - a), a, 0.55, bus='m')
 for c in CARDS: add(crash(), c, 1.0, 0.2); add(boom(), c, 0.6)
 add(riser(1.2), OUTRO - 1.2, 0.6, bus='m')
 add(crash(), OUTRO, 1.2, -0.3); add(crash(), OUTRO + 0.01, 1.2, 0.3); add(boom(), OUTRO, 0.9)
-END = TOTAL - BEAT                                   # last beat: stab, hard stop
+END = np.floor((TOTAL - BEAT) / BEAT + 1e-6) * BEAT     # the last whole beat of the grid (a stab off the grid sounded broken, owner 2026-12-05)
 add(boom(), END, 0.8); add(crash(), END, 1.0); add(pad([57, 64, 69, 72], BEAT, 4000), END, 0.8, bus='m')
 
 mix = BUS['d'] + BUS['m'] * side
@@ -150,7 +150,7 @@ for ch in range(2):
     mix[ch] = mix[ch] + 0.12 * fftconvolve(mix[ch], ir)[:N]
 mix = np.stack([lp(mix[0], 14000), lp(mix[1], 14000)])   # clean master: no saturation
 mix /= np.abs(mix).max() / 0.89
-fade = int(0.08 * SR); mix[:, -fade:] *= np.linspace(1, 0, fade)
+cut = min(N, at(END + BEAT)); fade = min(int(0.25 * SR), cut); mix[:, cut - fade:cut] *= np.linspace(1, 0, fade); mix[:, cut:] = 0   # the stab rings out, then silence
 from scipy.io import wavfile
 wavfile.write(sys.argv[2], SR, (mix.T * 32767).astype(np.int16))
 rms = [np.sqrt((mix[:, at(t):at(t + BAR)] ** 2).mean()) for t in np.arange(0, TOTAL - 0.1, BAR)]

@@ -66,7 +66,7 @@ jobs:
           echo "todo=yes" >> "$GITHUB_OUTPUT"; echo "$DATE: $TYPE"
       - name: Probe the site (project days only)
         id: probe
-        if: ${{ steps.d.outputs.todo == 'yes' && steps.d.outputs.type == 'project' }}
+        if: ${{ steps.d.outputs.todo == 'yes' && steps.d.outputs.type != 'supplier' }}
         env:
           BYPASS: ${{ secrets.WTP_CF_BYPASS }}
         run: |
@@ -88,7 +88,7 @@ jobs:
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
           sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg python3-numpy python3-scipy
-          if [ "${{ steps.d.outputs.type }}" = project ]; then npm install -g @anthropic-ai/claude-code@latest && claude --version; fi
+          if [ "${{ steps.d.outputs.type }}" != supplier ]; then npm install -g @anthropic-ai/claude-code@latest && claude --version; fi
       - name: Build the episode
         id: build
         if: ${{ steps.d.outputs.todo == 'yes' }}
@@ -110,7 +110,8 @@ jobs:
           git fetch origin images
           git worktree add -B images ../_images origin/images
           mkdir -p "../_images/globe/$DATE"
-          cp reports/out/globe/$DATE/*.mp4 "../_images/globe/$DATE/"
+          cp reports/out/globe/$DATE/*.mp4 reports/out/globe/$DATE/*.jpg "../_images/globe/$DATE/" 2>/dev/null || true
+          ls "../_images/globe/$DATE/" | grep -q . || { echo "nothing to upload"; exit 1; }
           cd ../_images
           git add -A
           git diff --cached --quiet || git commit -m "globe $DATE"
