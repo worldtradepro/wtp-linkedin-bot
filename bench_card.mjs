@@ -145,7 +145,7 @@ export function benchInfographicHtml(f, { row = null, accent = '', photo = '', p
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;background:#fff;overflow:hidden;color:#111;display:flex;flex-direction:column}
 body>*{flex:none}
-.ph{flex:4 1 0;min-height:120px;max-height:${photo ? 470 : 230}px;position:relative;overflow:hidden;background:color-mix(in srgb,${ac} 18%,#fff)}
+.ph{flex:4 1 0;min-height:120px;max-height:${photo ? 470 : 170}px;position:relative;overflow:hidden;background:color-mix(in srgb,${ac} 18%,#fff)}
 .ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .ph svg{position:absolute;left:0;bottom:-1px;width:100%;height:46px}
 .ph .tag{position:absolute;left:24px;top:20px;background:#0f2d5e;border-radius:8px;padding:8px 14px}
@@ -153,25 +153,26 @@ body>*{flex:none}
 .ph .cr{position:absolute;right:0;top:0;background:rgba(11,22,38,.72);color:#fff;font:600 14px/1.3 'Montserrat';padding:6px 12px;border-bottom-left-radius:8px;max-width:78%}
 .hook{padding:6px 40px 0;font:900 ${hookFs}px/0.92 'Montserrat';color:${ac};letter-spacing:-.03em;white-space:nowrap}
 .hook small{display:block;font:800 26px/1.1 'Montserrat';color:#6b6b6b;letter-spacing:0;margin-top:8px;white-space:normal}
-.q{padding:12px 40px 0;font:900 ${qFs}px/1.02 'Montserrat';text-transform:uppercase;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.q{padding:12px 40px 0;font-weight:900;font-size:calc(${qFs}px * var(--k));line-height:1.02;font-family:'Montserrat';text-transform:uppercase;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .sub{padding:8px 40px 0;font:700 24px/1.2 'Montserrat';color:#6b6b6b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stepper{margin:14px 40px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.stepper div{height:62px;border-radius:10px;background:#eef1f5;color:#6b6b6b;display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 17px/1.05 'Montserrat';text-transform:uppercase}
+.stepper div{height:calc(62px * var(--k));border-radius:10px;background:#eef1f5;color:#6b6b6b;display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 17px/1.05 'Montserrat';text-transform:uppercase}
 .stepper div b{font:900 22px/1 'Montserrat'}
 .stepper div.on{background:${ac};color:#fff}
-.sec{margin:16px 40px 0;background:${ac};color:#fff;border-radius:12px 12px 0 0;padding:9px 18px;font:800 25px/1.1 'Montserrat';display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sec{margin:16px 40px 0;background:${ac};color:#fff;border-radius:12px 12px 0 0;padding:9px 18px;font:800 calc(25px * var(--k))/1.1 'Montserrat';display:flex;justify-content:space-between;align-items:center;gap:12px}
 .sec small{font:700 13px 'Montserrat';white-space:nowrap}
 .box{margin:0 40px;border:3px solid ${ac};border-top:0;border-radius:0 0 12px 12px;padding:10px 14px;display:flex;flex-direction:column;gap:8px}
-.r{border:3px solid ${ac};border-radius:14px;display:grid;grid-template-columns:200px 1fr;align-items:center;min-height:52px}
-.r b{font:900 24px/1 'Montserrat';color:${ac};text-transform:uppercase;padding-left:16px}
-.r span{font:800 30px/1.08 'Montserrat';padding:7px 16px;border-left:3px solid ${ac};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.r span.s{font-size:24px;font-weight:700}
-.pk{display:flex;height:60px;border-radius:10px;overflow:hidden}
+.r{border:3px solid ${ac};border-radius:14px;display:grid;grid-template-columns:calc(215px * var(--k)) 1fr;align-items:center;min-height:calc(52px * var(--k) * var(--k))}
+.r b{font:900 calc(24px * var(--k))/1 'Montserrat';color:${ac};text-transform:uppercase;padding-left:16px}
+.r span{font:800 calc(30px * var(--k))/1.08 'Montserrat';padding:7px 16px;border-left:3px solid ${ac};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.r span.s{font-size:calc(24px * var(--k));font-weight:700}
+.pk{display:flex;height:calc(60px * var(--k));border-radius:10px;overflow:hidden}
 .pk div{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font:800 14px/1.1 'Montserrat';text-align:center;padding:0 6px;overflow:hidden}
 .pk div b{font:900 21px/1 'Montserrat'}
-.gap{flex:1 1 0;min-height:8px}
-.sp{flex:1 1 0;max-height:34px}
-.bl{background:#111;color:#fff;border-radius:14px;margin:0 40px;padding:13px 22px;font:700 23px/1.25 'Montserrat'}
+:root{--k:1}
+.gap,.sp{flex:1 1 0;min-height:6px}
+.fit .gap,.fit .sp{display:none}.fit .ph{flex:none;height:${photo ? 300 : 150}px}
+.bl{background:#111;color:#fff;border-radius:14px;margin:0 40px;padding:13px 22px;font:700 calc(23px * var(--k))/1.25 'Montserrat'}
 .bl b{color:color-mix(in srgb,${ac} 45%,#fff);text-transform:uppercase;font-weight:900}
 .cta{margin:10px 40px 0;border:3px solid ${ac};border-radius:14px;padding:9px 18px;font:700 21px/1.2 'Montserrat';text-align:center}
 .cta small{display:block;font:800 20px/1.2 'Montserrat';color:${ac};margin-top:2px}
@@ -191,5 +192,6 @@ ${hasPk ? `<div class="sec">Packages still to be let<small>Research brief, ${esc
 <div class="bl"><b>Bottom line:</b> ${esc(d.bottom)}</div>
 <div class="cta"><b>Project Alerts</b> · ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>
 <div class="ft"><b>Sources:</b> ${esc(f.source || 'public reports')}${d.reported ? ', ' + esc(d.reported) : ''}${bar && bar.length && d.ref ? '; package shares: ' + esc(d.ref.source || 'published reference') : ''}${f.brief ? `; World Trade Pro research brief, ${esc(day(f.brief.date))} (${f.brief.pages} public source pages read)` : ''}. Own infographic © World Trade Pro Research · Share with credit.</div>
+<script>(function(){const fit=()=>{const b=document.body,r=document.documentElement,ft=document.querySelector('.ft');b.classList.add('fit');const ok=()=>ft.getBoundingClientRect().bottom+12<=1350;let k=1;while(k<1.4){r.style.setProperty('--k',(k+0.05).toFixed(2));if(!ok()){r.style.setProperty('--k',k.toFixed(2));break;}k+=0.05;}b.classList.remove('fit');};(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);})();</script>
 </body></html>`;
 }
