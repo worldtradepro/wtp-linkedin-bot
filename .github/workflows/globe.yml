@@ -48,7 +48,6 @@ jobs:
       WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}   # owner's Claude subscription: web check of every project card
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-      BUFFER_API_KEY_IG: ${{ secrets.BUFFER_API_KEY_IG }}
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}               # SES: preview mail to the owner
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
     steps:

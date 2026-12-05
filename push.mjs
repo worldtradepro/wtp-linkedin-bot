@@ -12,7 +12,6 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { mirrorToInstagram } from './ig_mirror.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const cfg = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
@@ -177,11 +176,6 @@ for (const p of posts) {
     if (res.__typename === 'PostActionSuccess') {
       state.pushed[key] = res.post.id; results.pushed++;
       log(`- ${p.id}: OK -> ${res.post.id}${res.post.dueAt ? ' · due ' + res.post.dueAt : ''}`);
-      // owner 2026-12-05: main-page picture posts also go to the main WTP Instagram (same image, same time)
-      if (p.account === 'main' && MODE !== 'draft' && image) {
-        const ig = await mirrorToInstagram({ cfg, text: p.text, imageUrl: image, dueAt: res.post.dueAt || input.dueAt, log });
-        if (ig) state.pushed[key + ':ig'] = ig;
-      }
     } else { console.error(`- ${p.id}: ${res.__typename}: ${res.message || ''}`); results.failed++; }
   } catch (e) { console.error(`- ${p.id}: ${e.message}`); results.failed++; }
   await new Promise((r) => setTimeout(r, 700));
