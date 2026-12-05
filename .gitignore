@@ -15,3 +15,6 @@ state/radar_articles/opportunities_*.json
 
 # Buyer Briefing: the week's raw records and drafts stay out of the public repo
 brief/out/
+
+# course reels render folder (course-reels.yml)
+work/

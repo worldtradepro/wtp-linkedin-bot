@@ -1,0 +1,73 @@
+name: Make course reels
+
+# Owner 2026-12-05: GitHub makes the @worldtradepro.course deal reels by itself and posts two a day.
+# Runs here because this repo already holds the Claude subscription token (footage check).
+# 02:30 UTC: course_reels/generate.py tops R2 op_dream/queue.json up to 4 unbooked reels (Pixabay / Pexels
+# footage, checked by Claude, rendered on the runner). worldtradepro/autopost-scheduler (04:10 UTC,
+# book_course_reels.py) books them on Buffer at 01:00 / 13:00 UTC. Finishes well before 04:10 so the two
+# never write op_dream/queue.json at the same time.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = render only, write nothing to R2 (the video is kept as a run artifact)"
+        required: false
+        default: "false"
+      row:
+        description: "optional: render this rows.json id"
+        required: false
+        default: ""
+
+concurrency:
+  group: course-reels
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install boto3 Pillow
+          npm install -g @anthropic-ai/claude-code@latest && claude --version
+      - name: Make reels
+        env:
+          R2_ENDPOINT_URL: https://54a4c3078144892750c5eb7e71c3f9d5.r2.cloudflarestorage.com
+          R2_BUCKET: autopost-videos
+          R2_PUBLIC_BASE: https://pub-78bdb7e1a97f4bb899a3aa9aa5b99372.r2.dev
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}                     # optional second source
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}   # owner's Claude subscription: footage check
+        run: |
+          set -euo pipefail
+          for v in R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY PIXABAY_KEY CLAUDE_CODE_OAUTH_TOKEN; do
+            if [ -z "${!v:-}" ]; then echo "::error::Secret $v is not set"; exit 1; fi
+          done
+          ARGS="--out work"
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ -n "${{ github.event.inputs.row }}" ]; then ARGS="$ARGS --row ${{ github.event.inputs.row }}"; fi
+          python course_reels/generate.py $ARGS
+      - name: Keep the videos and contact sheets for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: course-reels
+          path: |
+            work/*.mp4
+            work/sheet_*.jpg
+          if-no-files-found: ignore
+          retention-days: 14
