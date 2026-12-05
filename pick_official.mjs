@@ -65,8 +65,8 @@ if (market) {
 } else if (MARKET_DAYS.includes(new Date(DATE + 'T00:00:00Z').getUTCDay())) console.log('Market card day, but no market has enough awards this month: project posts only');
 // yesterday's chart kind, so two days in a row do not show the same kind of chart
 const PREV_KIND = (() => { try { const d = JSON.parse(readFileSync(join(HERE, 'state', 'photo_first.json'), 'utf8')).days || []; return d.filter((x) => x.date < DATE).slice(-1)[0]?.deepKind || ''; } catch { return ''; } })();
-async function tryDeep(p) {
-  if (!p.meta?.facts || !deepScore(p.meta.facts) || [...deep, ...hits].some((h) => sameSlot(h, p))) return false;
+async function tryDeep(p, forMain = false) {   // forMain: the main page's who-builds card (not one of the Infrastructure slots)
+  if (!p.meta?.facts || !deepScore(p.meta.facts) || (!forMain && [...deep, ...hits].some((h) => sameSlot(h, p)))) return false;
   const bars = chartFor(p.meta.facts, TRACKER, DATE).bars.length;
   const benchOn = A.benchCard !== false, briefOn = benchOn && A.briefFacts !== false && !!process.env.WTP_BOT_SECRET;
   p.benchKind = benchOn ? benchKind(p.meta.facts) : '';
@@ -84,13 +84,27 @@ async function tryDeep(p) {
     p.benchKind = benchKind(p.meta.facts);
     if (bars < 3 && !p.benchKind) { p.deepCheck += `; only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, only ${bars} priced projects to compare`); return false; }
   }
+  if (forMain && !p.benchKind) { p.deepCheck += '; not a who-builds project (no bid race, no named client and winner)'; return false; }
   if (!(await findPhoto(p))) { p.deepCheck += '; no real photo found'; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, no real photo`); return false; }
   const h = pickHero(p.meta.facts, { rows30: TRACKER, rows90: TRACKER90, peerChart: chartFor(p.meta.facts, TRACKER, DATE), avoid: PREV_KIND });
   p.deepKind = h?.kind || 'ranking';
-  p.deep = true; deep.push(p); return true;
+  p.deep = true; if (!forMain) deep.push(p); return true;
 }
 // 2026-12-04 owner ("选题要向对标账号学习"): an open tender with named bidders ("who will build") is tried before the awards
 for (const p of [...cands.filter((p) => p.meta?.facts?.bidders?.length), ...cands.filter((p) => !p.meta?.facts?.bidders?.length)]) { if (deep.length >= DEEP || Date.now() - start > BUDGET_MS / 3) break; await tryDeep(p); }
+// 2026-12-05 owner ("改成图片卡"): the MAIN page gets one who-will-build / who-builds picture card a day (bench_card.mjs, the card the
+// Infrastructure page used until deepPerDay went to 0): a project the Infrastructure page does not post that day, an open bid race first,
+// numbers checked against the source like every deep card. Switch: accounts.main.deepCard. No such project that day -> no card.
+const M = cfg.accounts.main;
+let mainDeep = null;
+if (M.deepCard === true) {
+  const free = cands.filter((p) => !deep.includes(p) && !hits.includes(p));
+  for (const p of [...free.filter((p) => p.meta?.facts?.bidders?.length), ...free.filter((p) => !p.meta?.facts?.bidders?.length)]) {
+    if (Date.now() - start > BUDGET_MS / 2) break;
+    if (await tryDeep(p, true)) { mainDeep = p; break; }
+  }
+  console.log(mainDeep ? `main page who-builds card: #${mainDeep.candidate} ${mainDeep.headline} (${mainDeep.benchKind})` : 'main page who-builds card: no project passed today');
+}
 async function findPhoto(p) {
   const log = (m) => { console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: ${m}`); p.photoNote = m; };
   const r = (await officialPhoto(ctx, p.meta.facts, { seen: imgSeen, timeoutMs: 90000 }, log).catch((e) => { log('failed: ' + String(e.message || e).slice(0, 80)); return null; }))
@@ -114,7 +128,7 @@ async function findPhoto(p) {
 for (const p of cands) {
   if (hits.length + deep.length >= N) break;
   if (Date.now() - start > BUDGET_MS) { console.log(`time budget used up after ${cands.indexOf(p)} candidates`); break; }
-  if (deep.includes(p)) continue;
+  if (deep.includes(p) || p === mainDeep) continue;
   // posts on the same day: different sector or country, like generate.mjs's strict pass
   if ([...deep, ...hits].some((h) => sameSlot(h, p))) { p.photoNote = 'skipped: same sector and country as an earlier pick'; continue; }
   if (await findPhoto(p)) hits.push(p);
@@ -133,6 +147,12 @@ kept.forEach((p, k) => {
   p.rank = p.candidate; delete p.candidate;
   writeFileSync(join(DIR, p.id + '.json'), JSON.stringify(p, null, 2));
 });
+if (mainDeep) {
+  Object.assign(mainDeep, { account: 'main', id: 'main-deep', scheduledAtUtc: `${DATE}T${M.deepCardSlotUtc || '09:00'}:00Z` });
+  mainDeep.rank = mainDeep.candidate; delete mainDeep.candidate;
+  writeFileSync(join(DIR, mainDeep.id + '.json'), JSON.stringify(mainDeep, null, 2));
+  kept.push(mainDeep);   // its photo stays, its source is marked used, it shows in the day's summary
+}
 for (const p of cands) if (!kept.includes(p) && p.officialPhoto) rmSync(join(IMG, p.officialPhoto.file), { force: true });
 
 const STATE_FILE = join(HERE, 'state', 'used.json');

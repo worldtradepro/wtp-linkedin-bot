@@ -17,6 +17,9 @@
   "accounts": {
     "main": {
       "name": "World Trade Pro",
+      "deepCard": true,
+      "deepCardSlotUtc": "09:00",
+      "_deepCard": "2026-12-05 owner ('改成图片卡'): one who-will-build / who-builds picture card a day on the main page (pick_official.mjs -> queue file main-deep, card = bench_card.mjs, text = deep_post.mjs), a project the Infrastructure page does not post that day, bid races first, numbers checked against the source; no project passes -> no card that day. false = off.",
       "newsPerDay": 0,
       "minScore": 10,
       "slotsUtc": [
