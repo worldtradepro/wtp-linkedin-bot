@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sendMail } from '../ses_mail.mjs';
+import { mirrorToInstagram } from '../ig_mirror.mjs';
 const H = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(H, '..');
 const arg = (k) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : null; };
@@ -21,7 +22,7 @@ const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) 
 const repo = process.env.GITHUB_REPOSITORY || 'worldtradepro/wtp-linkedin-bot';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
-let postId = null, dueAt = null;
+let postId = null, dueAt = null, igPostId = null;
 const url = man.file ? `https://cdn.jsdelivr.net/gh/${repo}@${process.env.IMAGES_SHA}/globe/${K}/${man.file}` : null;
 const postOn = cfg.post && (!cfg.postFrom || new Date().toISOString().slice(0, 10) >= cfg.postFrom || P >= cfg.postFrom);
 if (man.file && postOn && !process.argv.includes('--no-buffer')) {
@@ -65,6 +66,8 @@ if (man.file && postOn && !process.argv.includes('--no-buffer')) {
     const back = (await gql('query($id: PostId!) { post(input: { id: $id }) { id status dueAt } }', { id: postId })).post;
     if (!back || !back.dueAt) throw new Error('booked post not found on read-back');
     console.log('booked', postId, back.status, back.dueAt);
+    // owner 2026-12-05: the main WTP Instagram carries the same ranking images (pictures only, not the old globe videos)
+    if (isImage) igPostId = await mirrorToInstagram({ cfg: all, text: man.caption, imageUrl: url, dueAt: back.dueAt });
   }
 }
 
@@ -92,5 +95,5 @@ if (man.file) {
   if (man.type === 'makers') { state.index = man.index + 1; if (postId) state.no = man.no; }
 }
 state.runs ||= {};
-state.runs[P] = { type: man.type, key: man.key || undefined, no: man.no || null, file: man.file || null, skip: man.skip || null, url, postId, dueAt, picks: man.picks || undefined, group: man.group || undefined, days: man.days || undefined };
+state.runs[P] = { type: man.type, key: man.key || undefined, no: man.no || null, file: man.file || null, skip: man.skip || null, url, postId, dueAt, igPostId: igPostId || undefined, picks: man.picks || undefined, group: man.group || undefined, days: man.days || undefined };
 fs.writeFileSync(STATE, JSON.stringify(state, null, 1));

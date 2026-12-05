@@ -36,6 +36,7 @@ jobs:
     timeout-minutes: 30
     env:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_API_KEY_IG: ${{ secrets.BUFFER_API_KEY_IG }}
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}               # SES: preview mail to the owner
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
     steps:
