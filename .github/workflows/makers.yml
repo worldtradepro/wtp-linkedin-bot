@@ -1,0 +1,92 @@
+name: makers
+
+# Buyer-side supply-chain post for the main LinkedIn page (owner 2026-12-05): ONE ranking image a day from our supplier counts,
+# "Who makes valves? Top 5 countries" and "What does Germany make most?" in turn (globe/makers_episode.mjs, card = rank_card.mjs).
+# Steps: build the image -> images branch (jsDelivr URL) -> preview e-mail to the owner -> Buffer at config.json globe.makersSlotUtc.
+# No web check is needed: every figure is a count from globe/supplier_counts.json. Own state file: state/makers.json.
+# Scheduled runs start hours late on this repo, so there are several triggers; a run that finds the day done stops at once.
+# Pause switch: Settings -> Secrets and variables -> Actions -> Variables -> GLOBE_PAUSED = true
+
+on:
+  schedule:
+    - cron: '11 1 * * *'
+    - cron: '11 5 * * *'
+    - cron: '11 9 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Publication date YYYY-MM-DD (default: today UTC)'
+        required: false
+      dry_run:
+        description: 'Test: build + preview mail, no Buffer, state not saved'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: makers
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: ${{ vars.GLOBE_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}               # SES: preview mail to the owner
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Date, already done?
+        id: d
+        run: |
+          DATE="${{ github.event.inputs.date }}"; [ -z "$DATE" ] && DATE=$(date -u +%F)
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event.inputs.dry_run }}" != "true" ] && node -e "process.exit(require('./state/makers.json').runs?.['$DATE'] ? 0 : 1)" 2>/dev/null; then
+            echo "$DATE already done"; echo "todo=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "todo=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        with:
+          node-version: 22
+      - name: Install
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Build the image
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        run: node globe/build.mjs --date ${{ steps.d.outputs.date }} --type makers
+      - name: Put the image on the images branch
+        id: img
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        run: |
+          set -e
+          DATE=${{ steps.d.outputs.date }}
+          git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
+          git fetch origin images
+          git worktree add -B images ../_images origin/images
+          mkdir -p "../_images/globe/$DATE-makers"
+          cp reports/out/globe/$DATE-makers/*.jpg "../_images/globe/$DATE-makers/"
+          cd ../_images
+          git add -A
+          git diff --cached --quiet || git commit -m "makers $DATE"
+          for i in 1 2 3 4; do git push origin HEAD:images && break; [ $i -eq 4 ] && exit 1; sleep 7; git pull --rebase origin images; done
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Preview mail + Buffer
+        if: ${{ steps.d.outputs.todo == 'yes' }}
+        env:
+          IMAGES_SHA: ${{ steps.img.outputs.sha }}
+        run: node globe/publish.mjs --kind makers --date ${{ steps.d.outputs.date }} ${{ github.event.inputs.dry_run == 'true' && '--no-buffer' || '' }}
+      - name: Save state
+        if: ${{ steps.d.outputs.todo == 'yes' && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
+          git add state/makers.json
+          git diff --cached --quiet && exit 0
+          git commit -m "makers state ${{ steps.d.outputs.date }}"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

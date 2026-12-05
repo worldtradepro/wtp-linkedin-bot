@@ -18,10 +18,11 @@ const medal = (rank) => { const m = MEDALS[rank]; if (!m) return `<div class="k"
 
 // rows: [{ rank, name, where, chip, big, what, next }] in rank order; industry: "LNG"; week: "Week to 3 Dec 2026";
 // photo: data URI of a photo we may put text on (CC0 / public domain / Unsplash / Pexels), '' = plain dark card
-export function rankCardHtml({ industry, week, rows, lead = "The week's", accent = '#ff8a3d', photo = '', cta = 'projects like these that match your product, sent the same day on WhatsApp.', note = '' }) {
+export function rankCardHtml({ industry, week, rows, lead = "The week's", accent = '#ff8a3d', photo = '', cta = 'projects like these that match your product, sent the same day on WhatsApp.', note = '',
+  title = null, kicker = '', sub = '', oneLabel = 'NO.1', ctaLabel = 'Project Alerts:', site = 'worldtradepro.com/project-leads' }) {
   const logo = 'data:image/svg+xml;base64,' + readFileSync(join(HERE, 'globe', 'assets', 'wtp-logo.svg')).toString('base64');
   const top = rows[0];
-  const l3 = `${industry} deals`, longest = Math.max(lead.length, 7, l3.length), h1 = Math.max(60, Math.min(104, Math.floor(650 / (longest * 0.47))));
+  const [t1, t2, t3] = title || [lead, 'biggest', `${industry} deals`], five = rows.length > 3, longest = Math.max(t1.length, t2.length, t3.length), h1 = Math.max(60, Math.min(104, Math.floor(650 / (longest * 0.47))));
   return `<!DOCTYPE html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Oswald:wght@400;600;700&display=block" rel="stylesheet">
 <style>
@@ -54,21 +55,23 @@ h1 em{font-style:normal;color:var(--acc)}
 .r .w{font:500 25px/1.2 'IBM Plex Sans';margin-top:5px;color:#e6edf6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .r .x{font:400 21px/1.25 'IBM Plex Sans';color:var(--soft);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .r .b{flex:none;font:700 70px/1 'Oswald';color:var(--acc)}
+.rows.five{gap:10px;margin-top:22px}.five .r svg.md{width:74px;height:90px}.five .r .k{width:70px;height:70px;border-radius:12px;font:700 46px/70px 'Oswald';margin:0 2px}
+.five .r .n{font-size:33px;margin-top:2px;-webkit-line-clamp:1}.five .r .w{font-size:22px;margin-top:2px}.five .r .c{font-size:16px}.five .r .b{font-size:60px}
 .ft{margin:18px 64px 26px;padding-top:18px;border-top:2px solid var(--acc);display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
 .ft p{font:400 17px/1.4 'IBM Plex Sans';color:var(--soft);max-width:600px}.ft p b{color:#fff;font-weight:600}
 .ft .wm{text-align:right;white-space:nowrap}.ft .wm span{display:inline-block;background:#fff;border-radius:8px;padding:7px 12px}.ft .wm img{height:34px;display:block}
 .ft .wm u{display:block;text-decoration:none;font:600 21px/1 'IBM Plex Sans';color:var(--acc);margin-top:10px}
 </style></head><body>
 ${photo ? `<div class="ph"><img src="${photo}"></div>` : ''}
-<div class="kick">Top ${rows.length} · ${esc(week)}</div>
-<div class="hd"><h1>${esc(lead)}<br><em>biggest</em><br>${esc(l3)}</h1>
-<div class="one"><small>NO.1</small><b>${esc(top.big)}</b><span>${esc(top.name)}</span></div></div>
-<div class="sub">The biggest on our project list, ranked by the money figure published for each deal.</div>
-<div class="rows">${rows.map((r) => `<div class="r${r.rank === 1 ? ' first' : ''}">${medal(r.rank)}
-<div class="m"><div class="c">${flag(r.where) ? `<img src="${flag(r.where)}">` : ''}${esc(r.chip)} · ${esc(r.where)}</div><div class="n">${esc(r.name)}</div><div class="w">${esc(r.what)}</div><div class="x">${esc(r.next)}</div></div>
+<div class="kick">${esc(kicker || `Top ${rows.length} · ${week}`)}</div>
+<div class="hd"><h1>${esc(t1)}<br><em>${esc(t2)}</em><br>${esc(t3)}</h1>
+<div class="one"><small>${esc(oneLabel)}</small><b>${esc(top.big)}</b><span>${esc(top.name)}</span></div></div>
+<div class="sub">${esc(sub || 'The biggest on our project list, ranked by the money figure published for each deal.')}</div>
+<div class="rows${five ? ' five' : ''}">${rows.map((r) => `<div class="r${r.rank === 1 ? ' first' : ''}">${medal(r.rank)}
+<div class="m"><div class="c">${flag(r.where) ? `<img src="${flag(r.where)}">` : ''}${esc(r.chip)}${five ? '' : ' · ' + esc(r.where)}</div><div class="n">${esc(r.name)}</div><div class="w">${esc(r.what)}</div>${r.next ? `<div class="x">${esc(r.next)}</div>` : ''}</div>
 <div class="b">${esc(r.big)}</div></div>`).join('')}</div>
-<div class="ft"><p><b>Project Alerts:</b> ${esc(cta)}<br>${esc(note || 'Figures as published by the companies and the press; each one checked against its source.')}</p>
-<div class="wm"><span><img src="${logo}"></span><u>worldtradepro.com/project-leads</u></div></div>
+<div class="ft"><p><b>${esc(ctaLabel)}</b> ${esc(cta)}<br>${esc(note || 'Figures as published by the companies and the press; each one checked against its source.')}</p>
+<div class="wm"><span><img src="${logo}"></span><u>${esc(site)}</u></div></div>
 <script>
 // the headline never reaches the No.1 figure: it shrinks until there is clear space between them
 document.fonts.ready.then(() => { const h = document.querySelector('h1'), o = document.querySelector('.one'); let f = parseFloat(getComputedStyle(h).fontSize);

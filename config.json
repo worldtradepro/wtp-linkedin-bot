@@ -19,7 +19,7 @@
       "name": "World Trade Pro",
       "deepCard": true,
       "deepCardSlotUtc": "09:00",
-      "_slots": "2026-12-05 owner: three posts a day on the main page, spread out - 09:00 UTC the single-project deep data post (deepCard), 13:00 UTC the industry / region ranking image (globe.slotUtc), 17:00 UTC kept for the buyer-side supply-chain post (form not agreed yet; until then the WHO MAKES IT? globe takes the 13:00 slot one day in four). The old seller/buyer and Commodity Decoded videos are not posted here: every entry of the video queue is held.",
+      "_slots": "2026-12-05 owner: three posts a day on the main page, spread out - 09:00 UTC the single-project deep data post (deepCard), 13:00 UTC the industry / region ranking image (globe.slotUtc), 17:00 UTC the buyer-side supplier ranking image (globe.makersSlotUtc, workflow makers.yml). The old seller/buyer and Commodity Decoded videos are not posted here: every entry of the video queue is held.",
       "_deepCard": "2026-12-05 owner ('改成图片卡'): one who-will-build / who-builds picture card a day on the main page (pick_official.mjs -> queue file main-deep, card = bench_card.mjs, text = deep_post.mjs), a project the Infrastructure page does not post that day, bid races first, numbers checked against the source; no project passes -> no card that day. false = off.",
       "newsPerDay": 0,
       "minScore": 10,
@@ -227,11 +227,10 @@
     "previewTo": "contact@worldtradepro.com",
     "startDate": "2026-12-01",
     "cycle": [
-      "rank",
-      "rank",
-      "rank",
-      "supplier"
+      "rank"
     ],
+    "makersSlotUtc": "17:00",
+    "_makers": "2026-12-05 owner ('品类 × 国家排名图'): the buyer-side supply-chain post is a ranking IMAGE every day at makersSlotUtc (workflow makers.yml, globe/makers_episode.mjs, state/makers.json): 'Who makes valves? Top 5 countries' and 'What does Germany make most?' in turn. It replaces the WHO MAKES IT? globe video, so the cycle is 'rank' every day ('supplier' and 'project' videos stay in the code, unused).",
     "_cycle": "2026-12-05 owner: the daily project post is a ranking IMAGE of one industry ('rank': globe/rank_episode.mjs + rank_card.mjs, the three biggest checked deals, window 7 -> 14 -> 30 days), not the fly-to globe video ('project', judged too thin). 'supplier' = WHO MAKES IT? globe, about two a week.",
     "categories": ["Pipes, fittings and flanges", "Valves and actuators", "Pumps and compressors", "Transformers and reactors", "Cables and wires",
       "Solar modules, inverters and parts", "Energy storage and batteries", "Explosion-proof (Ex) equipment", "Instruments and automation",
