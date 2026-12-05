@@ -153,7 +153,10 @@ def contact_sheet(cands, path):
 def ask_claude(prompt, cwd=None):
     cmd = [os.environ.get("CLAUDE_BIN") or shutil.which("claude") or "claude", "-p", prompt, "--allowedTools", "Read",
            "--max-turns", "4", "--output-format", "json", "--model", os.environ.get("REEL_VISION_MODEL", "claude-opus-5-5")]
-    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=300, cwd=cwd)
+    env = dict(os.environ)
+    if env.get("CLAUDE_CODE_OAUTH_TOKEN"):   # the secret carries a line break (same fix as llm.mjs)
+        env["CLAUDE_CODE_OAUTH_TOKEN"] = re.sub(r"\s+", "", env["CLAUDE_CODE_OAUTH_TOKEN"])
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=300, cwd=cwd, env=env)
     if r.returncode:
         raise RuntimeError(f"claude CLI failed: {r.stderr[-400:] or r.stdout[-400:]}")
     text = json.loads(r.stdout).get("result", "")

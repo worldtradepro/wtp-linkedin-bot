@@ -67,7 +67,7 @@ jobs:
         with:
           name: course-reels
           path: |
-            work/*.mp4
+            work/laura_*.mp4
             work/sheet_*.jpg
           if-no-files-found: ignore
           retention-days: 14
