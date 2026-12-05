@@ -1,5 +1,17 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-05 22:43 UTC - write, model claude-haiku-5-5, rows 8
+{'full': 8, 'differ': 8}
+
+- Rooppur NPP Unit 2 Nuclear Fuel Delivery (11285) | server None / haiku full | differs: capacity [ | 2,400 MW combined (two VVER-1200 units)], contractors [['Rosatom'] | ['Rosatom (TVEL, Fuel Division)']]
+- Port Qasim 1,320 MW Coal Supply Procurement (11284) | server None / haiku full | differs: 
+- Normet Iisalmi Underground Mining Equipment Factory Expansion (11283) | server None / haiku full | differs: capacity [ | 15,000 m² building on a 10-hectare property], event_type [Other | FID]
+- Australian Gigawatt-Scale Solar Farm for Smelter Supply (11281) | server None / haiku full | differs: owner [ | European Energy], capacity [gigawatt-scale | 1.1 GW], event_type [Other | Award]
+- Doraleh Container Terminal Expansion (11276) | server None / haiku full | differs: owner [ | Djibouti Ports and Free Zones Authority]
+- Selby Data Centre Campus (11275) | server None / haiku full | differs: capacity [2.6GW | up to 1 GW data centre (phase one up to 100MW)], contractors [[] | ['Brookfield Asset Management', 'Radiant']], financiers [[] | ['Brookfield Asset Management', 'Qatar Investment Authority AI unit']]
+- Bakken East Pipeline (11270) | server None / haiku full | differs: owner [WBI Energy | WBI Energy (subsidiary of MDU Resources Group Inc.)], capacity [ | 1.4 bcfd initial capacity; about 1.2 bcfd (86%) under long-term commitments]
+- Scatec Brazil 180 MW Battery Storage Auction Award (11267) | server None / haiku full | differs: owner [Scatec ASA with Vinci Climate Change Master fund | Scatec ASA and Vinci Climate Change (VICC), 50% each], capacity [180 MW / 720 MWh | 180 MW / 720 MWh (four-hour BESS)], contractors [[] | ['Scatec']]
+
 ## 2026-12-05 17:13 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
