@@ -14,7 +14,7 @@ import { newsPhoto } from './news_photo.mjs';
 import { closeOcr, pictureWords, isLogoShot } from './image_search.mjs';
 import { stockPhoto } from './stock_photo.mjs';
 import { deepScore, checkAgainstSource, trackerRows, chartFor } from './deep_card.mjs';
-import { benchKind } from './bench_card.mjs';
+import { benchKind, benchData } from './bench_card.mjs';
 import { fetchBrief, checkedBrief } from './brief_facts.mjs';
 import { pickHero } from './deep_variants.mjs';
 import { pickTheme } from './who_builds.mjs';
@@ -85,6 +85,13 @@ async function tryDeep(p, forMain = false) {   // forMain: the main page's who-b
     if (bars < 3 && !p.benchKind) { p.deepCheck += `; only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, only ${bars} priced projects to compare`); return false; }
   }
   if (forMain && !p.benchKind) { p.deepCheck += '; not a who-builds project (no bid race, no named client and winner)'; return false; }
+  // 2026-12-05 owner ("行少是不是缺深度信息啊" -> "加门槛"): the main page's card must carry real depth - a checked research brief with
+  // at least deepMinBriefCompanies companies, or at least deepMinRows filled rows; a thin project is skipped, no project -> no card that day
+  if (forMain) {
+    const cos = (p.meta.facts.brief?.parties || []).length, rows = benchData(p.meta.facts).rows.length;
+    const minCos = cfg.accounts.main?.deepMinBriefCompanies ?? 2, minRows = cfg.accounts.main?.deepMinRows ?? 4;
+    if (cos < minCos && rows < minRows) { p.deepCheck += `; too thin for the main page (${rows} rows, ${cos} brief companies; needs ${minRows} rows or ${minCos} companies)`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no main card, too thin (${rows} rows, ${cos} brief companies)`); return false; }
+  }
   if (!(await findPhoto(p))) { p.deepCheck += '; no real photo found'; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, no real photo`); return false; }
   const h = pickHero(p.meta.facts, { rows30: TRACKER, rows90: TRACKER90, peerChart: chartFor(p.meta.facts, TRACKER, DATE), avoid: PREV_KIND });
   p.deepKind = h?.kind || 'ranking';
