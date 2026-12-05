@@ -120,7 +120,7 @@ for (const p of cands) {
   if (await findPhoto(p)) hits.push(p);
 }
 // too few photos: more deep cards (still number-checked); never the thin fact card
-for (const p of cands) { if (hits.length + deep.length >= N || Date.now() - start > BUDGET_MS * 1.2) break; if (!deep.includes(p) && !hits.includes(p)) await tryDeep(p); }
+if (DEEP > 0) for (const p of cands) { if (hits.length + deep.length >= N || Date.now() - start > BUDGET_MS * 1.2) break; if (!deep.includes(p) && !hits.includes(p)) await tryDeep(p); }
 await closeOcr();
 await browser.close();
 
