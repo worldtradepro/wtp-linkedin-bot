@@ -43,13 +43,31 @@ export const ACCENTS = {
   silos: '#9e7a00', default: '#e8641b',
 };
 export const accentFor = (f) => ACCENTS[artKey(f.sector, f.subsector, f.name, f.capacity)] || ACCENTS.default;
+// The headline question in several wordings with one meaning; the project name picks one, so the same project always reads the same.
+const ASK = {
+  will: [(s) => `Who will build ${s}?`, (s) => `Who wins ${s}?`, (s) => `${cap(s)}: who gets the job?`, (s) => `Still open: who builds ${s}?`],
+  race: [(s) => `Who will build ${s}?`, (s) => `Who wins ${s}?`, (s) => `${cap(s)}: who gets the job?`, (s) => `Who is in the race for ${s}?`],
+  won: [(s) => `Who builds ${s}?`, (s) => `Who won ${s}?`, (s) => `${cap(s)}: who got the job?`, (s) => `Who is building ${s}?`],
+  ship: [(s) => `Who builds ${s}?`, (s) => `Which yard builds ${s}?`, (s) => `${cap(s)}: which yard got the order?`, (s) => `Who won the order for ${s}?`],
+  feed: [(s) => `Who designs ${s}?`, (s) => `Who won the FEED for ${s}?`, (s) => `${cap(s)}: who does the FEED?`],
+};
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const hash = (s) => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+export function askLine(s, { future = false, race = false, ship = false, feed = false, seed = '' } = {}) {
+  const set = race ? ASK.race : future ? ASK.will : feed ? ASK.feed : ship ? ASK.ship : ASK.won;
+  return set[hash(seed) % set.length](s);
+}
 // Everything the card SAYS (both looks share it): headline, fact line, rows, open packages, typical cost split, bottom line.
 export function benchData(f, { row = null, accent = '' } = {}) {
   const bidders = biddersOf(row || f), race = bidders.length > 0, con = builderOf(f), owner = ownerOf(f), val = valueText(f), what0 = eventWhat(f).replace(/\u00a0/g, ' '), what = owner && what0.toLowerCase().startsWith(owner.toLowerCase() + ' ') ? what0.slice(owner.length + 1) : what0;
   const reported = day(f.reportDate), ship = /^Shipyard/.test(f.contractorLabel || '');
   const open = !race && isOpen(f), bp = f.brief?.parties || [], grp = (c) => bp.filter((p) => p.cls === c);
   const names = (a) => a.slice(0, 4).map((p) => p.company + (a.length <= 2 && p.note ? ` (${p.note})` : '')).join(a.length <= 2 ? ' + ' : ' · ');
-  const head = `Who ${race || open ? 'will build' : 'builds'} ${owner && !/unnamed|undisclosed|unknown/i.test(owner) ? poss(owner) + ' ' : 'the '}${val ? val + ' ' : ''}${what}?`;
+  // owner 2026-12-05: every card opened "Who builds ..." -> "可以不变原意，只变语言": same question, the wording rotates by project
+  const own = owner.replace(/\s*\([^)]*$/, '');   // "BarMar consortium (Enagás, GRTgaz)" is cut at its comma by ownerOf
+  const subj = (v) => `${own && !/unnamed|undisclosed|unknown/i.test(own) ? poss(own) + ' ' : 'the '}${v ? v + ' ' : ''}${what}`;
+  const ask = (v) => askLine(subj(v), { future: race || open, race, ship, feed: f.eventType === 'Study/FEED', seed: f.name || what });
+  const head = ask(val);
   const sub = [f.country, race ? `bids reported ${reported}` : open ? `${stageName(f.stage) || 'before award'}, reported ${reported}` : `${ship ? 'order' : 'award'} reported ${reported}`, f.capacity && f.capacity.length <= 44 ? f.capacity : ''].filter(Boolean).join(' · ');
   let kd = f.keyDates; if (typeof kd === 'string') { try { kd = JSON.parse(kd); } catch { kd = []; } }
   const dates = (Array.isArray(kd) ? kd : []).filter((x) => /^\d{4}/.test(x?.date || '') && x?.label).sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(0, 3)
@@ -66,7 +84,7 @@ export function benchData(f, { row = null, accent = '' } = {}) {
   const ac = accent || accentFor(f);
   const secTitle = race ? `Bidders named, as reported ${reported}` : open ? `Who is in so far, reported ${reported}` : `Who is in, reported ${reported}`;
   // the infographic shows the money as its own hook number, so its question leaves the value out
-  const qHead = `Who ${race || open ? 'will build' : 'builds'} ${owner && !/unnamed|undisclosed|unknown/i.test(owner) ? poss(owner) + ' ' : 'the '}${what}?`;
+  const qHead = ask('');
   return { race, open, val, what, head, qHead, sub, rows, openPk, dense, ref, packs, bottom, ac, reported, secTitle };
 }
 
@@ -153,7 +171,7 @@ body>*{flex:none}
 .ph .cr{position:absolute;right:0;top:0;background:rgba(11,22,38,.72);color:#fff;font:600 14px/1.3 'Montserrat';padding:6px 12px;border-bottom-left-radius:8px;max-width:78%}
 .hook{padding:6px 40px 0;font:900 ${hookFs}px/0.92 'Montserrat';color:${ac};letter-spacing:-.03em;white-space:nowrap}
 .hook small{display:block;font:800 26px/1.1 'Montserrat';color:#6b6b6b;letter-spacing:0;margin-top:8px;white-space:normal}
-.q{padding:12px 40px 0;font-weight:900;font-size:calc(${qFs}px * var(--k));line-height:1.02;font-family:'Montserrat';text-transform:uppercase;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.q{padding:12px 40px 0;font-weight:900;font-size:calc(${qFs}px * var(--k) * var(--qk));line-height:1.02;font-family:'Montserrat';text-transform:uppercase;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .sub{padding:8px 40px 0;font:700 24px/1.2 'Montserrat';color:#6b6b6b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stepper{margin:14px 40px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
 .stepper div{height:calc(62px * var(--k));border-radius:10px;background:#eef1f5;color:#6b6b6b;display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 17px/1.05 'Montserrat';text-transform:uppercase}
@@ -169,7 +187,7 @@ body>*{flex:none}
 .pk{display:flex;height:calc(60px * var(--k));border-radius:10px;overflow:hidden}
 .pk div{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font:800 14px/1.1 'Montserrat';text-align:center;padding:0 6px;overflow:hidden}
 .pk div b{font:900 21px/1 'Montserrat'}
-:root{--k:1}
+:root{--k:1;--qk:1}
 .gap,.sp{flex:1 1 0;min-height:6px}
 .fit .gap,.fit .sp{display:none}.fit .ph{flex:none;height:${photo ? 300 : 150}px}
 .bl{background:#111;color:#fff;border-radius:14px;margin:0 40px;padding:13px 22px;font:700 calc(23px * var(--k))/1.25 'Montserrat'}
@@ -192,6 +210,6 @@ ${hasPk ? `<div class="sec">Packages still to be let<small>Research brief, ${esc
 <div class="bl"><b>Bottom line:</b> ${esc(d.bottom)}</div>
 <div class="cta"><b>Project Alerts</b> · ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>
 <div class="ft"><b>Sources:</b> ${esc(f.source || 'public reports')}${d.reported ? ', ' + esc(d.reported) : ''}${bar && bar.length && d.ref ? '; package shares: ' + esc(d.ref.source || 'published reference') : ''}${f.brief ? `; World Trade Pro research brief, ${esc(day(f.brief.date))} (${f.brief.pages} public source pages read)` : ''}. Own infographic © World Trade Pro Research · Share with credit.</div>
-<script>(function(){const fit=()=>{const b=document.body,r=document.documentElement,ft=document.querySelector('.ft');b.classList.add('fit');const ok=()=>ft.getBoundingClientRect().bottom+12<=1350;let k=1;while(k<1.4){r.style.setProperty('--k',(k+0.05).toFixed(2));if(!ok()){r.style.setProperty('--k',k.toFixed(2));break;}k+=0.05;}b.classList.remove('fit');};(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);})();</script>
+<script>(function(){const fit=()=>{const b=document.body,r=document.documentElement,ft=document.querySelector('.ft');b.classList.add('fit');const q=document.querySelector('.q'),qok=()=>!q||q.scrollHeight<=q.clientHeight+parseFloat(getComputedStyle(q).lineHeight)/2,ok=()=>ft.getBoundingClientRect().bottom+12<=1350&&qok();let qk=1;while(!qok()&&qk>0.72){qk-=0.04;r.style.setProperty('--qk',qk.toFixed(2));}let k=1;while(k<1.4){r.style.setProperty('--k',(k+0.05).toFixed(2));if(!ok()){r.style.setProperty('--k',k.toFixed(2));break;}k+=0.05;}b.classList.remove('fit');};(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);})();</script>
 </body></html>`;
 }
