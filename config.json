@@ -19,6 +19,8 @@
       "name": "World Trade Pro",
       "deepCard": true,
       "deepCardSlotUtc": "09:00",
+      "deepCardStyle": "infographic",
+      "_deepCardStyle": "2026-12-05 owner ('接进去' after the IJmuiden Ver sample): main-page deep card = bench_card.mjs benchInfographicHtml (money hook number, question, S1-S5 stage bar, rows, typical cost split bar, bottom line). 'card' = the earlier white table card (benchCardHtml).",
       "_slots": "2026-12-05 owner: three posts a day on the main page, spread out - 09:00 UTC the single-project deep data post (deepCard), 13:00 UTC the industry / region ranking image (globe.slotUtc), 17:00 UTC the buyer-side supplier ranking image (globe.makersSlotUtc, workflow makers.yml). The old seller/buyer and Commodity Decoded videos are not posted here: every entry of the video queue is held.",
       "_deepCard": "2026-12-05 owner ('改成图片卡'): one who-will-build / who-builds picture card a day on the main page (pick_official.mjs -> queue file main-deep, card = bench_card.mjs, text = deep_post.mjs), a project the Infrastructure page does not post that day, bid races first, numbers checked against the source; no project passes -> no card that day. false = off.",
       "newsPerDay": 0,

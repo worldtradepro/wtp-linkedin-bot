@@ -43,7 +43,8 @@ export const ACCENTS = {
   silos: '#9e7a00', default: '#e8641b',
 };
 export const accentFor = (f) => ACCENTS[artKey(f.sector, f.subsector, f.name, f.capacity)] || ACCENTS.default;
-export function benchCardHtml(f, { row = null, accent = '', photo = '', photoCredit = '', cta = 'projects like this that match your product, sent the same day on WhatsApp.' } = {}) {
+// Everything the card SAYS (both looks share it): headline, fact line, rows, open packages, typical cost split, bottom line.
+export function benchData(f, { row = null, accent = '' } = {}) {
   const bidders = biddersOf(row || f), race = bidders.length > 0, con = builderOf(f), owner = ownerOf(f), val = valueText(f), what0 = eventWhat(f).replace(/\u00a0/g, ' '), what = owner && what0.toLowerCase().startsWith(owner.toLowerCase() + ' ') ? what0.slice(owner.length + 1) : what0;
   const reported = day(f.reportDate), ship = /^Shipyard/.test(f.contractorLabel || '');
   const open = !race && isOpen(f), bp = f.brief?.parties || [], grp = (c) => bp.filter((p) => p.cls === c);
@@ -63,6 +64,14 @@ export function benchCardHtml(f, { row = null, accent = '', photo = '', photoCre
   const bottom = open ? `${soWhat(f)} No builder is named yet: vendor lists form before the award.` : race ? 'No award yet. Vendor lists form now, before the award: bidders ask suppliers for quotes at this stage.'
     : `${soWhat(f)} The vendor list to get on is ${poss(con)}.`;
   const ac = accent || accentFor(f);
+  const secTitle = race ? `Bidders named, as reported ${reported}` : open ? `Who is in so far, reported ${reported}` : `Who is in, reported ${reported}`;
+  // the infographic shows the money as its own hook number, so its question leaves the value out
+  const qHead = `Who ${race || open ? 'will build' : 'builds'} ${owner && !/unnamed|undisclosed|unknown/i.test(owner) ? poss(owner) + ' ' : 'the '}${what}?`;
+  return { race, open, val, what, head, qHead, sub, rows, openPk, dense, ref, packs, bottom, ac, reported, secTitle };
+}
+
+export function benchCardHtml(f, { row = null, accent = '', photo = '', photoCredit = '', cta = 'projects like this that match your product, sent the same day on WhatsApp.' } = {}) {
+  const { race, open, head, sub, rows, openPk, dense, ref, packs, bottom, ac, reported } = benchData(f, { row, accent });
   const fs = head.length <= 40 ? 76 : head.length <= 58 ? 64 : head.length <= 82 ? 54 : 46;
   const rowFs = rows.length <= 3 ? 46 : 38;
   return `<!doctype html><html><head><meta charset="utf-8">
@@ -111,5 +120,76 @@ ${packs.length ? `<div class="sec">What gets bought, typical share of build cost
 <div class="bl"><b>Bottom line:</b> ${esc(bottom)}</div>
 <div class="cta"><b>Project Alerts:</b> ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>
 <div class="ft"><div>Sources: ${esc(f.source || 'public reports')}${reported ? ', ' + esc(reported) : ''}${ref ? '; package shares: ' + esc(ref.source || 'published reference') : ''}${f.brief ? `; World Trade Pro research brief, ${esc(day(f.brief.date))} (${f.brief.pages} public source pages read)` : ''}.</div><div><b>Own infographic © World Trade Pro Research</b><br>Share with credit · worldtradepro.com</div></div>
+</body></html>`;
+}
+
+// 2026-12-05 owner ("非常好" on the IJmuiden Ver sample, then "接进去"): the same facts as an INFOGRAPHIC - the money as a hook number,
+// the question, our tracker stage as an S1-S5 bar, the rows, open packages or the typical cost split as one stacked bar, bottom line.
+// Layout of the sample built in the strategy session (bench_infographic.mjs there); the words come from benchData(), no model text.
+const STEPS = [['S1', 'Lead'], ['S2', 'Development'], ['S3', 'Decision'], ['S4', 'Tender'], ['S5', 'Awarded']];
+const PALETTE = ['#0f2d5e', '#e8641b', '#1b8a4b', '#6d7a12', '#7b1fa2'];
+export function benchInfographicHtml(f, { row = null, accent = '', photo = '', photoCredit = '', cta = 'Projects like this for your product, same day on WhatsApp' } = {}) {
+  const d = benchData(f, { row, accent }), ac = d.ac;
+  const cur = STEPS.findIndex(([k]) => k === String(f.stage || '').slice(0, 2));
+  const hook = d.val || '';
+  const hookFs = hook.length <= 6 ? 190 : hook.length <= 9 ? 150 : hook.length <= 13 ? 112 : 88;
+  const hookSub = f.capacity && f.capacity.length <= 34 ? f.capacity : '';
+  const head = hook ? d.qHead : d.head;
+  const hasPk = d.openPk.length >= 2, bar = !hasPk && d.packs.filter((p) => p.share >= 8);
+  const rows = d.rows.slice(0, hasPk || (bar && bar.length) ? 4 : 5);
+  const qFs = head.length <= 50 ? 54 : head.length <= 80 ? 48 : head.length <= 110 ? 42 : 36;
+  const day = (s) => (/^\d{4}-\d{2}-\d{2}/.test(s || '') ? new Date(s.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : String(s || ''));
+  return `<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;background:#fff;overflow:hidden;color:#111;display:flex;flex-direction:column}
+body>*{flex:none}
+.ph{flex:4 1 0;min-height:120px;max-height:${photo ? 470 : 230}px;position:relative;overflow:hidden;background:color-mix(in srgb,${ac} 18%,#fff)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.ph svg{position:absolute;left:0;bottom:-1px;width:100%;height:46px}
+.ph .tag{position:absolute;left:24px;top:20px;background:#0f2d5e;border-radius:8px;padding:8px 14px}
+.ph .tag img{height:52px;display:block}
+.ph .cr{position:absolute;right:0;top:0;background:rgba(11,22,38,.72);color:#fff;font:600 14px/1.3 'Montserrat';padding:6px 12px;border-bottom-left-radius:8px;max-width:78%}
+.hook{padding:6px 40px 0;font:900 ${hookFs}px/0.92 'Montserrat';color:${ac};letter-spacing:-.03em;white-space:nowrap}
+.hook small{display:block;font:800 26px/1.1 'Montserrat';color:#6b6b6b;letter-spacing:0;margin-top:8px;white-space:normal}
+.q{padding:12px 40px 0;font:900 ${qFs}px/1.02 'Montserrat';text-transform:uppercase;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sub{padding:8px 40px 0;font:700 24px/1.2 'Montserrat';color:#6b6b6b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stepper{margin:14px 40px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stepper div{height:62px;border-radius:10px;background:#eef1f5;color:#6b6b6b;display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 17px/1.05 'Montserrat';text-transform:uppercase}
+.stepper div b{font:900 22px/1 'Montserrat'}
+.stepper div.on{background:${ac};color:#fff}
+.sec{margin:16px 40px 0;background:${ac};color:#fff;border-radius:12px 12px 0 0;padding:9px 18px;font:800 25px/1.1 'Montserrat';display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sec small{font:700 13px 'Montserrat';white-space:nowrap}
+.box{margin:0 40px;border:3px solid ${ac};border-top:0;border-radius:0 0 12px 12px;padding:10px 14px;display:flex;flex-direction:column;gap:8px}
+.r{border:3px solid ${ac};border-radius:14px;display:grid;grid-template-columns:200px 1fr;align-items:center;min-height:52px}
+.r b{font:900 24px/1 'Montserrat';color:${ac};text-transform:uppercase;padding-left:16px}
+.r span{font:800 30px/1.08 'Montserrat';padding:7px 16px;border-left:3px solid ${ac};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.r span.s{font-size:24px;font-weight:700}
+.pk{display:flex;height:60px;border-radius:10px;overflow:hidden}
+.pk div{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font:800 14px/1.1 'Montserrat';text-align:center;padding:0 6px;overflow:hidden}
+.pk div b{font:900 21px/1 'Montserrat'}
+.gap{flex:1 1 0;min-height:8px}
+.sp{flex:1 1 0;max-height:34px}
+.bl{background:#111;color:#fff;border-radius:14px;margin:0 40px;padding:13px 22px;font:700 23px/1.25 'Montserrat'}
+.bl b{color:color-mix(in srgb,${ac} 45%,#fff);text-transform:uppercase;font-weight:900}
+.cta{margin:10px 40px 0;border:3px solid ${ac};border-radius:14px;padding:9px 18px;font:700 21px/1.2 'Montserrat';text-align:center}
+.cta small{display:block;font:800 20px/1.2 'Montserrat';color:${ac};margin-top:2px}
+.ft{margin:8px 40px 12px;font:500 13px/1.35 'Montserrat';color:#6b6b6b}
+.ft b{color:#111}
+</style></head><body>
+<div class="ph">${photo ? `<img src="${photo}" alt="">` : ''}<div class="tag"><img src="${LOGO}" alt=""></div>${photoCredit ? `<div class="cr">${esc(photoCredit)}</div>` : ''}
+<svg viewBox="0 0 1080 46" preserveAspectRatio="none"><path d="M0 46 L0 30 Q 300 -14 700 16 T 1080 4 L1080 46 Z" fill="#fff"/><path d="M0 30 Q 300 -14 700 16 T 1080 4" fill="none" stroke="${ac}" stroke-width="9"/></svg></div>
+${hook ? `<div class="hook">${esc(hook)}${hookSub ? `<small>${esc(hookSub)}</small>` : ''}</div>` : ''}
+<div class="sp"></div><div class="q">${esc(head)}</div>
+<div class="sub">${esc(d.sub)}</div>
+<div class="sp"></div>${cur >= 0 ? `<div class="stepper">${STEPS.map(([k, l], i) => `<div class="${i === cur ? 'on' : ''}"><b>${k}</b>${l}</div>`).join('')}</div>` : ''}
+<div class="sp"></div>${rows.length ? `<div class="sec">${esc(d.secTitle)}<small>© World Trade Pro Research</small></div><div class="box">${rows.map(([k, x]) => `<div class="r"><b>${esc(k)}</b><span${String(x).length > 30 ? ' class="s"' : ''}>${esc(x)}</span></div>`).join('')}</div>` : ''}
+${hasPk ? `<div class="sec">Packages still to be let<small>Research brief, ${esc(day(f.brief.date))}</small></div><div class="box">${d.openPk.map((x) => `<div class="r"><b>${esc(x.status)}</b><span class="s">${esc(x.package)}${x.date ? ' · ' + esc(x.date) : ''}</span></div>`).join('')}</div>` : ''}
+<div class="sp"></div>${bar && bar.length ? `<div class="sec">What gets bought<small>typical share of build cost, not this project’s contract</small></div><div class="box"><div class="pk">${bar.map((p, i) => `<div style="flex:${p.share};background:${PALETTE[i % PALETTE.length]}"><b>${esc(p.share)}%</b>${esc(p.name)}</div>`).join('')}</div></div>` : ''}
+<div class="gap"></div>
+<div class="bl"><b>Bottom line:</b> ${esc(d.bottom)}</div>
+<div class="cta"><b>Project Alerts</b> · ${esc(cta)}<small>worldtradepro.com/project-leads</small></div>
+<div class="ft"><b>Sources:</b> ${esc(f.source || 'public reports')}${d.reported ? ', ' + esc(d.reported) : ''}${bar && bar.length && d.ref ? '; package shares: ' + esc(d.ref.source || 'published reference') : ''}${f.brief ? `; World Trade Pro research brief, ${esc(day(f.brief.date))} (${f.brief.pages} public source pages read)` : ''}. Own infographic © World Trade Pro Research · Share with credit.</div>
 </body></html>`;
 }

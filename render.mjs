@@ -19,7 +19,7 @@ import { officialPhoto } from './official_photo.mjs';
 import { deepBriefHtml, trackerRows, chartFor } from './deep_card.mjs';
 import * as variants from './deep_variants.mjs';
 import { deepPostBlocks } from './deep_post.mjs';
-import { benchCardHtml, benchKind } from './bench_card.mjs';
+import { benchCardHtml, benchInfographicHtml, benchKind } from './bench_card.mjs';
 import { THEMES, renderWhoBuilds, whoBuildsPost } from './who_builds.mjs';
 let trackerCache90 = null;
 let trackerCache = null;   // our tracker's last 30 days, fetched once per run for the deep cards' charts
@@ -545,7 +545,9 @@ for (const f of files) {
     const opts = hero ? { ...hero } : { chart: chartFor(facts, trackerCache, DATE) };
     await page.setViewportSize({ width: 1080, height: 1350 });
     const bench = cfg.accounts.infra.benchCard === false ? '' : benchKind(facts);
-    if (bench) await drawOwn(page, benchCardHtml(facts, { photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
+    // 2026-12-05 owner ("接进去"): the main page's deep card uses the infographic look (accounts.main.deepCardStyle "card" = old look)
+    const benchHtml = p.account === 'main' && cfg.accounts.main?.deepCardStyle !== 'card' ? benchInfographicHtml : benchCardHtml;
+    if (bench) await drawOwn(page, benchHtml(facts, { photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
     else await drawOwn(page, deepBriefHtml(facts, { ...opts, who: cfg.accounts.infra.deepWhoText === true, today: DATE, timeline: variants.timelineOf(facts.keyDates), photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: out, clip: { x: 0, y: 0, width: 1080, height: 1350 } });
