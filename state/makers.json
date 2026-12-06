@@ -1,6 +1,6 @@
 {
- "index": 1,
- "no": 1,
+ "index": 2,
+ "no": 2,
  "runs": {
   "2026-12-06": {
    "type": "makers",
@@ -11,7 +11,17 @@
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@1e95627e7464618330c0ab41b3121c7886618078/globe/2026-12-06-makers/who-makes-pipe-fittings-001.jpg",
    "postId": "6b1521f98f3fff7d72d5164c",
    "dueAt": "2026-12-06T17:00:00.000Z"
+  },
+  "2026-12-07": {
+   "type": "makers",
+   "key": "China",
+   "no": 2,
+   "file": "who-makes-china-002.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@82400ac52850e1de307feb92e1d156e5fe3c61d5/globe/2026-12-07-makers/who-makes-china-002.jpg",
+   "postId": "6b153a8bb4760ec00e6c3866",
+   "dueAt": "2026-12-07T17:00:00.000Z"
   }
  },
- "supplierNo": 1
+ "supplierNo": 2
 }
