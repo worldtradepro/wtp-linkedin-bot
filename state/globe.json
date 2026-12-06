@@ -34,6 +34,34 @@
    "url": null,
    "postId": null,
    "dueAt": null
+  },
+  "2026-12-06": {
+   "type": "rank",
+   "no": 1,
+   "file": "top3-power-001.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@f87f9884138da4e80898055e0e43214f33028288/globe/2026-12-06/top3-power-001.jpg",
+   "postId": "6b153a7f8f3fff7d72e1c353",
+   "dueAt": "2026-12-06T13:00:00.000Z",
+   "picks": [
+    "Misfah and Duqm gas power plants",
+    "Greek Island Power Cable Links",
+    "Goyang Changneung CHP Plant"
+   ],
+   "group": "power",
+   "days": 7
   }
+ },
+ "rankNo": 1,
+ "rankIndex": 1,
+ "rankShown": {
+  "power": [
+   "Misfah and Duqm gas power plants",
+   "Greek Island Power Cable Links",
+   "Goyang Changneung CHP Plant"
+  ]
+ },
+ "rankTurns": {
+  "power": 1
  }
 }
