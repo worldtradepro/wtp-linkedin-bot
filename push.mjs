@@ -97,7 +97,8 @@ async function imageOk(url, onlyWebSafe = false) {
 
 async function imageUrlFor(p) {
   // A photo is hot-linked from the publisher (we do not re-host others' pictures) - but only when it is a web-safe jpeg/png/gif that Buffer can fetch.
-  if (p.imageKind === 'photo' && p.imageUrl && !p.imageRehost && await imageOk(p.imageUrl, true)) return p.imageUrl;
+  // OWN_IMAGES=1 (daily.yml, posts booked days ahead): never the news site's picture URL, always our own copy
+  if (!process.env.OWN_IMAGES && p.imageKind === 'photo' && p.imageUrl && !p.imageRehost && await imageOk(p.imageUrl, true)) return p.imageUrl;
   if (!IMAGE_BASE) return DRY ? `https://example.invalid/${DATE}/${p.id}.${p.imageKind === 'photo' ? 'jpg' : 'png'}` : null;
   const url = `${IMAGE_BASE}/${DATE}/${p.id}.${p.imageKind === 'photo' ? 'jpg' : 'png'}`;
   for (let i = 0; i < 6; i++) { if (await imageOk(url)) return url; await new Promise((r) => setTimeout(r, 4000)); }   // raw.githubusercontent may lag a few seconds after the push
@@ -160,6 +161,8 @@ for (const p of posts) {
   const ch = channels[p.account];
   const wanted = Date.parse(p.scheduledAtUtc);
   const dues = (duesByChannel[ch] ||= []);
+  // Buffer holds at most 10 scheduled posts per channel; with posts booked two days ahead the Infrastructure page can reach that
+  if (MODE !== 'draft' && dues.length >= (B.maxScheduledPerChannel ?? 10)) { log(`- ${p.id}: ${dues.length} posts already waiting in Buffer on ${p.account} - skipped`); results.skipped++; continue; }
   const placed = placeAt(dues, wanted);
   const cutoff = Date.parse(p.scheduledAtUtc.slice(0, 10) + 'T' + LATEST + ':00Z');
   if (MODE !== 'draft' && placed > cutoff) { log(`- ${p.id}: no room before ${LATEST} UTC with a ${GAP / 60000} min gap (wanted ${p.scheduledAtUtc.slice(11, 16)}) - skipped`); results.skipped++; continue; }

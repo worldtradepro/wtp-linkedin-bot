@@ -23,6 +23,8 @@ const args = process.argv.slice(2);
 const DRY = args.includes('--dry');
 const dateArg = args.includes('--date') ? args[args.indexOf('--date') + 1] : null;
 const TODAY = dateArg || new Date().toISOString().slice(0, 10);
+// since 2026-12-06 daily.yml builds the posts two days before they go out: the data windows end at the real today, not the post date
+const DATA_DAY = [TODAY, new Date().toISOString().slice(0, 10)].sort()[0];
 const API = cfg.site + '/wp-json/wtp/v1/opportunities';
 const STATE_FILE = join(HERE, 'state', 'used.json');
 const RECENT_FILE = join(HERE, 'state', 'recent_posts.json');   // headlines of the last days' news posts (topic repeats across days)
@@ -327,13 +329,13 @@ const used = new Set(existsSync(STATE_FILE) ? JSON.parse(readFileSync(STATE_FILE
 
 const recentNews = (existsSync(RECENT_FILE) ? JSON.parse(readFileSync(RECENT_FILE, 'utf8')).posts || [] : []).filter((r) => r.date >= dayShift(TODAY, -3) && r.date < TODAY);
 
-const flow = await fetchJson(`${API}?report_type=flow_distortion&from=${dayShift(TODAY, -2)}&to=${TODAY}&limit=1000`);
+const flow = await fetchJson(`${API}?report_type=flow_distortion&from=${dayShift(DATA_DAY, -2)}&to=${DATA_DAY}&limit=1000`);
 // Infrastructure: the freshest 7 days are the paid window, so anonymous requests only ever see 7-15 days back.
 // With WTP_BOT_SECRET set (env var / GitHub secret — never commit it) the API skips the gate and the bot posts the
 // last 7 days instead; without it the bot falls back to the free window and posts lag ~1 week.
 const SECRET = process.env.WTP_BOT_SECRET || '';
-const epcFrom = SECRET ? dayShift(TODAY, -6) : dayShift(TODAY, -15);
-const epcTo = SECRET ? TODAY : dayShift(TODAY, -7);
+const epcFrom = SECRET ? dayShift(DATA_DAY, -6) : dayShift(DATA_DAY, -15);
+const epcTo = SECRET ? DATA_DAY : dayShift(DATA_DAY, -7);
 const epc = await fetchJson(`${API}?report_type=epc&from=${epcFrom}&to=${epcTo}&limit=1000${SECRET ? '&secret=' + encodeURIComponent(SECRET) : ''}`);
 
 // 2026-11-06 "Source: w" / "Venergy VLCC order - Source: International Mining" (link was splash247.com): a row's source_name is

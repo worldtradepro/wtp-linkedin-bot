@@ -7,10 +7,19 @@ name: linkedin-daily
 on:
   schedule:
     # GitHub drops / delays runs near the top of the hour (the 04:00 run of 2026-09-21 never fired): use off-peak minutes and a backup.
-    - cron: '17 3 * * *'     # main trigger, 03:17 UTC daily (first post slot is 07:00 UTC)
-    - cron: '47 4 * * *'     # backup trigger: does nothing when today's posts were already pushed
+    # 2026-12-06 (owner: "可以提前跑2天后的"): scheduled runs started 7-9 hours late two days running, so a run now builds and books the
+    # posts of the day AFTER TOMORROW (repository variable LEAD_DAYS, default 2). A late start no longer costs a post. Extra triggers
+    # are backups: a run finds the target day already pushed and does nothing.
+    - cron: '17 3 * * *'
+    - cron: '47 4 * * *'
+    - cron: '47 7 * * *'
+    - cron: '47 12 * * *'
   workflow_dispatch:
     inputs:
+      date:
+        description: 'Post date YYYY-MM-DD (empty = today + LEAD_DAYS)'
+        required: false
+        default: ''
       attempt:
         description: 'Set by the retry job (1-5); leave as it is'
         required: false
@@ -28,6 +37,7 @@ jobs:
     if: ${{ vars.BOT_PAUSED != 'true' }}
     outputs:
       blocked: ${{ steps.probe.outputs.blocked || steps.probe2.outputs.blocked }}
+      date: ${{ steps.when.outputs.date }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -57,13 +67,19 @@ jobs:
           echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
           exit 1
       - uses: actions/checkout@v4
-      - name: Skip the backup run when today's posts are already pushed
+      - name: Which day these posts are for
+        id: when
+        run: |
+          D="${{ github.event.inputs.date }}"
+          [ -z "$D" ] && D=$(date -u -d "+${{ vars.LEAD_DAYS || '2' }} days" +%F)
+          echo "date=$D" >> "$GITHUB_OUTPUT"; echo "POST_DATE=$D" >> "$GITHUB_ENV"; echo "Posts for $D"
+      - name: Skip the backup run when that day's posts are already pushed
         id: guard
         run: |
           SKIP=false
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"$(date -u +%F):" state/pushed.json 2>/dev/null; then
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"$POST_DATE:" state/pushed.json 2>/dev/null; then
             SKIP=true
-            echo "Today's posts were already pushed - nothing to do (backup trigger)."
+            echo "The posts for $POST_DATE were already pushed - nothing to do (backup trigger)."
           fi
           # 2026-09-30: the single news / project posts are replaced by the Daily Scan carousels (daily-scan.yml) -
           # but only once that workflow can run (its model secret exists); until then the single posts keep the pages alive.
@@ -98,7 +114,7 @@ jobs:
         if: ${{ steps.guard.outputs.skip != 'true' }}
       - name: Trade Flow flash card first (the news posts avoid the stories it names)
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        run: node sharecards.mjs --flash-only
+        run: node sharecards.mjs --flash-only --date "$POST_DATE"
 
       - name: Merge duplicate Infrastructure projects first (a failure must not stop the posts)
         if: ${{ steps.guard.outputs.skip != 'true' && vars.DEDUPE_PAUSED != 'true' }}
@@ -106,22 +122,22 @@ jobs:
         run: python3 dedupe_projects.py
       - name: Generate the day's queue
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        run: node generate.mjs
+        run: node generate.mjs --date "$POST_DATE"
       - name: Photo first - keep the candidates with an official project photo
         if: ${{ steps.guard.outputs.skip != 'true' }}
         timeout-minutes: 30
-        run: node pick_official.mjs
+        run: node pick_official.mjs --date "$POST_DATE"
       - name: Render images
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        run: node render.mjs
+        run: node render.mjs --date "$POST_DATE"
       - name: Map cards (Trade Flow flash / weekly, Infrastructure projects) from the map's own Share card
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        run: node sharecards.mjs
+        run: node sharecards.mjs --date "$POST_DATE"
       - name: Publish our own card images (branch "images")
         if: ${{ steps.guard.outputs.skip != 'true' }}
         run: |
           set -e
-          DATE=$(date -u +%F)
+          DATE="$POST_DATE"
           git config user.name "wtp-bot"
           git config user.email "wtp-bot@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin images >/dev/null 2>&1; then
@@ -132,8 +148,9 @@ jobs:
           fi
           mkdir -p "../_images/$DATE"
           cp queue/$DATE/images/*.png "../_images/$DATE/" 2>/dev/null || true
-          # photos whose original format Buffer may reject (e.g. webp): host our normalised JPEG for those only
-          node -e "const fs=require('fs');const d='queue/'+process.argv[1]+'/';for(const f of fs.readdirSync(d).filter(x=>x.endsWith('.json'))){const p=JSON.parse(fs.readFileSync(d+f,'utf8'));if(p.imageRehost)fs.copyFileSync(d+'images/'+p.id+'.jpg','../_images/'+process.argv[1]+'/'+p.id+'.jpg');}" "$DATE"
+          # posts are booked days ahead, so every photo is served from our own copy (a news site may move or drop its picture
+          # before Buffer publishes): push.mjs uses these URLs when OWN_IMAGES=1
+          cp queue/$DATE/images/*.jpg "../_images/$DATE/" 2>/dev/null || true
           cd ../_images
           git add -A
           git diff --cached --quiet || git commit -m "images $DATE"
@@ -141,7 +158,9 @@ jobs:
       - name: Push to Buffer
         id: buffer
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        run: node push.mjs
+        env:
+          OWN_IMAGES: '1'
+        run: node push.mjs --date "$POST_DATE"
       # the firewall sometimes turns on a runner in the middle of a run: ask again after a failure (only while nothing was pushed to Buffer: a second run must not post twice)
       - name: Did the site start refusing this runner?
         id: probe2
@@ -162,7 +181,7 @@ jobs:
           git config user.name "wtp-bot"
           git config user.email "wtp-bot@users.noreply.github.com"
           git add state/*.json || true
-          git diff --cached --quiet || (git commit -m "state $(date -u +%F)" && git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})
+          git diff --cached --quiet || (git commit -m "state $POST_DATE" && git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})
       - name: Keep the readable preview (no images)
         if: ${{ always() && steps.guard.outputs.skip != 'true' }}
         uses: actions/upload-artifact@v4
@@ -186,10 +205,11 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          POST_DATE: ${{ needs.run.outputs.date }}
           EVENT: ${{ github.event_name }}
         run: |
           case "$ATTEMPT" in
             1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
             *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
           esac
-          gh workflow run daily.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT
+          gh workflow run daily.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT -f date=$POST_DATE

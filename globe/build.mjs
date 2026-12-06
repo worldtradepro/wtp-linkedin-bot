@@ -19,7 +19,10 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8')).
 const STATE = path.join(ROOT, 'state', 'globe.json');
 const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : { projectNo: 0, supplierNo: 0, catIndex: 0, runs: {} };
 const P = arg('date') || new Date().toISOString().slice(0, 10);
-const dayBefore = new Date(Date.parse(P + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10);
+// the data runs to the day before the post date, but never past yesterday: since 2026-12-06 the card is built two days before it posts,
+// and a "week to <date>" label must not name days that have not happened yet
+const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+const dayBefore = [new Date(Date.parse(P + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10), yesterday].sort()[0];
 const cycleIdx = Math.floor((Date.parse(P) - Date.parse(cfg.startDate)) / 86400000);
 const type = arg('type') || cfg.cycle[((cycleIdx % cfg.cycle.length) + cfg.cycle.length) % cfg.cycle.length];
 const out = arg('out') || path.join(ROOT, 'reports', 'out', 'globe', arg('type') === 'makers' ? P + '-makers' : P);
