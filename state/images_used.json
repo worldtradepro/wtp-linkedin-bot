@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-05",
-      "id": "infra-1",
-      "url": "https://princetondg.com/wp-content/uploads/2026/11/Web-Banner_800x450.jpg",
-      "hash": "942caeb151ba217a3dd0b9ef80e0435ce27472bf"
-    },
-    {
-      "date": "2026-11-05",
-      "id": "infra-2",
-      "url": "https://virya-energy.com/wp-content/uploads/2025/10/Open_Graph_Image_1200x630-copy.jpg",
-      "hash": "ec4b25c9b544f29e361ec160a60bc92037525511"
-    },
-    {
       "date": "2026-11-06",
       "id": "infra-2",
       "url": "https://cdn.prod.website-files.com/65d656d7af48f196e88745fe/691c44626373d306345e84e2_KAO%20data.jpg",
@@ -407,6 +395,30 @@
       "id": "infra-3",
       "url": "https://etimg.etb2bimg.com/thumb/msid-136443457,imgsize-157030,width-1200,height=627,overlay-etenergy,resizemode-75/renewable/a-p-moller-capital-launches-india-renewable-platform-with-5-gw-target.jpg",
       "hash": "9b2407d84d9f3784904f6eeec8854c2356889fc5"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1773186704394-919b2aa3179a",
+      "hash": "39296df58cbffba489949ce3e924b304cee18d99"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "infra-2",
+      "url": "https://www.rwe.com/-/media/RWE/images/07-presse/rwe-ag/open-graph/2026/OG-2026-12-03-rwe-baut-hochmodernes-800-megawatt-kraftwerk-in-weisweiler.jpg",
+      "hash": "8a902ac38f0abb3e778336e248de38eb478ce095"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1616694906857-2c938fe630bf",
+      "hash": "6d294d8cd361a38ee72698b1fb954ce507d5775b"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1635174815469-6efd052297d4",
+      "hash": "de26bc0d974821019a42623cb77a4fb0fce43f27"
     }
   ]
 }

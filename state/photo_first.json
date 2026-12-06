@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-04",
-      "search": "brave",
-      "checked": 10,
-      "photos": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Dangote Refinery Crude Deliveries",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "Drax Power Station Data Centre Plans",
-          "result": "photo: official photo (owner: Drax, drax.com)"
-        },
-        {
-          "rank": 3,
-          "project": "Mazoon Copper Project",
-          "result": "official page mdo.om: no share picture"
-        },
-        {
-          "rank": 4,
-          "project": "GSFC Phosphoric Acid–Sulfuric Acid Complex",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 5,
-          "project": "Cambrex Iowa API Expansion",
-          "result": "official page cambrex.com: no share picture"
-        },
-        {
-          "rank": 6,
-          "project": "Coral North FLNG Drilling Campaign",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 7,
-          "project": "Papua LNG Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 8,
-          "project": "GE Vernova Gas Turbine Orders",
-          "result": "no official page found"
-        },
-        {
-          "rank": 9,
-          "project": "Sea Link Development",
-          "result": "no official page found"
-        },
-        {
-          "rank": 10,
-          "project": "Teesside Electricity Substation",
-          "result": "search: 10 results, none on a project party's own website"
-        }
-      ],
-      "kept": [
-        "infra-1: Dangote Refinery Crude Deliveries (fact card)",
-        "infra-2: Drax Power Station Data Centre Plans (photo)"
-      ]
-    },
-    {
       "date": "2026-11-05",
       "search": "brave",
       "checked": 4,
@@ -4109,6 +4047,174 @@
         "infra-2: Hartlepool Advanced Nuclear Plant (Xe-100) (photo)",
         "infra-3: APMC India Renewable Platform – Karnataka Solar (photo)",
         "infra-4: McCloud Generation Facility (Meta El Paso) (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "market": "",
+      "deepKind": "",
+      "search": "brave",
+      "checked": 8,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Scatec Brazil 180 MW Battery Storage Auction Award",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Bakken East Pipeline",
+          "result": "photo: stock photo (gas pipeline)"
+        },
+        {
+          "rank": 3,
+          "project": "Doraleh Container Terminal Expansion",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 4,
+          "project": "RWE Weisweiler Combined-Cycle Gas Plant",
+          "result": "photo: official photo (owner: RWE, rwe.com)"
+        },
+        {
+          "rank": 5,
+          "project": "ERock Generators for Texas Data Center Campus",
+          "result": "not checked"
+        },
+        {
+          "rank": 6,
+          "project": "Normet Iisalmi Underground Mining Equipment Factory Expansion",
+          "result": "photo: stock photo (open pit mine)"
+        },
+        {
+          "rank": 7,
+          "project": "Supply and Delivery of Distribution Transformers and Accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "CONSTRUCTION OF ULTRAMODERN ABBATOIR AND ARTIFICIAL INSEMINATION CENTRE",
+          "result": "photo: stock photo (wheat field harvest)"
+        },
+        {
+          "rank": 9,
+          "project": "PACKAGE 1: CONSTRUCTION OF FARM CONNECTING ROAD WITH HYDRAULIC STRUCTURE AND SECURITY SOLAR LIGHT",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Kenai LNG Import Facility",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Delfin FLNG Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Hualilán Gold Mine",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 13,
+          "project": "Structures construction – Market dialogue invitation, Contract 2215 Helicopter Platform, Nye Aker",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Port Qasim 1,320 MW Coal Supply Procurement",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Rooppur NPP Unit 2 Nuclear Fuel Delivery",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "TePu-TuNai Gas Field Cluster",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Co-located Battery at Australia's Largest Solar Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Bellville Graphene Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Troilus Gold-Copper Mining Fleet",
+          "result": "deep card (value found in source; owner found; research brief: 4 companies found in 2 source pages)"
+        },
+        {
+          "rank": 20,
+          "project": "Baltica 2 Offshore Wind Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Development of 2,000 ha irrigated perimeter in Dionkélé plain, including related social infrastructure",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Gasholder works – Low-pressure gas holder",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Construction work for power plant – Turnkey design, supply and build of PV Lubieszów, 38 MW",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Capital Tankers 14-Vessel Newbuild Acquisition",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Adani Transmission Conductor Supply MoU",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Starbase Data Center Fuel Cell Power",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Fleeming Jenkin cable-laying vessel",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Bhivpuri Pumped Hydro Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Evalend Newcastlemax Newbuild Pair",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Bakken East Pipeline (photo)",
+        "infra-2: RWE Weisweiler Combined-Cycle Gas Plant (photo)",
+        "infra-3: Normet Iisalmi Underground Mining Equipment Factory Expansion (photo)",
+        "infra-4: CONSTRUCTION OF ULTRAMODERN ABBATOIR AND ARTIFICIAL INSEMINATION CENTRE (photo)",
+        "main-deep: Troilus Gold-Copper Mining Fleet (deep card + photo)"
       ]
     }
   ]
