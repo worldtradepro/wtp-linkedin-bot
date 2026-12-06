@@ -27,7 +27,7 @@ SEED_STATE = {   # batch 1 + the first three reels, all made by hand on 2026-12-
                    31025169, 6997856, 6565442, 32245122, 16025300, 14606580, 7012966, 3995569, 5556428, 7121089,
                    7230295, 36651471, 10817415, 38942518],
     "fails": {}, "log": []}
-SHOTS = (("buyer", 4.5), ("product", 7.5))
+SHOTS = (("buyer", 4.5), ("product", 4.5))   # 9 s, no page 2 (owner 2026-12-06)
 UA = {"User-Agent": "wtp-course-reels/1.0"}
 
 
@@ -210,7 +210,7 @@ def make_reel(row, used, pexels_key, work, local_clips=None):
             start = round(max(0.0, min(1.0, c["dur"] - need_s - 0.3)), 2)
             print(f"    {kind}: {c['id']} ({c['q']}) {c['url']}")
         shots.append((str(path), start, start + need_s))
-    out = Path(work) / f"laura_r{row['id']:02d}_box_v1.mp4"
+    out = Path(work) / f"laura_r{row['id']:02d}_box_v3.mp4"
     render.render(row, shots, out, Path(work) / f"png_{row['id']}")
     return {"out": out, "clips": clip_ids}, None
 

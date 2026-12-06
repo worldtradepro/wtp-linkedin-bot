@@ -1,6 +1,8 @@
 """Box-style deal-arithmetic reel (owner-approved 2026-12-05; ported from video/opportunity_sample/make_laura.py).
 
-Page 1 (0-8.7 s): white boxes with the buyer / seller / "You connected them." lines, a dark box with the
+2026-12-06 owner: page 2 dropped (it was seen by ~10 % of viewers, 0 comments) - the reel is 9 s and ends on the
+monthly total; the comment ask lives in the caption only. draw_cta_page is kept for reference but no longer used.
+Was: Page 1 (0-8.7 s): white boxes with the buyer / seller / "You connected them." lines, a dark box with the
 two numbers lines, an orange box with the monthly total (held ~2.5 s, cover frame at 7.8 s).
 Page 2 (8.7-12 s): dimmed footage, orange "Buying or selling X?", "Comment below 👇", a white form card
 (📦 What / ⚖️ How much / 📍 Where), then one line "🤝 Find your next buyer or seller here."
@@ -17,7 +19,7 @@ INTER = str(HERE / "fonts" / "Inter-VF.ttf")   # SIL OFL 1.1, see fonts/Inter-OF
 MUSIC = str(HERE / "music" / "05_relaxing_musicforvideos.mp3")
 EMOJI_FONTS = [os.environ.get("EMOJI_FONT", ""), "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
                "C:/Windows/Fonts/seguiemj.ttf"]
-DUR = 12.0
+DUR = 9.0
 THUMB_MS = 7800
 
 _fc = {}
@@ -159,9 +161,7 @@ def lines_for(row):
     t, fee = row["tonnes"], row["fee"]
     return [(0.0, "big", row["buyer"]), (1.5, "big", row["seller"]), (3.0, "big", "🤝 You connected them."),
             (4.5, "small", f"📦 {t:,} T EVERY MONTH"), (5.3, "small", f"💵 {money(fee)} PER TONNE FINDER'S FEE"),
-            (6.2, "total", f"💰 {money(t * fee)} a month"),
-            (8.7, "cta", f"Buying or selling {row['head']}?|{row['ex']}"),
-            (9.9, "cta2", "🤝 Find your next buyer or seller here.")]
+            (6.2, "total", f"💰 {money(t * fee)} a month")]
 
 def caption_for(row):
     plain = lambda x: x.split(" ", 1)[1]
@@ -182,7 +182,7 @@ Buying or selling {row['head']} right now? Put it in the comments 👇
 This is the place to find your next buyer or seller. Always check who you deal with."""
 
 def render(row, shots, out, work):
-    """shots: [(path, start_s, end_s), ...] adding up to 12 s"""
+    """shots: [(path, start_s, end_s), ...] adding up to DUR (9 s)"""
     work = Path(work); work.mkdir(parents=True, exist_ok=True)
     ALL = lines_for(row); pngs = []
     for i in range(len(ALL)):
