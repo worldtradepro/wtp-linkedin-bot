@@ -113,7 +113,7 @@ h1{font:900 ${fs}px/1.0 'Montserrat';text-transform:uppercase;letter-spacing:-.0
 .box{margin:0 28px;border:3px solid var(--or);border-top:0;border-radius:0 0 14px 14px;padding:${dense ? '9px 12px' : '12px 14px'};display:flex;flex-direction:column;gap:${dense ? 7 : 10}px}
 .r{border:3px solid var(--or);border-radius:16px;display:grid;grid-template-columns:290px 1fr;align-items:center;min-height:${dense ? 56 : rows.length <= 3 ? 82 : 66}px}
 .r b{font:900 30px/1 'Montserrat';color:var(--or);text-transform:uppercase;padding:0 0 0 22px}
-.r span{font:800 ${rowFs}px/1.05 'Montserrat';padding:8px 18px 8px 24px;border-left:3px solid var(--or);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.r span{font:800 ${rowFs}px/1.05 'Montserrat';padding:0 18px 0 24px;margin:8px 0;border-left:3px solid var(--or);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .r span.s{font-size:${Math.min(rowFs, 28)}px;font-weight:700}
 .pk{display:grid;grid-template-columns:repeat(${packs.length || 1},1fr);gap:10px}
 .pk div{border:3px solid var(--or);border-radius:14px;padding:10px 12px;text-align:center}
@@ -182,7 +182,7 @@ body>*{flex:none}
 .box{margin:0 40px;border:3px solid ${ac};border-top:0;border-radius:0 0 12px 12px;padding:10px 14px;display:flex;flex-direction:column;gap:8px}
 .r{border:3px solid ${ac};border-radius:14px;display:grid;grid-template-columns:calc(215px * var(--k)) 1fr;align-items:center;min-height:calc(52px * var(--k) * var(--k))}
 .r b{font:900 calc(24px * var(--k))/1 'Montserrat';color:${ac};text-transform:uppercase;padding-left:16px}
-.r span{font:800 calc(30px * var(--k))/1.08 'Montserrat';padding:7px 16px;border-left:3px solid ${ac};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.r span{font:800 calc(30px * var(--k))/1.08 'Montserrat';padding:0 16px;margin:7px 0;border-left:3px solid ${ac};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .r span.s{font-size:calc(24px * var(--k));font-weight:700}
 .pk{display:flex;height:calc(60px * var(--k));border-radius:10px;overflow:hidden}
 .pk div{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font:800 14px/1.1 'Montserrat';text-align:center;padding:0 6px;overflow:hidden}
