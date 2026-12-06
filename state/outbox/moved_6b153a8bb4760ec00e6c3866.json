@@ -12,5 +12,7 @@
  ],
  "source": "moved back from Buffer 2026-12-06 (owner: clear the queue)",
  "createdAt": "2026-12-06T12:10:57.565189Z",
- "postId": null
+ "postId": "6b1592ca584d9bf481db6501",
+ "bookedAt": "2026-12-06T16:52:26.737Z",
+ "bookedFor": "2026-12-07T17:00:00.000Z"
 }
