@@ -27,7 +27,8 @@ SEED_STATE = {   # batch 1 + the first three reels, all made by hand on 2026-12-
                    31025169, 6997856, 6565442, 32245122, 16025300, 14606580, 7012966, 3995569, 5556428, 7121089,
                    7230295, 36651471, 10817415, 38942518],
     "fails": {}, "log": []}
-SHOTS = (("buyer", 4.5), ("product", 4.5))   # 9 s, no page 2 (owner 2026-12-06)
+N_SHOTS, SHOT_S = 4, 2.25   # owner 2026-12-06: new shot every 2-3 s, 9 s, no page 2
+noemo = render.noemo
 UA = {"User-Agent": "wtp-course-reels/1.0"}
 
 
@@ -187,30 +188,58 @@ Answer with ONLY this JSON: {{"ok": [row numbers that pass, best first], "why": 
     return [cands[n - 1] for n in ok]
 
 
+def find_clips(row, kind, n, excl, pexels_key, work):
+    """up to n different clips for one kind (buyer / product) that pass the vision check"""
+    cands = []
+    if os.environ.get("PIXABAY_KEY"):
+        cands += pixabay_candidates(row[f"q_{kind}"], SHOT_S, excl, os.environ["PIXABAY_KEY"], work)
+    if pexels_key:
+        cands += pexels_candidates(row[f"q_{kind}"], SHOT_S, excl, pexels_key, limit=8 - len(cands))
+    cands = cands[:10]
+    line = noemo(row["buyer"]) if kind == "buyer" else f"{noemo(row['seller'])} ({row['product']})"
+    picks = vision_pick(cands, line, row[f"need_{kind}"], work, f"{row['id']}_{kind}")[:n] if cands else []
+    for fp in row.get(f"fallback_{kind}", []):   # local re-renders: clips already approved for this reel fill the gaps
+        if len(picks) >= n: break
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", fp],
+                                   capture_output=True, text=True).stdout.strip() or 0)
+        picks.append({"id": Path(fp).stem, "path": fp, "dur": dur}); print(f"    {kind}: fallback {Path(fp).name}")
+    return picks
+
+
+def clip_start(c, each):
+    """start the shot around the clip's middle frame - the one the vision check saw (a clip's first second is often
+    empty: 2026-12-06 the beef clip opened on a bare chopping board). Clips without a checked middle start near 0."""
+    if "path" in c:
+        return round(max(0.0, min(1.0, c["dur"] - each - 0.3)), 2)
+    return round(max(0.0, min(c["dur"] - each - 0.3, c["dur"] / 2 - each / 2)), 2)
+
+
 def make_reel(row, used, pexels_key, work, local_clips=None):
+    """owner 2026-12-06: a new shot every 2-3 s -> 4 shots of 2.25 s: buyer, product, buyer, product.
+    One raw clip = one shot; if fewer clips pass, the passing clips share the 9 s (at least 2 needed, buyer first)."""
+    if local_clips:
+        seq = [{"id": Path(p).stem, "path": p, "dur": 30} for p in local_clips]
+    else:
+        B = find_clips(row, "buyer", 2, used, pexels_key, work)
+        if not B:
+            return None, "no footage passed the check for buyer"
+        P = find_clips(row, "product", 3, used | {c["id"] for c in B}, pexels_key, work)
+        if not P:
+            return None, "no footage passed the check for product"
+        rest = [c for c in (P[0], B[1] if len(B) > 1 else None, P[1] if len(P) > 1 else None, P[2] if len(P) > 2 else None) if c]
+        seq = [B[0]] + rest[:N_SHOTS - 1]
+    seq = seq[:N_SHOTS]
+    each = round(render.DUR / len(seq), 3)
     shots, clip_ids = [], []
-    for i, (kind, need_s) in enumerate(SHOTS):
-        if local_clips:
-            path = local_clips[i]; start = 0.0; clip_ids.append(Path(path).stem)
-        else:
-            excl = used | set(clip_ids); cands = []
-            if os.environ.get("PIXABAY_KEY"):
-                cands += pixabay_candidates(row[f"q_{kind}"], need_s, excl, os.environ["PIXABAY_KEY"], work)
-            if pexels_key:
-                cands += pexels_candidates(row[f"q_{kind}"], need_s, excl, pexels_key, limit=8 - len(cands))
-            cands = cands[:10]
-            if not cands:
-                return None, f"no footage candidates for {kind}"
-            line = row["buyer"] if kind == "buyer" else row["seller"]
-            picks = vision_pick(cands, line if kind == "buyer" else f"{line} ({row['product']})", row[f"need_{kind}"], work, f"{row['id']}_{kind}")
-            if not picks:
-                return None, f"no footage passed the check for {kind}"
-            c = picks[0]; path = Path(work) / f"px_{c['id']}.mp4"
-            path.write_bytes(http_bytes(c["file"], 300)); clip_ids.append(c["id"])
-            start = round(max(0.0, min(1.0, c["dur"] - need_s - 0.3)), 2)
-            print(f"    {kind}: {c['id']} ({c['q']}) {c['url']}")
-        shots.append((str(path), start, start + need_s))
-    out = Path(work) / f"laura_r{row['id']:02d}_box_v3.mp4"
+    for c in seq:
+        path = Path(c["path"]) if "path" in c else Path(work) / f"px_{c['id']}.mp4"
+        if "path" not in c:
+            path.write_bytes(http_bytes(c["file"], 300))
+            print(f"    shot: {c['id']} ({c['q']}) {c['url']}")
+        start = clip_start(c, each)
+        shots.append((str(path), start, start + each)); clip_ids.append(c["id"])
+    shots[-1] = (shots[-1][0], shots[-1][1], shots[-1][1] + render.DUR - each * (len(seq) - 1))
+    out = Path(work) / f"laura_r{row['id']:02d}_box_v5.mp4"
     render.render(row, shots, out, Path(work) / f"png_{row['id']}")
     return {"out": out, "clips": clip_ids}, None
 
@@ -221,11 +250,12 @@ def main():
     ap.add_argument("--keep", type=int, default=4, help="target number of unbooked reels in the queue")
     ap.add_argument("--max", type=int, default=3, help="most reels to render per run")
     ap.add_argument("--row", type=int, help="render this row id (ignores --keep)")
-    ap.add_argument("--clips", help="local test: two mp4 paths, comma separated, skips Pexels and the vision check")
+    ap.add_argument("--clips", help="local test: 2-4 mp4 paths, comma separated, skips the footage search and the vision check")
+    ap.add_argument("--rows", default=None, help="read rows from this file instead of rows.json (local re-renders)")
     ap.add_argument("--out", default=None, help="keep rendered files in this folder")
     a = ap.parse_args()
 
-    rows = json.loads((HERE / "rows.json").read_text(encoding="utf-8"))["rows"]
+    rows = json.loads((Path(a.rows) if a.rows else HERE / "rows.json").read_text(encoding="utf-8"))["rows"]
     work = Path(a.out or tempfile.mkdtemp(prefix="reels_")); work.mkdir(parents=True, exist_ok=True)
     pexels_key = os.environ.get("PEXELS_API_KEY", "")
     if not a.clips and not pexels_key and not os.environ.get("PIXABAY_KEY"):
@@ -250,10 +280,10 @@ def main():
     state = get_json(STATE_KEY, json.loads(json.dumps(SEED_STATE)))
     queue = get_json(QUEUE_KEY, [])
     waiting = sum(1 for e in queue if e.get("status") == "queued")
-    want = 1 if a.row else min(a.max, max(0, a.keep - waiting))
+    want = 1 if a.row else len(rows) if a.rows else min(a.max, max(0, a.keep - waiting))
     print(f"{waiting} reels waiting to be booked; making up to {want}")
     used = set(state["used_clips"]); made = 0
-    todo = [r for r in rows if r["id"] == a.row] if a.row else \
+    todo = [r for r in rows if r["id"] == a.row] if a.row else rows if a.rows else \
            [r for r in rows if r["id"] not in state["done_ids"] and state["fails"].get(str(r["id"]), 0) < 2]
     tries = 0
     for row in todo:
@@ -275,7 +305,11 @@ def main():
             continue
         made += 1
         print(f"  rendered {res['out']}")
-        if a.dry_run:
+        if a.dry_run:   # local re-render: record what was made so the caller can upload it and mark the clips used
+            used.update(res["clips"]); mf = work / "made.json"
+            made_log = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else []
+            made_log.append({"name": f"r{row['id']:02d}", "out": str(res["out"]), "clips": res["clips"], "caption": render.caption_for(row)})
+            mf.write_text(json.dumps(made_log, indent=1, ensure_ascii=False), encoding="utf-8")
             continue
         key = f"op_dream/{res['out'].name}"
         s3.upload_file(str(res["out"]), cred["bucket"], key, ExtraArgs={"ContentType": "video/mp4"})

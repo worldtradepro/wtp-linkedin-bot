@@ -1,14 +1,11 @@
-"""Box-style deal-arithmetic reel (owner-approved 2026-12-05; ported from video/opportunity_sample/make_laura.py).
+"""Box-style deal-arithmetic reel, 9 s (owner-approved layout 2026-12-06; ported from video/opportunity_sample).
 
-2026-12-06 owner: page 2 dropped (it was seen by ~10 % of viewers, 0 comments) - the reel is 9 s and ends on the
-monthly total; the comment ask lives in the caption only. draw_cta_page is kept for reference but no longer used.
-Was: Page 1 (0-8.7 s): white boxes with the buyer / seller / "You connected them." lines, a dark box with the
-two numbers lines, an orange box with the monthly total (held ~2.5 s, cover frame at 7.8 s).
-Page 2 (8.7-12 s): dimmed footage, orange "Buying or selling X?", "Comment below 👇", a white form card
-(📦 What / ⚖️ How much / 📍 Where), then one line "🤝 Find your next buyer or seller here."
-2026-12-05 owner: drop "We take no cut" (saying it makes people suspect it), fewer words, bigger form text.
-Works on Windows (Segoe UI Emoji) and on the Ubuntu runner (Noto Color Emoji, a bitmap font that only
-loads at size 109, so every emoji is drawn at 109 and scaled)."""
+Orange headline "How does a commodity broker work?" from frame 0; white boxes with the buyer / seller /
+"You connected them." lines (no emoji - owner: cleaner), a dark box with "N TONNES EVERY MONTH" and the fee,
+an orange box with the monthly total, then from 6.8 s the comment ask written for brokers (they hold one side,
+not the goods): white "Got a buyer or a seller? Comment it." + dark "The other side could be in the comments."
+The deals are examples, so the ask never implies this deal is real. Footage changes every ~2.25 s (4 shots).
+History: page 2 (comment form) dropped 2026-12-06 - reached ~10 % of viewers, 0 comments."""
 import os, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -92,44 +89,26 @@ def bal_wrap(d, text, font, maxw):
         if m <= maxw and (best is None or m < best[0]): best = (m, [a, b])
     return best[1] if best else _wrap(d, text, font, maxw)
 
-def draw_cta_page(im, cta):
-    cx = W // 2
-    im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
-    d = ImageDraw.Draw(im)
-    orange, ink, grey = (255, 140, 20, 245), (17, 17, 17), (85, 85, 85)
-    for k, t in cta:
-        if k == "cta":
-            head, examples = t.split("|")
-            fh = F(800, 74)
-            while d.textlength(head, font=fh) > 900: fh = F(800, fh.size - 4)
-            tw = d.textlength(head, font=fh)
-            d.rounded_rectangle([cx - tw / 2 - 40, 400, cx + tw / 2 + 40, 520], 24, fill=orange)
-            d.text((cx, 460), head, font=fh, fill=ink, anchor="mm")
-            rdraw(im, d, (cx, 610), "Comment below 👇", F(800, 62), (255, 255, 255))
-            rows = [("📦", "What", examples), ("⚖️", "How much", "tonnes a month"), ("📍", "Where", "port or country")]
-            x0, x1, y0, rh = 80, 1000, 690, 150
-            d.rounded_rectangle([x0, y0, x1, y0 + rh * 3 + 30], 28, fill=(255, 255, 255, 242))
-            for i, (emo, lab, ex) in enumerate(rows):
-                yc = y0 + 15 + rh * (i + 0.5)
-                rdraw(im, d, (x0 + 40, yc), emo, F(700, 72), ink, anchor="lm")
-                d.text((x0 + 150, yc - 28), lab, font=F(800, 56), fill=ink, anchor="lm")
-                fe = F(600, 48)
-                while d.textlength(ex, font=fe) > x1 - x0 - 190: fe = F(600, fe.size - 2)
-                d.text((x0 + 150, yc + 32), ex, font=fe, fill=grey, anchor="lm")
-                if i < 2: d.line([x0 + 150, y0 + 15 + rh * (i + 1), x1 - 40, y0 + 15 + rh * (i + 1)], fill=(220, 220, 220), width=2)
-        else:
-            f2 = F(800, 56)
-            while rlen(d, t, f2) > 960: f2 = F(800, f2.size - 2)
-            rdraw(im, d, (cx, 1290), t, f2, (255, 196, 90))
+def noemo(t):
+    """drop a leading emoji (rows.json lines start with one; owner 2026-12-06: no emoji on screen)"""
+    return t.split(" ", 1)[1] if t and _isemo(t[0]) else t
+
+def pill(im, d, cy_top, text, font, fill, col, maxw=1000, pad=28):
+    while rlen(d, text, font) + 2 * pad > maxw: font = F(800, font.size - 2)
+    w = rlen(d, text, font) + 2 * pad; h = font.size + 36; cx = W // 2
+    d.rounded_rectangle([cx - w / 2, cy_top, cx + w / 2, cy_top + h], 22, fill=fill)
+    rdraw(im, d, (cx, cy_top + h / 2), text, font, col)
+
+ORANGE, WHITE, DARK = (255, 140, 20, 240), (255, 255, 255, 240), (20, 22, 26, 215)
 
 def state_png(ALL, lines, path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     fonts = {"big": F(650, 64), "small": F(700, 46), "total": F(800, 94)}
     lh = {"big": 78, "small": 62, "total": 124}
     padx, pady = 34, 22; cx = W // 2; maxw = 940
-    cta = [(k, t) for _, k, t in lines if k.startswith("cta")]
-    if cta:
-        draw_cta_page(im, cta); im.save(path); return
+    shown = {t for _, _, t in lines}
+    for _, k, t in ALL:
+        if k == "head" and t in shown: pill(im, d, 205, t, F(800, 54), ORANGE, (17, 17, 17))
     blocks = []
     smalls = [t for _, k, t in ALL if k == "small"]
     for _, k, t in ALL:
@@ -138,30 +117,39 @@ def state_png(ALL, lines, path):
         elif k == "small" and t == smalls[0]: blocks.append(("small", smalls, smalls))
     gap_after = {"big": 22, "small": 70, "total": 0}
     hts = [len(l) * lh[k] + 2 * pady for k, l, _ in blocks]
-    tops = {"small": 1070}
-    y = 430
-    shown = {t for _, _, t in lines}
+    tops = {"small": 930}
+    y = 330            # stack sits high so the comment ask stays above Instagram's caption area
     for (k, ls, keys), h in zip(blocks, hts):
         y = max(y, tops.get(k, 0))
         vis = [ln for ln in ls if ln in shown] if k == "small" else (ls if keys[0] in shown else [])
         if vis:
             w = max(rlen(d, ln, fonts[k]) for ln in ls) + 2 * padx + (20 if k == "total" else 0)
-            fill = {"big": (255, 255, 255, 222), "small": (20, 22, 26, 200), "total": (255, 140, 20, 240)}[k]
+            fill = {"big": (255, 255, 255, 222), "small": (20, 22, 26, 200), "total": ORANGE}[k]
             col = {"big": (17, 17, 17), "small": (250, 208, 80), "total": (17, 17, 17)}[k]
             bh = len(vis) * lh[k] + 2 * pady if k == "small" else h
             d.rounded_rectangle([cx - w / 2, y, cx + w / 2, y + bh], 22, fill=fill)
             for i, ln in enumerate(vis):
                 rdraw(im, d, (cx, y + pady + lh[k] * (i + 0.5)), ln, fonts[k], col)
         y += h + gap_after[k]
+    for _, k, t in ALL:
+        if k == "cta" and t in shown:
+            top = max(y + 30, 1370)
+            pill(im, d, top, t, F(800, 56), WHITE, (17, 17, 17))
+            for j, ln in enumerate(("The other side could be", "in the comments.")):
+                pill(im, d, top + 114 + 78 * j, ln, F(700, 52), DARK, (255, 255, 255))
     im.save(path)
 
 def money(x): return f"${x:,.2f}" if x != int(x) else f"${int(x):,}"
 
+HEADLINE = "How does a commodity broker work?"   # owner 2026-12-06
+CTA = "Got a buyer or a seller? Comment it."
+
 def lines_for(row):
     t, fee = row["tonnes"], row["fee"]
-    return [(0.0, "big", row["buyer"]), (1.5, "big", row["seller"]), (3.0, "big", "🤝 You connected them."),
-            (4.5, "small", f"📦 {t:,} T EVERY MONTH"), (5.3, "small", f"💵 {money(fee)} PER TONNE FINDER'S FEE"),
-            (6.2, "total", f"💰 {money(t * fee)} a month")]
+    return [(0.0, "head", HEADLINE), (0.0, "big", noemo(row["buyer"])), (1.5, "big", noemo(row["seller"])),
+            (3.0, "big", "You connected them."),
+            (4.5, "small", f"{t:,} TONNES EVERY MONTH"), (5.3, "small", f"{money(fee)} PER TONNE FINDER'S FEE"),
+            (6.2, "total", f"{money(t * fee)} a month"), (6.8, "cta", CTA)]
 
 def caption_for(row):
     plain = lambda x: x.split(" ", 1)[1]
@@ -174,15 +162,16 @@ You never own the {row['product']}. Your job is to find both sides, check they a
 
 (Example numbers, not a promise of earnings.)
 
-Buying or selling {row['head']} right now? Put it in the comments 👇
-• what you have or need ({row['ex']}…)
+Got a buyer or a seller for {row['head']}? Put it in the comments 👇
+• buyer or seller
+• what exactly ({row['ex']}…)
 • how many tonnes a month
 • which port or country
 
-This is the place to find your next buyer or seller. Always check who you deal with."""
+The other side could be in the comments. Always check who you deal with."""
 
 def render(row, shots, out, work):
-    """shots: [(path, start_s, end_s), ...] adding up to DUR (9 s)"""
+    """shots: [(path, start_s, end_s), ...] adding up to DUR (9 s); 4 shots of 2.25 s"""
     work = Path(work); work.mkdir(parents=True, exist_ok=True)
     ALL = lines_for(row); pngs = []
     for i in range(len(ALL)):
