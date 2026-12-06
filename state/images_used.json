@@ -419,6 +419,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1635174815469-6efd052297d4",
       "hash": "de26bc0d974821019a42623cb77a4fb0fce43f27"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "infra-1",
+      "url": "https://www.powermag.com/wp-content/uploads/2026/12/1-erock-rockblock-onsite-power-generation.jpg",
+      "hash": "00f0968a7f2cb8ef6d3939e24eaf4ce27b2d3f9a"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1545209463-e2825498edbf",
+      "hash": "76100f3c0f6f15db076cf83b2a23dfd3f1c3f8db"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "infra-3",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Harvest-Chugach-seal-Kenai-LNG-deal.jpg",
+      "hash": "7a997510dfcd2adc467e04ec938125912fdac101"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1523848309072-c199db53f137",
+      "hash": "7e94599f03a1f6a8f24ab754b5886b31f0499b73"
     }
   ]
 }

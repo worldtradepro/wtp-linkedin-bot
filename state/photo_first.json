@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-05",
-      "search": "brave",
-      "checked": 4,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Argentina LNG Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "US$ 1.3 Billion Green Loan for Johor Data Center Expansion",
-          "result": "photo: official photo (owner: Princeton Digital, princetondg.com)"
-        },
-        {
-          "rank": 3,
-          "project": "Mazoon Copper Project",
-          "result": "official page mdo.om: no share picture"
-        },
-        {
-          "rank": 4,
-          "project": "1.3-GW Wind Farm in Victoria",
-          "result": "photo: official photo (owner: Virya Energy, virya-energy.com)"
-        },
-        {
-          "rank": 5,
-          "project": "Coral North FLNG Drilling Campaign",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Papua LNG Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "YEKA Solar PV Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "1 GW BESS Capacity Auction in Belgium",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "Al Hada Gas Plant Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Hydrogen-Ready Gas-Fired Power Plants",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: US$ 1.3 Billion Green Loan for Johor Data Center Expansion (photo)",
-        "infra-2: 1.3-GW Wind Farm in Victoria (photo)"
-      ]
-    },
-    {
       "date": "2026-11-06",
       "search": "brave",
       "checked": 10,
@@ -4215,6 +4153,173 @@
         "infra-3: Normet Iisalmi Underground Mining Equipment Factory Expansion (photo)",
         "infra-4: CONSTRUCTION OF ULTRAMODERN ABBATOIR AND ARTIFICIAL INSEMINATION CENTRE (photo)",
         "main-deep: Troilus Gold-Copper Mining Fleet (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "market": "",
+      "deepKind": "",
+      "search": "brave",
+      "checked": 7,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Scatec Brazil 180 MW Battery Storage Auction Award",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Doraleh Container Terminal Expansion",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "ERock Generators for Texas Data Center Campus",
+          "result": "photo: news photo (POWER Magazine, powermag.com)"
+        },
+        {
+          "rank": 4,
+          "project": "Supply and Delivery of Distribution Transformers and Accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "PACKAGE 1: CONSTRUCTION OF FARM CONNECTING ROAD WITH HYDRAULIC STRUCTURE AND SECURITY SOLAR LIGHT",
+          "result": "photo: stock photo (solar farm)"
+        },
+        {
+          "rank": 6,
+          "project": "Kenai LNG Import Facility",
+          "result": "photo: news photo (LNG Prime, lngprime.com)"
+        },
+        {
+          "rank": 7,
+          "project": "Delfin FLNG Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Hualilán Gold Mine",
+          "result": "photo: stock photo (mining excavator)"
+        },
+        {
+          "rank": 9,
+          "project": "Structures construction – Market dialogue invitation, Contract 2215 Helicopter Platform, Nye Aker",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Port Qasim 1,320 MW Coal Supply Procurement",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Rooppur NPP Unit 2 Nuclear Fuel Delivery",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "TePu-TuNai Gas Field Cluster",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Co-located Battery at Australia's Largest Solar Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Bellville Graphene Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Baltica 2 Offshore Wind Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Development of 2,000 ha irrigated perimeter in Dionkélé plain, including related social infrastructure",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Gasholder works – Low-pressure gas holder",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Construction work for power plant – Turnkey design, supply and build of PV Lubieszów, 38 MW",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Capital Tankers 14-Vessel Newbuild Acquisition",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 20,
+          "project": "Adani Transmission Conductor Supply MoU",
+          "result": "no deep card: value 23.14 billion NOT found in source; capacity found; owner found"
+        },
+        {
+          "rank": 21,
+          "project": "Starbase Data Center Fuel Cell Power",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 22,
+          "project": "Fleeming Jenkin cable-laying vessel",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 24,
+          "project": "Bhivpuri Pumped Hydro Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Evalend Newcastlemax Newbuild Pair",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 26,
+          "project": "Supply and installation of 150 kV HVAC submarine and land links, Phlegraean area (Ischia interconnections)",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Electricity power line construction works – ENEDIS PFA de Lyon climatic hazards contracts 2027-2032",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Eastern Minor Signalling Works Framework",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Marine works – Szczecin seaport access: ship passing siding on Świnoujście–Szczecin waterway",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Aqueduct works – Maintenance of distribution networks and structures, Romagna Acque Società delle Fonti",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: ERock Generators for Texas Data Center Campus (photo)",
+        "infra-2: PACKAGE 1: CONSTRUCTION OF FARM CONNECTING ROAD WITH HYDRAULIC STRUCTURE AND SECURITY SOLAR LIGHT (photo)",
+        "infra-3: Kenai LNG Import Facility (photo)",
+        "infra-4: Hualilán Gold Mine (photo)"
       ]
     }
   ]
