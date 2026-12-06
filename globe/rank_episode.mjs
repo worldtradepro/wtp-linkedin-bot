@@ -13,6 +13,10 @@ import { fileURLToPath } from 'node:url';
 import { EVENTS, STOP, PROMPT, askClaude, cardOk, usd, bigUsd } from './project_episode.mjs';
 const H = path.dirname(fileURLToPath(import.meta.url));
 
+// 2026-12-06 the rank card stopped on "CONTRACT AWARDED · GREECE · DODECANESE, ...": the model ignores "max 30 characters", so the
+// place is cut here - first part of each side of the dot, at most 30 characters, whole words
+const shortWhere = (w) => { const p = String(w || '').toUpperCase().replace(/DEMOCRATIC REPUBLIC OF (THE )?CONGO/, 'DR CONGO').split(/\s*·\s*/).map((x) => x.split(/\s*[,;(\/]\s*/)[0].trim()).filter(Boolean);
+  let s = p.slice(0, 2).join(' · '); if (s.length > 30) s = p[0]; if (s.length > 30) s = s.slice(0, 30).replace(/\s+\S*$/, ''); return s; };
 export const GROUPS = [
   { key: 'power', label: 'Power', subs: ['Power & Transmission', 'Hydropower', 'Geothermal'], accent: '#ffd23f', tags: '#power #transmission #EPC' },
   { key: 'ship', label: 'Shipbuilding', subs: ['Shipyard & Fleet'], accent: '#4fc3f7', tags: '#shipbuilding #shipping #maritime' },
@@ -77,7 +81,7 @@ export async function rankEpisode({ items, today, state = {}, log = console.log,
       if (picks.length < 3) { if (checks >= MAX_CHECKS) break; continue; }
       const fresh = picks.filter((p) => !last.some((n) => sameName(n, p.name))).length;
       if (last.length && fresh < 2) { log(`  ${g.key}: only ${fresh} deal(s) not on a recent card - next group`); break; }
-      const rows = picks.sort((a, b) => bigUsd(b.big) - bigUsd(a.big)).map((p, i) => ({ rank: i + 1, name: p.name, where: String(p.where).toUpperCase(), chip: p.chip, big: p.big, what: p.what, next: p.next, _cap: p.caption_line }));
+      const rows = picks.sort((a, b) => bigUsd(b.big) - bigUsd(a.big)).map((p, i) => ({ rank: i + 1, name: p.name, where: shortWhere(p.where), chip: p.chip, big: p.big, what: p.what, next: p.next, _cap: p.caption_line }));
       const d = new Date(today + 'T12:00:00Z'), dShort = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
       const medals = ['🥇', '🥈', '🥉'];
       const caption = [
