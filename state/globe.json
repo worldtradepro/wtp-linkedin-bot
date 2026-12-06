@@ -50,18 +50,40 @@
    ],
    "group": "power",
    "days": 7
+  },
+  "2026-12-07": {
+   "type": "rank",
+   "no": 2,
+   "file": "top3-ship-002.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@47a214465aa2076183190fb1f89cb8ff51860dbe/globe/2026-12-07/top3-ship-002.jpg",
+   "postId": "6b153d96917a597febb177e9",
+   "dueAt": "2026-12-07T13:00:00.000Z",
+   "picks": [
+    "Asyad LNG Carrier Order",
+    "Danaos Containership Charters",
+    "Two VLCC Tanker Newbuild Order"
+   ],
+   "group": "ship",
+   "days": 14
   }
  },
- "rankNo": 1,
- "rankIndex": 1,
+ "rankNo": 2,
+ "rankIndex": 2,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
    "Greek Island Power Cable Links",
    "Goyang Changneung CHP Plant"
+  ],
+  "ship": [
+   "Asyad LNG Carrier Order",
+   "Danaos Containership Charters",
+   "Two VLCC Tanker Newbuild Order"
   ]
  },
  "rankTurns": {
-  "power": 1
+  "power": 1,
+  "ship": 1
  }
 }
