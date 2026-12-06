@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { outboxOn, enqueue } from './outbox.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const cfg = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
@@ -142,12 +143,13 @@ const MUTATION = `mutation($input: CreatePostInput!) {
 }`;
 
 // ---------------------------------------------------------------- run
-const channels = await resolveChannels();
-const duesByChannel = await existingDues();
+const OUTBOX = outboxOn();
+const channels = OUTBOX && !DRY ? {} : await resolveChannels();
+const duesByChannel = OUTBOX && !DRY ? {} : await existingDues();
 const perAccount = {};
 const results = { pushed: 0, skipped: 0, failed: 0 };
 const now = Date.now();
-log(`Buffer push ${DATE} · mode=${MODE}${DRY ? ' · DRY RUN' : ''} · ${posts.length} finished posts`);
+log(`Buffer push ${DATE} · mode=${MODE}${OUTBOX ? ' · OUTBOX' : ''}${DRY ? ' · DRY RUN' : ''} · ${posts.length} finished posts`);
 
 for (const p of posts) {
   const key = `${DATE}:${p.id}`;
@@ -158,6 +160,13 @@ for (const p of posts) {
 
   const image = await imageUrlFor(p);
   if (!image) console.error(`  ! ${p.id}: no usable image URL - posting text only`);
+  // 2026-12-06 owner: the post waits in state/outbox/ and book.yml books it within a day of its slot (Buffer holds only 10 per channel)
+  if (OUTBOX && !DRY) {
+    enqueue({ key, account: p.account, dueAt: p.scheduledAtUtc, text: p.text, assets: image ? [{ image: { url: image } }] : [], source: 'push.mjs' });
+    state.pushed[key] = 'outbox'; results.pushed++;
+    log(`- ${p.id}: queued in the outbox for ${p.scheduledAtUtc} (${p.account})`);
+    continue;
+  }
   const ch = channels[p.account];
   const wanted = Date.parse(p.scheduledAtUtc);
   const dues = (duesByChannel[ch] ||= []);

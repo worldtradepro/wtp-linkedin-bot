@@ -128,7 +128,7 @@
     "_creditLink": "2026-10-10 owner: no URL in posts. Credit stays as text (photographer / Unsplash). Unsplash API guidelines ask for a linked credit; true restores the link."
   },
   "buffer": {
-    "pushMode": "schedule",
+    "outbox": true, "bookWindowHours": 26, "maxLateHours": 12, "maxScheduledPerChannel": 10, "_outbox": "2026-12-06 owner: make one day ahead into state/outbox/, book.yml books within bookWindowHours (Buffer holds 10 per channel)", "pushMode": "schedule",
     "channels": {
       "main": "worldtradepro.com",
       "infra": "WorldTradePro Infrastructure"

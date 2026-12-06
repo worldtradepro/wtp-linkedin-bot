@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sendMail } from '../ses_mail.mjs';
+import { outboxOn, enqueue } from '../outbox.mjs';
 const H = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(H, '..');
 const arg = (k) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : null; };
@@ -35,6 +36,14 @@ if (man.file && postOn && !process.argv.includes('--no-buffer')) {
   const head = await fetch(url, { method: 'HEAD' });
   const isImage = /\.jpe?g$/i.test(man.file);
   if (!head.ok || !(isImage ? /image/ : /video/).test(head.headers.get('content-type') || '')) throw new Error(`media URL not ready: ${head.status} ${head.headers.get('content-type')}`);
+  if (outboxOn()) {
+    // 2026-12-06 owner: queue it; book.yml books it within a day of the slot (Buffer holds only 10 per channel)
+    const key = `globe:${K}`;
+    const e = enqueue({ key, account: cfg.account || 'main', dueAt: `${P}T${SLOT}:00Z`, text: man.caption,
+      assets: [isImage ? { image: { url } } : { video: { url, metadata: { thumbnailOffset: 100 } } }], source: 'globe/publish.mjs' });
+    postId = 'outbox:' + key; dueAt = e.dueAt;
+    console.log('queued in the outbox for', dueAt);
+  } else {
   const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const want = norm(all.buffer.channels[cfg.account || 'main']);
   let channelId = null;
@@ -66,12 +75,13 @@ if (man.file && postOn && !process.argv.includes('--no-buffer')) {
     if (!back || !back.dueAt) throw new Error('booked post not found on read-back');
     console.log('booked', postId, back.status, back.dueAt);
   }
+  }
 }
 
 if (!process.argv.includes('--no-mail')) {
   const checked = fs.existsSync(path.join(dir, 'checked.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'checked.json'), 'utf8')) : [];
   const title = man.skip ? `Globe ${P}: nothing posted - ${man.skip}`
-    : `${man.type === 'makers' ? 'Supplier ranking: ' + man.key : man.type === 'rank' ? 'Top 3 ' + man.group + ' (' + man.days + ' days)' : man.type === 'project' ? 'Daily Project Globe' : 'WHO MAKES IT?'} No. ${String(man.no).padStart(3, '0')} - ${postId ? 'booked for ' + dueAt : 'preview, not posted'}`;
+    : `${man.type === 'makers' ? 'Supplier ranking: ' + man.key : man.type === 'rank' ? 'Top 3 ' + man.group + ' (' + man.days + ' days)' : man.type === 'project' ? 'Daily Project Globe' : 'WHO MAKES IT?'} No. ${String(man.no).padStart(3, '0')} - ${postId ? (String(postId).startsWith('outbox:') ? 'queued for ' : 'booked for ') + dueAt : 'preview, not posted'}`;
   const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5">
 <p><b>${esc(title)}</b></p>
 ${url ? (/.jpe?g$/i.test(man.file) ? `<p><a href="${url}"><img src="${url}" width="360" alt="ranking card"></a></p>` : `<p><a href="${url}">Watch the video</a> (${man.duration} s, ${man.mb} MB)</p>`) : ''}

@@ -56,7 +56,7 @@ jobs:
         id: d
         run: |
           # 2026-12-06 (owner: "可以提前跑2天后的"): build and book the day after tomorrow (variable LEAD_DAYS), so a late start costs nothing
-          DATE="${{ github.event.inputs.date }}"; [ -z "$DATE" ] && DATE=$(date -u -d "+${{ vars.LEAD_DAYS || '2' }} days" +%F)
+          DATE="${{ github.event.inputs.date }}"; [ -z "$DATE" ] && DATE=$(date -u -d "+${{ vars.MAKE_DAYS_AHEAD || '1' }} days" +%F)
           TYPE="${{ github.event.inputs.type }}"
           if [ -z "$TYPE" ]; then
             TYPE=$(node -e "const c=require('./config.json').globe;const i=Math.floor((Date.parse('$DATE')-Date.parse(c.startDate))/864e5);console.log(c.cycle[((i%c.cycle.length)+c.cycle.length)%c.cycle.length])")
@@ -127,7 +127,7 @@ jobs:
         if: ${{ steps.build.outputs.built != '' && github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
-          git add state/globe.json
+          git add state/globe.json state/outbox
           git diff --cached --quiet && exit 0
           git commit -m "globe state ${{ steps.d.outputs.date }}"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done

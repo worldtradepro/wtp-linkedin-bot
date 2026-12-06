@@ -1,0 +1,50 @@
+name: book
+
+# Hourly: books the outbox (state/outbox/, filled one day ahead by daily.yml, globe.yml, makers.yml) on Buffer when a post is due
+# within config.json buffer.bookWindowHours. Owner 2026-12-06: make early, book late - Buffer holds only 10 posts per channel.
+# A late GitHub start costs nothing: the next hourly run books it. Missed slots are booked in the next free spot and e-mailed.
+# Pause switch: Variables -> BOT_PAUSED = true
+
+on:
+  schedule:
+    - cron: '9 * * * *'
+    - cron: '39 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only print what would be booked'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: ${{ vars.BOT_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Book what is due
+        run: node book.mjs ${{ github.event.inputs.dry_run == 'true' && '--dry' || '' }}
+      - name: Save the outbox
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "wtp-bot"; git config user.email "wtp-bot@users.noreply.github.com"
+          git add state/outbox 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "outbox booked"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 6; done
+          exit 1

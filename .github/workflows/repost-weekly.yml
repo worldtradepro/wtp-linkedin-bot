@@ -95,5 +95,5 @@ jobs:
           git config user.name "wtp-bot"
           git config user.email "wtp-bot@users.noreply.github.com"
           git checkout -- state/used.json 2>/dev/null || true
-          git add state/pushed.json || true
+          git add state/pushed.json state/outbox || true
           git diff --cached --quiet || (git commit -m "state repost $(date -u +%F)" && git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})
