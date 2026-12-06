@@ -1,5 +1,11 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-06 22:46 UTC - write, model claude-haiku-5-5, rows 2
+{'full': 2, 'differ': 2}
+
+- Northern Nigeria Transformer Capacity Additions (11317) | server None / haiku full | differs: 
+- Sinazongwe Thermal Power Plant (11316) | server None / haiku full | differs: 
+
 ## 2026-12-06 17:09 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
