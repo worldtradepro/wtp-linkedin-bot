@@ -443,6 +443,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1523848309072-c199db53f137",
       "hash": "7e94599f03a1f6a8f24ab754b5886b31f0499b73"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1704826703725-039131252a62",
+      "hash": "9887fba40748fae4fbb209ab66b59584476b7523"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "infra-2",
+      "url": "https://energybangla.com/wp-content/uploads/2026/12/Rooppur-Uranium.jpg",
+      "hash": "2e261f85978c30317aabe50ee4e11f09370ca46e"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1750074905164-916edae569ed",
+      "hash": "e30aec8eb6cf9d5b3e9b0dc21c9284692b3de151"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "infra-4",
+      "url": "https://www.energyvault.com/hubfs/share-images/og-new-england.jpg",
+      "hash": "0176ed1b7a9fa15b48bcf7527eb5c3af53d9721e"
     }
   ]
 }

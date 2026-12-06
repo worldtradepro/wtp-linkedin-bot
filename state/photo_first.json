@@ -1,68 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-06",
-      "search": "brave",
-      "checked": 10,
-      "photos": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "1.2-GW Solar Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 2,
-          "project": "Data Center Pipeline",
-          "result": "photo: official photo (owner: Downing Renewable Developments, downing-renewables.co.uk)"
-        },
-        {
-          "rank": 3,
-          "project": "MSME Financing Expansion",
-          "result": "no official page found"
-        },
-        {
-          "rank": 4,
-          "project": "Fourth Grinding Line Expansion Project",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 5,
-          "project": "2,200-Acre Solar Farm",
-          "result": "no official page found"
-        },
-        {
-          "rank": 6,
-          "project": "LNG Regasification Terminal",
-          "result": "no official page found"
-        },
-        {
-          "rank": 7,
-          "project": "Argentina LNG Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 8,
-          "project": "Cypress Knee Solar",
-          "result": "search: 10 results, none on a project party's own website"
-        },
-        {
-          "rank": 9,
-          "project": "6,000 MW HVDC Renewable Project",
-          "result": "no official page found"
-        },
-        {
-          "rank": 10,
-          "project": "Renewable Energy Auctions Q3 2026",
-          "result": "no official page found"
-        }
-      ],
-      "kept": [
-        "infra-1: 1.2-GW Solar Project (fact card)",
-        "infra-2: Data Center Pipeline (photo)"
-      ]
-    },
-    {
       "date": "2026-11-07",
       "search": "brave",
       "checked": 18,
@@ -4320,6 +4258,173 @@
         "infra-2: PACKAGE 1: CONSTRUCTION OF FARM CONNECTING ROAD WITH HYDRAULIC STRUCTURE AND SECURITY SOLAR LIGHT (photo)",
         "infra-3: Kenai LNG Import Facility (photo)",
         "infra-4: Hualilán Gold Mine (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "market": "",
+      "deepKind": "",
+      "search": "brave",
+      "checked": 10,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Scatec Brazil 180 MW Battery Storage Auction Award",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Doraleh Container Terminal Expansion",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "Supply and Delivery of Distribution Transformers and Accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Delfin FLNG Project",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 5,
+          "project": "SoftBank Rockdale Data Center Campus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Structures construction – Market dialogue invitation, Contract 2215 Helicopter Platform, Nye Aker",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Port Qasim 1,320 MW Coal Supply Procurement",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 8,
+          "project": "Rooppur NPP Unit 2 Nuclear Fuel Delivery",
+          "result": "photo: news photo (Energy Bangla, energybangla.com)"
+        },
+        {
+          "rank": 9,
+          "project": "TePu-TuNai Gas Field Cluster",
+          "result": "photo: stock photo (natural gas plant)"
+        },
+        {
+          "rank": 10,
+          "project": "Co-located Battery at Australia's Largest Solar Farm",
+          "result": "photo: official photo (owner: Energy Vault, energyvault.com)"
+        },
+        {
+          "rank": 11,
+          "project": "Bellville Graphene Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Baltica 2 Offshore Wind Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Development of 2,000 ha irrigated perimeter in Dionkélé plain, including related social infrastructure",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Gasholder works – Low-pressure gas holder",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Construction work for power plant – Turnkey design, supply and build of PV Lubieszów, 38 MW",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Capital Tankers 14-Vessel Newbuild Acquisition",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 17,
+          "project": "Adani Transmission Conductor Supply MoU",
+          "result": "no deep card: value 23.14 billion NOT found in source; capacity found; owner found"
+        },
+        {
+          "rank": 18,
+          "project": "Starbase Data Center Fuel Cell Power",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 19,
+          "project": "Fleeming Jenkin cable-laying vessel",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner)"
+        },
+        {
+          "rank": 21,
+          "project": "Bhivpuri Pumped Hydro Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Evalend Newcastlemax Newbuild Pair",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 23,
+          "project": "Supply and installation of 150 kV HVAC submarine and land links, Phlegraean area (Ischia interconnections)",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Electricity power line construction works – ENEDIS PFA de Lyon climatic hazards contracts 2027-2032",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Eastern Minor Signalling Works Framework",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Marine works – Szczecin seaport access: ship passing siding on Świnoujście–Szczecin waterway",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Aqueduct works – Maintenance of distribution networks and structures, Romagna Acque Società delle Fonti",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Distribution Network Upgrading Works for Blantyre Water Board in Kabula and Soche Zones",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Corpus Christi LNG Export Increase",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "OQ Natural Gas Liquids Extraction Project",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Port Qasim 1,320 MW Coal Supply Procurement (photo)",
+        "infra-2: Rooppur NPP Unit 2 Nuclear Fuel Delivery (photo)",
+        "infra-3: TePu-TuNai Gas Field Cluster (photo)",
+        "infra-4: Co-located Battery at Australia's Largest Solar Farm (photo)"
       ]
     }
   ]
