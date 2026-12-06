@@ -1,4 +1,6 @@
 {
+  "excludeCountries": ["IN"],
+  "_excludeCountries": "ISO codes never posted on the Infrastructure page, the cards or the main-page deep card (owner 2026-12-05/06: no India)",
   "instagram": {
     "paused": true,
     "_paused": "2026-12-02 owner: main Instagram now booked through Buffer (autopost-scheduler book_ig_main.py, TikTok slot freed); this Graph-API poster is off so the two never post the same day.",

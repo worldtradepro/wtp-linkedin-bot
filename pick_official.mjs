@@ -18,6 +18,7 @@ import { benchKind, benchData } from './bench_card.mjs';
 import { fetchBrief, checkedBrief } from './brief_facts.mjs';
 import { pickHero } from './deep_variants.mjs';
 import { pickTheme } from './who_builds.mjs';
+import { isoOf } from './common.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -47,8 +48,10 @@ const start = Date.now(), hits = [], deep = [];
 // Deep card first: the best-ranked candidate with price + owner + one more fact whose numbers are found in the source article.
 const DEEP = A.deepPerDay ?? 1;
 const sameSlot = (a, b) => a.meta.sector === b.meta.sector && a.meta.country === b.meta.country;
-const TRACKER = await trackerRows(cfg.site, process.env.WTP_BOT_SECRET, DATE);
-const TRACKER90 = await trackerRows(cfg.site, process.env.WTP_BOT_SECRET, DATE, 90);
+// excludeCountries (owner 2026-12-06): the "Who builds X" market card and the peer charts leave these out too
+const NO_ISO = new Set((cfg.excludeCountries || ['IN']).map((x) => String(x).toUpperCase()));
+const TRACKER = (await trackerRows(cfg.site, process.env.WTP_BOT_SECRET, DATE)).filter((r) => !NO_ISO.has(isoOf(r.country)));
+const TRACKER90 = (await trackerRows(cfg.site, process.env.WTP_BOT_SECRET, DATE, 90)).filter((r) => !NO_ISO.has(isoOf(r.country)));
 // 2026-11-27 owner ("每周 2–3 次", "其他时间还是发单个项目卡"): on marketCardDays (UTC weekdays, default Mon/Wed/Fri) the first slot is a
 // "Who builds X" market card (who_builds.mjs: one market, several builders, from our verified awards of the last 30 days); the other slots
 // stay single project cards. Not enough data for any market -> a normal day. The last two markets used are skipped.

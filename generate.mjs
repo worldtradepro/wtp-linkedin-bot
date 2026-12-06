@@ -379,7 +379,10 @@ const news = pickNews(flowForNews, newsN, A.main.minScore, used, cfg.blockedWord
 // Never expose more than maxProjectsShownPerDay distinct projects a day (the rest stays on the map for subscribers).
 // Pool = the last two days of the window (so "today's" projects are actually recent); widen to the whole window if that is too thin.
 // A merged project (dedupe_projects.py) carries the most advanced stage any of its reports gave.
-const epcItems = (epc.items || []).map((it) => (it.latest_stage ? { ...it, stage: it.latest_stage } : it));
+// owner 2026-12-05 "no India", 2026-12-06 "Infra页也加上排除印度": countries in config excludeCountries (ISO codes) never reach the
+// Infrastructure posts, the cards or the main-page deep card (an India project went out on the Infra page on 12-05)
+const NO_ISO = new Set((cfg.excludeCountries || ['IN']).map((x) => String(x).toUpperCase()));
+const epcItems = (epc.items || []).filter((it) => !NO_ISO.has(isoOf(it.country))).map((it) => (it.latest_stage ? { ...it, stage: it.latest_stage } : it));
 const recentPool = epcItems.filter((it) => it.report_date >= dayShift(latestDay(epcItems) || TODAY, -1));
 // 2026-10-25 owner, photo first: write up to photoCandidates ranked projects as candidates; pick_official.mjs (next CI step) keeps the
 // projectsPerDay best-ranked ones that have an official photo (topped up by rank when fewer), so most posts show a real photo, not the fact card.
