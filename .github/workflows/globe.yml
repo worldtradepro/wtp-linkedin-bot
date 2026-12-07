@@ -64,6 +64,8 @@ jobs:
           echo "date=$DATE" >> "$GITHUB_OUTPUT"; echo "type=$TYPE" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event.inputs.dry_run }}" != "true" ] && node -e "process.exit(require('./state/globe.json').runs?.['$DATE'] ? 0 : 1)" 2>/dev/null; then
             echo "$DATE already done"; echo "todo=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # plan A (owner 2026-12-07): on a video day with a video ready, 13:00 belongs to the video - no ranking picture
+          if [ "$TYPE" = "rank" ] && [ "${{ github.event.inputs.dry_run }}" != "true" ] && [ -z "${{ github.event.inputs.date }}" ] && ! node plan.mjs "$DATE" rank; then echo "todo=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "todo=yes" >> "$GITHUB_OUTPUT"; echo "$DATE: $TYPE"
       - name: Probe the site (project days only)
         id: probe

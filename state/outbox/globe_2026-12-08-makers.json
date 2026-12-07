@@ -1,7 +1,7 @@
 {
  "key": "globe:2026-12-08-makers",
  "account": "main",
- "dueAt": "2026-12-08T17:00:00.000Z",
+ "dueAt": "2026-12-08T09:00:00.000Z",
  "text": "Who makes valves? The US leads our supplier list with 1,408 makers.\n\nIndustrial valves: 5,233 companies in 66 countries on our list. The five countries with the most makers:\n\n🥇 United States: 1,408 makers, 1,683 companies in all\n🥈 China: 815 makers, 906 companies in all\n🥉 India: 454 makers, 455 companies in all\n4. Turkey: 310 makers, 314 companies in all\n5. South Korea: 186 makers, 190 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy valves from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
  "assets": [
   {
@@ -12,5 +12,6 @@
  ],
  "source": "globe/publish.mjs",
  "createdAt": "2026-12-07T09:49:03.303Z",
- "postId": null
+ "postId": null,
+ "note": "plan A (owner 2026-12-07): supplier ranking moved from 17:00 to 09:00"
 }

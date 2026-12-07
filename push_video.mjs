@@ -10,6 +10,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isVideoDay, LI_STATUS } from './plan.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const cfg = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'));
@@ -81,8 +82,10 @@ async function videoOk(url) {
 const qres = await fetch(`${BASE}/wtp/video_queue.json?t=${Date.now()}`, { headers: { 'cache-control': 'no-cache' } });
 if (!qres.ok) fail(`Cannot read the video queue (${qres.status}).`);
 const queue = await qres.json();
-const next = queue.find((e) => e.status === 'queued' && !state.pushed[e.name]);
-log(`Video queue: ${queue.length} item(s) · ${queue.filter((e) => e.status === 'queued' && !state.pushed[e.name]).length} waiting · mode=${MODE}${DRY ? ' · DRY RUN' : ''}`);
+// plan A (owner 2026-12-07): "queued_linkedin" = this page only; Pinterest / Instagram posters only read "queued"
+const waitingLi = (e) => LI_STATUS.includes(e.status) && !state.pushed[e.name];
+const next = queue.find(waitingLi);
+log(`Video queue: ${queue.length} item(s) · ${queue.filter(waitingLi).length} waiting · mode=${MODE}${DRY ? ' · DRY RUN' : ''}`);
 if (!next) { log('Nothing to push.'); process.exit(0); }
 
 const acct = next.account || 'main';
@@ -100,9 +103,10 @@ let wanted = null;
 for (let k = 0; k <= 1 && wanted === null; k++) {
   const day = new Date(Date.now() + k * 86400000).toISOString().slice(0, 10);
   const t = slotAt(day);
+  if (!isVideoDay(day)) continue;                                   // plan A: a video every videoQueue.everyDays days from videoQueue.from
   if (t >= Date.now() + 15 * 60000 && !booked.has(day)) wanted = t;
 }
-if (wanted === null) { log(`Today's and tomorrow's ${slot} video slots are already booked (or gone) - nothing to do.`); process.exit(0); }
+if (wanted === null) { log(`Today's and tomorrow's ${slot} video slots are already booked, gone, or not video days - nothing to do.`); process.exit(0); }
 
 // Owner 2026-10-12: LinkedIn posts the native 9:16 file too (the page's best videos were 9:16); entries without one keep the 4:5 video_url.
 const videoUrl = next.ig_video_url || next.video_url;

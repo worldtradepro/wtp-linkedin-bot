@@ -222,7 +222,10 @@
     "_note": "2026-10-02: finished videos are made locally (video_factory/), uploaded to R2 under wtp/ and listed in wtp/video_queue.json; push_video.mjs books ONE per run at accounts.<acct>.videoSlotUtc. pushMode draft = Buffer draft for a human to approve; schedule = fully automatic. paused:true stops it.",
     "publicBase": "https://pub-78bdb7e1a97f4bb899a3aa9aa5b99372.r2.dev",
     "pushMode": "schedule",
-    "paused": false
+    "paused": false,
+    "from": "2026-12-08",
+    "everyDays": 2,
+    "_planA": "2026-12-07 owner ('以视频为主', '按方案A'): main page = 2 posts a day. 13:00 UK = a 'project world why' video every everyDays days from `from` (queue status queued_linkedin = LinkedIn only, or queued); on other days, and when no video is ready, the industry ranking picture keeps 13:00 UTC (plan.mjs, globe.yml). 09:00 UTC = the deep post when there is one, otherwise the supplier ranking picture (makers.yml, globe.makersSlotUtc). Set everyDays to 1 for a video every day."
   },
   "globe": {
     "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
@@ -236,7 +239,7 @@
     "cycle": [
       "rank"
     ],
-    "makersSlotUtc": "17:00",
+    "makersSlotUtc": "09:00",
     "_makers": "2026-12-05 owner ('品类 × 国家排名图'): the buyer-side supply-chain post is a ranking IMAGE every day at makersSlotUtc (workflow makers.yml, globe/makers_episode.mjs, state/makers.json): 'Who makes valves? Top 5 countries' and 'What does Germany make most?' in turn. It replaces the WHO MAKES IT? globe video, so the cycle is 'rank' every day ('supplier' and 'project' videos stay in the code, unused).",
     "_cycle": "2026-12-05 owner: the daily project post is a ranking IMAGE of one industry ('rank': globe/rank_episode.mjs + rank_card.mjs, the three biggest checked deals, window 7 -> 14 -> 30 days), not the fly-to globe video ('project', judged too thin). 'supplier' = WHO MAKES IT? globe, about two a week.",
     "categories": ["Pipes, fittings and flanges", "Valves and actuators", "Pumps and compressors", "Transformers and reactors", "Cables and wires",
