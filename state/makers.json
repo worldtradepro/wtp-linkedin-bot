@@ -1,6 +1,6 @@
 {
- "index": 2,
- "no": 2,
+ "index": 3,
+ "no": 3,
  "runs": {
   "2026-12-06": {
    "type": "makers",
@@ -21,7 +21,17 @@
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@82400ac52850e1de307feb92e1d156e5fe3c61d5/globe/2026-12-07-makers/who-makes-china-002.jpg",
    "postId": "6b153a8bb4760ec00e6c3866",
    "dueAt": "2026-12-07T17:00:00.000Z"
+  },
+  "2026-12-08": {
+   "type": "makers",
+   "key": "Valves and actuators",
+   "no": 3,
+   "file": "who-makes-valves-003.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@541d03bc6f8743fd07350819a7edeb962a448f5c/globe/2026-12-08-makers/who-makes-valves-003.jpg",
+   "postId": "outbox:globe:2026-12-08-makers",
+   "dueAt": "2026-12-08T17:00:00.000Z"
   }
  },
- "supplierNo": 2
+ "supplierNo": 3
 }
