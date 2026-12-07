@@ -413,6 +413,12 @@
       "at": "2026-12-07T12:10:57.605Z",
       "dueAt": "2026-12-07T13:15:00.000Z",
       "note": "moved by hand to today 13:15 UTC (owner 2026-12-07: post it today)"
+    },
+    "cd_smelter_pots_freeze": {
+      "postId": "6b16ae744f61affd2002212b",
+      "mode": "schedule",
+      "at": "2026-12-07T13:02:44.578Z",
+      "dueAt": "2026-12-08T13:00:00.000Z"
     }
   }
 }
