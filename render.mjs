@@ -20,6 +20,7 @@ import { deepBriefHtml, trackerRows, chartFor } from './deep_card.mjs';
 import * as variants from './deep_variants.mjs';
 import { deepPostBlocks } from './deep_post.mjs';
 import { benchCardHtml, benchInfographicHtml, benchKind } from './bench_card.mjs';
+import { layoutHtml } from './deep_layouts.mjs';
 import { THEMES, renderWhoBuilds, whoBuildsPost } from './who_builds.mjs';
 let trackerCache90 = null;
 let trackerCache = null;   // our tracker's last 30 days, fetched once per run for the deep cards' charts
@@ -547,7 +548,10 @@ for (const f of files) {
     const bench = cfg.accounts.infra.benchCard === false ? '' : benchKind(facts);
     // 2026-12-05 owner ("接进去"): the main page's deep card uses the infographic look (accounts.main.deepCardStyle "card" = old look)
     const benchHtml = p.account === 'main' && cfg.accounts.main?.deepCardStyle !== 'card' ? benchInfographicHtml : benchCardHtml;
-    if (bench) await drawOwn(page, benchHtml(facts, { photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
+    // 2026-12-06 owner ("按这个接进去"): the main card's layout follows the project's stage (pick_official.mjs set p.layout)
+    const lay = p.account === 'main' && p.layout ? layoutHtml(facts, p.layout, { today: DATE, photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }) : '';
+    if (lay) await drawOwn(page, lay, true);
+    else if (bench) await drawOwn(page, benchHtml(facts, { photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
     else await drawOwn(page, deepBriefHtml(facts, { ...opts, who: cfg.accounts.infra.deepWhoText === true, today: DATE, timeline: variants.timelineOf(facts.keyDates), photo: ph ? 'data:image/jpeg;base64,' + ph.toString('base64') : '', photoCredit: credit }), true);
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: out, clip: { x: 0, y: 0, width: 1080, height: 1350 } });
@@ -555,7 +559,7 @@ for (const f of files) {
     // 2026-11-27 owner ("改深度卡和帖子文字"): the post text is a short brief - hook naming the companies, dated Key facts, Why it matters
     // switch: accounts.infra.deepWhoText (off until the owner approves; 2026-11-27 he moved on to the market card first)
     if (cfg.accounts.infra.deepWhoText === true) p.blocks = deepPostBlocks(facts, { rows90: trackerCache90 || [], source: facts.source, flagPrefix: p.headPrefix || '' });
-    kind = 'card'; deepDone = true; factCard = false; why = 'deep data card (' + (bench ? 'who-builds card, ' + bench : hero ? k : 'ranking') + (ph ? ', ' + p.officialPhoto.note : ', no photo') + ')' + (p.deepCheck ? '; ' + p.deepCheck : '');
+    kind = 'card'; deepDone = true; factCard = false; why = 'deep data card (' + (lay ? 'layout ' + p.layout + ', ' : '') + (bench ? 'who-builds card, ' + bench : hero ? k : 'ranking') + (ph ? ', ' + p.officialPhoto.note : ', no photo') + ')' + (p.deepCheck ? '; ' + p.deepCheck : '');
   }
   if (factCard && kind === 'card' && cfg.accounts.infra.officialPhotos !== false) {
     if (p.officialPhoto && existsSync(join(IMG, p.officialPhoto.file))) {   // already found by pick_official.mjs (photo first)

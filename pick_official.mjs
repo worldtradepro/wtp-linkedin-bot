@@ -15,6 +15,7 @@ import { closeOcr, pictureWords, isLogoShot } from './image_search.mjs';
 import { stockPhoto } from './stock_photo.mjs';
 import { deepScore, checkAgainstSource, trackerRows, chartFor } from './deep_card.mjs';
 import { benchKind, benchData } from './bench_card.mjs';
+import { layoutKind, layoutOk, PRIORITY } from './deep_layouts.mjs';
 import { fetchBrief, checkedBrief } from './brief_facts.mjs';
 import { pickHero } from './deep_variants.mjs';
 import { pickTheme } from './who_builds.mjs';
@@ -87,10 +88,16 @@ async function tryDeep(p, forMain = false) {   // forMain: the main page's who-b
     p.benchKind = benchKind(p.meta.facts);
     if (bars < 3 && !p.benchKind) { p.deepCheck += `; only ${bars} priced projects to compare`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no deep card, only ${bars} priced projects to compare`); return false; }
   }
-  if (forMain && !p.benchKind) { p.deepCheck += '; not a who-builds project (no bid race, no named client and winner)'; return false; }
+  // 2026-12-06 owner ("按这个接进去"): the main card's layout follows the project's stage (deep_layouts.mjs); a stake sale, a funded
+  // project, a coming deadline or a re-tender qualifies even without a named builder
+  if (forMain) {
+    const lk = layoutKind(p.meta.facts, DATE);
+    p.layout = lk && PRIORITY[lk] && !['teams', 'award'].includes(lk) && layoutOk(p.meta.facts, lk, DATE) ? lk : p.benchKind === 'race' ? 'teams' : p.benchKind ? 'award' : '';
+  }
+  if (forMain && !p.layout) { p.deepCheck += '; not a who-builds project (no bid race, no named client and winner) and no other layout fits'; return false; }
   // 2026-12-05 owner ("行少是不是缺深度信息啊" -> "加门槛"): the main page's card must carry real depth - a checked research brief with
   // at least deepMinBriefCompanies companies, or at least deepMinRows filled rows; a thin project is skipped, no project -> no card that day
-  if (forMain) {
+  if (forMain && ['teams', 'award'].includes(p.layout)) {
     const cos = (p.meta.facts.brief?.parties || []).length, rows = benchData(p.meta.facts).rows.length;
     const minCos = cfg.accounts.main?.deepMinBriefCompanies ?? 2, minRows = cfg.accounts.main?.deepMinRows ?? 4;
     if (cos < minCos && rows < minRows) { p.deepCheck += `; too thin for the main page (${rows} rows, ${cos} brief companies; needs ${minRows} rows or ${minCos} companies)`; console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: no main card, too thin (${rows} rows, ${cos} brief companies)`); return false; }
@@ -112,13 +119,19 @@ if (M.deepCard === true) {
   // left of the first half of the photo budget - on most days only 3-4 of the 30 candidates were tried and none passed
   const mainStart = Date.now(), MAIN_MS = (M.deepSearchMinutes ?? 20) * 60000; let tried = 0;
   const free = cands.filter((p) => !deep.includes(p) && !hits.includes(p));
+  const pool = [], POOL = M.deepPool ?? 3;
+  const prevMain = (() => { try { return JSON.parse(readFileSync(join(HERE, 'state', 'photo_first.json'), 'utf8')).days.filter((x) => x.date < DATE).slice(-1)[0]?.mainLayout || ''; } catch { return ''; } })();
   for (const p of [...free.filter((p) => p.meta?.facts?.bidders?.length), ...free.filter((p) => !p.meta?.facts?.bidders?.length)]) {
-    if (Date.now() - mainStart > MAIN_MS) break;
+    if (pool.length >= POOL || Date.now() - mainStart > MAIN_MS) break;
     tried++;
-    if (await tryDeep(p, true)) { mainDeep = p; break; }
+    if (await tryDeep(p, true)) { pool.push(p); if (p.layout === 'teams') break; }   // an open race is the best there is
   }
+  // 2026-12-06 owner ("按这个接进去"): up to M.deepPool projects pass; the best layout wins (PRIORITY), yesterday's layout is not repeated
+  const rankOf = (p) => (PRIORITY[p.layout] || 9) + (p.layout === prevMain && p.layout !== 'award' ? 10 : 0);
+  mainDeep = pool.sort((a, b) => rankOf(a) - rankOf(b) || a.candidate - b.candidate)[0] || null;
+  for (const p of pool) if (p !== mainDeep && p.officialPhoto) { rmSync(join(IMG, p.officialPhoto.file), { force: true }); delete p.officialPhoto; p.deep = false; }
   mainUsed = Date.now() - mainStart;
-  console.log((mainDeep ? `main page who-builds card: #${mainDeep.candidate} ${mainDeep.headline} (${mainDeep.benchKind})` : 'main page who-builds card: no project passed today') + ` - ${tried} of ${free.length} candidates tried in ${Math.round(mainUsed / 60000)} min`);
+  console.log((mainDeep ? `main page deep card: #${mainDeep.candidate} ${mainDeep.headline} (layout ${mainDeep.layout}; ${pool.length} passed: ${pool.map((p) => p.layout).join(', ')}; yesterday ${prevMain || '-'})` : 'main page deep card: no project passed today') + ` - ${tried} of ${free.length} candidates tried in ${Math.round(mainUsed / 60000)} min`);
 }
 async function findPhoto(p) {
   const log = (m) => { console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: ${m}`); p.photoNote = m; };
@@ -176,7 +189,7 @@ writeFileSync(STATE_FILE, JSON.stringify({ urls: [...new Set([...used, ...kept.m
 // one line per day in the repo (committed by the "Save state" step): CI step logs need a GitHub login, this file does not
 const SUM_FILE = join(HERE, 'state', 'photo_first.json');
 const days = (existsSync(SUM_FILE) ? JSON.parse(readFileSync(SUM_FILE, 'utf8')).days || [] : []).filter((d) => d.date !== DATE).slice(-29);
-days.push({ date: DATE, market: market?.theme.key || '', deepKind: deep[0]?.deepKind || '', search: process.env.BRAVE_API_KEY ? 'brave' : 'duckduckgo', checked: cands.filter((p) => p.officialChecked).length, photos: hits.length, deep: deep.length,
+days.push({ date: DATE, market: market?.theme.key || '', deepKind: deep[0]?.deepKind || '', mainLayout: mainDeep?.layout || '', search: process.env.BRAVE_API_KEY ? 'brave' : 'duckduckgo', checked: cands.filter((p) => p.officialChecked).length, photos: hits.length, deep: deep.length,
   candidates: cands.map((p) => ({ rank: p.candidate ?? p.rank, project: p.headline, result: p.deep ? 'deep card (' + p.deepCheck + ')' : p.officialPhoto ? 'photo: ' + p.officialPhoto.note : p.deepCheck && !p.officialChecked ? 'no deep card: ' + p.deepCheck : p.officialChecked ? (p.photoNote || 'no official page found') : 'not checked' })),
   kept: kept.map((p) => `${p.id}: ${p.headline} (${p.deep ? 'deep card' + (p.officialPhoto ? ' + photo' : '') : p.officialPhoto ? 'photo' : 'fact card'})`) });
 writeFileSync(SUM_FILE, JSON.stringify({ days }, null, 2));

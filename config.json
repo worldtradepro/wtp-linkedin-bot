@@ -25,6 +25,8 @@
       "_deepSearchMinutes": "2026-12-07 owner ('这个可以多试试'): minutes the daily run may spend looking for the main page's deep post among the candidates (its own time, on top of photoSearchMinutes). Was at most ~10 min shared: 3-4 candidates tried a day.",
       "deepCardStyle": "infographic",
       "deepMinRows": 4,
+      "deepPool": 3,
+      "_deepLayouts": "2026-12-06 owner ('按这个接进去'): the 09:00 card's layout follows the project's stage (deep_layouts.mjs): open race -> teams, funded with nothing let -> money steps, stake sale -> shareholding bars, deadline within 14 days -> countdown, re-tender -> last bids, else the who-builds award card. Up to deepPool projects pass the checks, the best layout wins, yesterday's layout is not repeated. Data the layout needs is missing -> the usual card. 2026-12-07: bars are drawn as flags (assets/flags, flag-icons MIT) when a row carries a country.",
       "deepMinBriefCompanies": 2,
       "_deepMin": "2026-12-05 owner ('行少是不是缺深度信息啊' -> '加门槛'): the main-page card needs a checked research brief with >= deepMinBriefCompanies companies OR >= deepMinRows filled rows; thinner projects are skipped (pick_official.mjs tryDeep), none passes -> no 09:00 card that day.",
       "_deepCardStyle": "2026-12-05 owner ('接进去' after the IJmuiden Ver sample): main-page deep card = bench_card.mjs benchInfographicHtml (money hook number, question, S1-S5 stage bar, rows, typical cost split bar, bottom line). 'card' = the earlier white table card (benchCardHtml).",
