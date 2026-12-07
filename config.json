@@ -21,6 +21,8 @@
       "name": "World Trade Pro",
       "deepCard": true,
       "deepCardSlotUtc": "09:00",
+      "deepSearchMinutes": 20,
+      "_deepSearchMinutes": "2026-12-07 owner ('这个可以多试试'): minutes the daily run may spend looking for the main page's deep post among the candidates (its own time, on top of photoSearchMinutes). Was at most ~10 min shared: 3-4 candidates tried a day.",
       "deepCardStyle": "infographic",
       "deepMinRows": 4,
       "deepMinBriefCompanies": 2,

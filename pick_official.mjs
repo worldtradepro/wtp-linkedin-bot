@@ -106,14 +106,19 @@ for (const p of [...cands.filter((p) => p.meta?.facts?.bidders?.length), ...cand
 // Infrastructure page used until deepPerDay went to 0): a project the Infrastructure page does not post that day, an open bid race first,
 // numbers checked against the source like every deep card. Switch: accounts.main.deepCard. No such project that day -> no card.
 const M = cfg.accounts.main;
-let mainDeep = null;
+let mainDeep = null, mainUsed = 0;   // mainUsed: time the main page's search took; the steps after it do not lose it from their budget
 if (M.deepCard === true) {
+  // 2026-12-07 owner ("这个可以多试试"): the main page's search has its OWN time (accounts.main.deepSearchMinutes), no longer what was
+  // left of the first half of the photo budget - on most days only 3-4 of the 30 candidates were tried and none passed
+  const mainStart = Date.now(), MAIN_MS = (M.deepSearchMinutes ?? 20) * 60000; let tried = 0;
   const free = cands.filter((p) => !deep.includes(p) && !hits.includes(p));
   for (const p of [...free.filter((p) => p.meta?.facts?.bidders?.length), ...free.filter((p) => !p.meta?.facts?.bidders?.length)]) {
-    if (Date.now() - start > BUDGET_MS / 2) break;
+    if (Date.now() - mainStart > MAIN_MS) break;
+    tried++;
     if (await tryDeep(p, true)) { mainDeep = p; break; }
   }
-  console.log(mainDeep ? `main page who-builds card: #${mainDeep.candidate} ${mainDeep.headline} (${mainDeep.benchKind})` : 'main page who-builds card: no project passed today');
+  mainUsed = Date.now() - mainStart;
+  console.log((mainDeep ? `main page who-builds card: #${mainDeep.candidate} ${mainDeep.headline} (${mainDeep.benchKind})` : 'main page who-builds card: no project passed today') + ` - ${tried} of ${free.length} candidates tried in ${Math.round(mainUsed / 60000)} min`);
 }
 async function findPhoto(p) {
   const log = (m) => { console.log(`  #${p.candidate} ${p.headline.slice(0, 50)}: ${m}`); p.photoNote = m; };
@@ -137,14 +142,14 @@ async function findPhoto(p) {
 // photo cards for the other slots
 for (const p of cands) {
   if (hits.length + deep.length >= N) break;
-  if (Date.now() - start > BUDGET_MS) { console.log(`time budget used up after ${cands.indexOf(p)} candidates`); break; }
+  if (Date.now() - start - mainUsed > BUDGET_MS) { console.log(`time budget used up after ${cands.indexOf(p)} candidates`); break; }
   if (deep.includes(p) || p === mainDeep) continue;
   // posts on the same day: different sector or country, like generate.mjs's strict pass
   if ([...deep, ...hits].some((h) => sameSlot(h, p))) { p.photoNote = 'skipped: same sector and country as an earlier pick'; continue; }
   if (await findPhoto(p)) hits.push(p);
 }
 // too few photos: more deep cards (still number-checked); never the thin fact card
-if (DEEP > 0) for (const p of cands) { if (hits.length + deep.length >= N || Date.now() - start > BUDGET_MS * 1.2) break; if (!deep.includes(p) && !hits.includes(p)) await tryDeep(p); }
+if (DEEP > 0) for (const p of cands) { if (hits.length + deep.length >= N || Date.now() - start - mainUsed > BUDGET_MS * 1.2) break; if (!deep.includes(p) && !hits.includes(p)) await tryDeep(p); }
 await closeOcr();
 await browser.close();
 

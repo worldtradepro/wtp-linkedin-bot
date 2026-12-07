@@ -39,7 +39,7 @@ jobs:
       blocked: ${{ steps.probe.outputs.blocked || steps.probe2.outputs.blocked }}
       date: ${{ steps.when.outputs.date }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     env:
       WTP_BOT_SECRET: ${{ secrets.WTP_BOT_SECRET }}
       WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}   # 2026-11-27: the run died after 5 failed site API calls from the runner; the other workflows already send this header
@@ -125,7 +125,7 @@ jobs:
         run: node generate.mjs --date "$POST_DATE"
       - name: Photo first - keep the candidates with an official project photo
         if: ${{ steps.guard.outputs.skip != 'true' }}
-        timeout-minutes: 30
+        timeout-minutes: 55
         run: node pick_official.mjs --date "$POST_DATE"
       - name: Render images
         if: ${{ steps.guard.outputs.skip != 'true' }}
