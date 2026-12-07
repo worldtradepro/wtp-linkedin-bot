@@ -224,8 +224,9 @@
     "pushMode": "schedule",
     "paused": false,
     "from": "2026-12-07",
-    "everyDays": 2,
-    "_planA": "2026-12-07 owner ('以视频为主'): 13:00 UK = a 'project world why' video every everyDays days from `from` (queue status queued_linkedin = LinkedIn only, or queued). No picture in that slot on other days. The one morning picture: see globe._morning. Set everyDays to 1 for a video every day."
+    "everyDays": 1,
+    "_everyDays": "2026-12-07 owner: '视频是每天一条的' - a video every day (was 2).",
+    "_planA": "2026-12-07 owner ('以视频为主'): 13:00 UK = a 'project world why' video every everyDays days from `from` (queue status queued_linkedin = LinkedIn only, or queued). No picture in that slot on other days. The one morning picture: see globe._morning. "
   },
   "globe": {
     "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
