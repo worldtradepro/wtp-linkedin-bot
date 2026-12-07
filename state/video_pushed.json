@@ -406,6 +406,12 @@
       "at": "2026-12-02T21:03:13.238Z",
       "dueAt": "2026-12-02T21:03:13.238Z",
       "note": "Commodity Sandbox video 1, shared now by hand (owner 2026-12-02)"
+    },
+    "cd_mine_truck_tyre": {
+      "postId": "6b16a2515720d5019c2530f4",
+      "mode": "schedule",
+      "at": "2026-12-07T12:10:57.605Z",
+      "dueAt": "2026-12-08T13:00:00.000Z"
     }
   }
 }
