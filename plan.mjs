@@ -1,7 +1,9 @@
 // Main LinkedIn page plan A (owner 2026-12-07: "以视频为主", "按方案A"): two posts a day.
-//   09:00 UTC  one picture: the single-project deep post when the daily run produced one, otherwise the supplier ranking (makers.yml)
-//   13:00 UK   the "project world why" video on video days (config videoQueue.everyDays from videoQueue.from),
-//              otherwise the industry / region ranking picture (globe.yml)
+//   09:00 UTC  ONE picture, subjects in turn (owner: "就是早上1张照片，几个主体轮换"): config globe.morningCycle from globe.morningFrom -
+//              "rank" = industry / region ranking (globe.yml), "makers" = supplier ranking (makers.yml); a deep post, when the daily
+//              run produced one, takes the supplier ranking's morning
+//   13:00 UK   the "project world why" video on video days (config videoQueue.everyDays from videoQueue.from). No ranking picture
+//              in this slot any more (owner: "排行不发了，就发视频吧"): a day without a video has only the morning picture.
 // Used by the workflows:  node plan.mjs <YYYY-MM-DD> rank|makers   -> exit 0 = make that picture for this day, exit 1 = skip
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -21,26 +23,21 @@ export function isVideoDay(day) {
 // Statuses push_video.mjs books. "queued_linkedin" = LinkedIn main page only (the Pinterest / Instagram posters read only "queued").
 export const LI_STATUS = ['queued', 'queued_linkedin'];
 
-async function videoFor(day) {
-  const pushed = readJson('state/video_pushed.json', { pushed: {} }).pushed || {};
-  if (Object.values(pushed).some((p) => String(p.dueAt || '').slice(0, 10) === day)) return 'booked';
-  try {
-    const q = await (await fetch(`${VQ.publicBase}/wtp/video_queue.json?t=${Date.now()}`)).json();
-    if (q.some((e) => LI_STATUS.includes(e.status) && (e.account || 'main') === 'main' && !pushed[e.name])) return 'waiting';
-  } catch (e) { console.log('could not read the video queue: ' + String(e.message).slice(0, 80)); }
-  return null;
+// Which picture has the 09:00 slot on this UTC day?
+export function morningKind(day) {
+  const G = cfg.globe || {}; const cyc = G.morningCycle?.length ? G.morningCycle : ['rank', 'makers'];
+  const i = Math.round((Date.parse(day + 'T00:00:00Z') - Date.parse((G.morningFrom || '2026-12-08') + 'T00:00:00Z')) / 86400000);
+  return cyc[((i % cyc.length) + cyc.length) % cyc.length];
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const [day, kind] = process.argv.slice(2);
-  let make = true, why = '';
-  if (kind === 'rank') {
-    const v = isVideoDay(day) ? await videoFor(day) : null;
-    if (v) { make = false; why = `video day (${v}) - the 13:00 slot is the video's`; } else why = isVideoDay(day) ? 'video day but no video is ready - ranking picture fills 13:00' : 'not a video day';
-  } else if (kind === 'makers') {
-    const p = readJson('state/pushed.json', { pushed: {} }); const keys = Object.keys(p.pushed || p);
-    if (keys.includes(`${day}:main-deep`)) { make = false; why = 'the deep post has the 09:00 slot'; } else why = 'no deep post for that day';
-  } else { console.error('usage: node plan.mjs <YYYY-MM-DD> rank|makers'); process.exit(2); }
+  if (kind !== 'rank' && kind !== 'makers') { console.error('usage: node plan.mjs <YYYY-MM-DD> rank|makers'); process.exit(2); }
+  let make = morningKind(day) === kind, why = `morning picture of ${day} = ${morningKind(day)}`;
+  if (make && kind === 'makers') {
+    const p = readJson('state/pushed.json', { pushed: {} });
+    if (Object.keys(p.pushed || p).includes(`${day}:main-deep`)) { make = false; why = 'the deep post has this morning'; }
+  }
   console.log(`${day} ${kind}: ${make ? 'make' : 'skip'} - ${why}`);
   process.exit(make ? 0 : 1);
 }

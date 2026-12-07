@@ -223,9 +223,9 @@
     "publicBase": "https://pub-78bdb7e1a97f4bb899a3aa9aa5b99372.r2.dev",
     "pushMode": "schedule",
     "paused": false,
-    "from": "2026-12-08",
+    "from": "2026-12-07",
     "everyDays": 2,
-    "_planA": "2026-12-07 owner ('以视频为主', '按方案A'): main page = 2 posts a day. 13:00 UK = a 'project world why' video every everyDays days from `from` (queue status queued_linkedin = LinkedIn only, or queued); on other days, and when no video is ready, the industry ranking picture keeps 13:00 UTC (plan.mjs, globe.yml). 09:00 UTC = the deep post when there is one, otherwise the supplier ranking picture (makers.yml, globe.makersSlotUtc). Set everyDays to 1 for a video every day."
+    "_planA": "2026-12-07 owner ('以视频为主'): 13:00 UK = a 'project world why' video every everyDays days from `from` (queue status queued_linkedin = LinkedIn only, or queued). No picture in that slot on other days. The one morning picture: see globe._morning. Set everyDays to 1 for a video every day."
   },
   "globe": {
     "_note": "Daily globe videos for the main LinkedIn page (globe/, workflow globe.yml). Owner 2026-12-03: project globe main, WHO MAKES IT? (supplier counts) secondary, 3:1. post=false -> build + e-mail a preview only; set true (and check slotUtc against the page's other posts) to book on Buffer.",
@@ -233,7 +233,10 @@
     "postFrom": "2026-12-06",
     "_post": "2026-12-04 owner: fully automatic, every day at slotUtc from postFrom; a late run books the next free slot.",
     "account": "main",
-    "slotUtc": "13:00",
+    "slotUtc": "09:00",
+    "morningFrom": "2026-12-08",
+    "morningCycle": ["rank", "makers"],
+    "_morning": "2026-12-07 owner ('排行不发了，就发视频吧', '就是早上1张照片，几个主体轮换'): the main page has ONE picture a day at 09:00 UTC; its subject follows morningCycle from morningFrom (rank = industry ranking, globe.yml; makers = supplier ranking, makers.yml; plan.mjs decides). 13:00 UK belongs to the video only.",
     "previewTo": "contact@worldtradepro.com",
     "startDate": "2026-12-01",
     "cycle": [

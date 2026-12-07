@@ -58,7 +58,7 @@
    "skip": null,
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@47a214465aa2076183190fb1f89cb8ff51860dbe/globe/2026-12-07/top3-ship-002.jpg",
    "postId": "6b153d96917a597febb177e9",
-   "dueAt": "2026-12-07T13:00:00.000Z",
+   "dueAt": "2026-12-08T09:00:00.000Z",
    "picks": [
     "Asyad LNG Carrier Order",
     "Danaos Containership Charters",
@@ -66,6 +66,23 @@
    ],
    "group": "ship",
    "days": 14
+  },
+  "2026-12-08": {
+   "type": "rank",
+   "no": 2,
+   "file": "top3-ship-002.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@47a214465aa2076183190fb1f89cb8ff51860dbe/globe/2026-12-07/top3-ship-002.jpg",
+   "postId": "6b153d96917a597febb177e9",
+   "dueAt": "2026-12-08T09:00:00.000Z",
+   "picks": [
+    "Asyad LNG Carrier Order",
+    "Danaos Containership Charters",
+    "Two VLCC Tanker Newbuild Order"
+   ],
+   "group": "ship",
+   "days": 14,
+   "note": "moved by hand 2026-12-07 (owner: 13:00 is the video's): the 12-07 ship ranking posts 12-08 09:00, so no new ranking is built for 12-08"
   }
  },
  "rankNo": 2,

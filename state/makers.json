@@ -30,7 +30,18 @@
    "skip": null,
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@541d03bc6f8743fd07350819a7edeb962a448f5c/globe/2026-12-08-makers/who-makes-valves-003.jpg",
    "postId": "outbox:globe:2026-12-08-makers",
-   "dueAt": "2026-12-08T09:00:00.000Z"
+   "dueAt": "2026-12-09T09:00:00.000Z"
+  },
+  "2026-12-09": {
+   "type": "makers",
+   "key": "Valves and actuators",
+   "no": 3,
+   "file": "who-makes-valves-003.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@541d03bc6f8743fd07350819a7edeb962a448f5c/globe/2026-12-08-makers/who-makes-valves-003.jpg",
+   "postId": "outbox:globe:2026-12-08-makers",
+   "dueAt": "2026-12-09T09:00:00.000Z",
+   "note": "moved by hand 2026-12-07: the 12-08 valves ranking posts 12-09 09:00 (morning pictures in turn)"
   }
  },
  "supplierNo": 3
