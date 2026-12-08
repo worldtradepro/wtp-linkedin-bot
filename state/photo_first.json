@@ -1,163 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-07",
-      "search": "brave",
-      "checked": 18,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Malaysia Data Center Build-Out",
-          "result": "commons: 12 files for \"Build Out Data Center\""
-        },
-        {
-          "rank": 2,
-          "project": "Project Aaka Campus",
-          "result": "commons: 12 files for \"Aaka\""
-        },
-        {
-          "rank": 3,
-          "project": "Venergy VLCC Order",
-          "result": "commons: 0 files for \"Venergy VLCC\""
-        },
-        {
-          "rank": 4,
-          "project": "Cypress Knee Solar",
-          "result": "photo: Commons photo (Cypress knee 6016, CC BY-SA 3.0)"
-        },
-        {
-          "rank": 5,
-          "project": "Renewable Energy Auctions Q3 2026",
-          "result": "commons: 12 files for \"Renewable Auctions\""
-        },
-        {
-          "rank": 6,
-          "project": "Bahamas LNG Hub",
-          "result": "commons: 12 files for \"LNG\""
-        },
-        {
-          "rank": 7,
-          "project": "Bio-LNG Production Plant",
-          "result": "commons: 12 files for \"Bio LNG Production\""
-        },
-        {
-          "rank": 8,
-          "project": "Eneva LNG Terminal and Power Plants",
-          "result": "commons: 7 files for \"Eneva LNG Plants\""
-        },
-        {
-          "rank": 9,
-          "project": "LNG Supply Agreement",
-          "result": "commons: 12 files for \"LNG Supply Agreement\""
-        },
-        {
-          "rank": 10,
-          "project": "Chevron Pipeline Work",
-          "result": "commons: 12 files for \"Chevron Work Pipeline\""
-        },
-        {
-          "rank": 11,
-          "project": "Transformers – 550 MVA Trafobänke 380-220kV",
-          "result": "commons: 0 files for \"Transformers MVA Trafobanke\""
-        },
-        {
-          "rank": 12,
-          "project": "Marine construction works – Extension of dock 9 and filling of dock 8 at Port of Málaga",
-          "result": "commons: 12 files for \"Marine Extension Malaga Port\""
-        },
-        {
-          "rank": 13,
-          "project": "Alpha Ventus Offshore Wind Farm Maintenance",
-          "result": "commons: 0 files for \"Alpha Ventus Offshore Maintenance Wind Farm\""
-        },
-        {
-          "rank": 14,
-          "project": "New Burton Mine Services",
-          "result": "commons: 12 files for \"Burton Services Mine\""
-        },
-        {
-          "rank": 15,
-          "project": "Medium-voltage switchboards – prj_129276",
-          "result": "commons: 12 files for \"Medium\""
-        },
-        {
-          "rank": 16,
-          "project": "Marine construction works – Works for underwater pipelines Colonnella and Rodella",
-          "result": "commons: 0 files for \"Marine Colonnella Rodella\""
-        },
-        {
-          "rank": 17,
-          "project": "Pipeline relaying works – Replacement of pipelines and new gas distribution – 4 LOTS (East, West, South, North)",
-          "result": "commons: 12 files for \"Replacement LOTS Pipeline\""
-        },
-        {
-          "rank": 18,
-          "project": "Heat Recovery Project",
-          "result": "photo: Commons photo (Installed heat recovery (31380297942), CC BY-SA 2.0)"
-        },
-        {
-          "rank": 19,
-          "project": "Power and Control Systems for Offshore Data Centers",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Diamba Sud Project Permitting",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Floating structures – NRP Neubau Reserve Ponton 60m",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Ships – Design and construction of a research training vessel for Politechnika Morska in Szczecin",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Floating structures – Modular barrier system",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Construction work for oil and gas – New multifunctional building Schmitzers Wiese_Ground heat probe facility",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Rehabilitation of Approach Road and Improvement of Basic Facilities at Janauri Dam (Package -2), District Hoshiarpur, Punjab under Dam Rehabilitation and Improvement Project (DRIP-II).",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Topside facilities construction for Fête du Citron tribunes",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Quay construction for Alksnynė coastal protection dam project",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Harbour construction for Skandinavienkai- Travemünde Landstrom expansion",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Drilling services – Recompletion of DZH4 – Work-over Rig Services",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Cypress Knee Solar (photo)",
-        "infra-2: Heat Recovery Project (photo)"
-      ]
-    },
-    {
       "date": "2026-11-08",
       "search": "brave",
       "checked": 9,
@@ -4425,6 +4268,174 @@
         "infra-2: Rooppur NPP Unit 2 Nuclear Fuel Delivery (photo)",
         "infra-3: TePu-TuNai Gas Field Cluster (photo)",
         "infra-4: Co-located Battery at Australia's Largest Solar Farm (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 7,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Rotary rail grinding across the entire standard-gauge network of ÖBB Infra AG",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 2,
+          "project": "Supply of storage units and MV/LV substations for MEE Lotnisko, MEE Ścieki, MEE Wojciechowo, MEE Pelplin",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Underground power line studies and works – Loire (42), DR Sillon Rhodanien",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Marine construction and dredging works, 2027-2031",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Sinazongwe Thermal Power Plant",
+          "result": "photo: stock photo (power station)"
+        },
+        {
+          "rank": 6,
+          "project": "Longwall shearer lease with service and warranty cover, PGG S.A. KWK Bolesław Śmiały branch",
+          "result": "photo: stock photo (mining excavator)"
+        },
+        {
+          "rank": 7,
+          "project": "Reconstruction of Liepāja port berth No. 46: design, construction works and author supervision",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 8,
+          "project": "Northern Nigeria Transformer Capacity Additions",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Scatec Brazil 180 MW Battery Storage Auction Award",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Evalend Newcastlemax Newbuild Pair",
+          "result": "no deep card: value found in source; owner found; too thin for the main page (3 rows, 0 brief companies; needs 4 rows or 2 companies)"
+        },
+        {
+          "rank": 11,
+          "project": "Doraleh Container Terminal Expansion",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Starbase Data Center Fuel Cell Power",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 13,
+          "project": "Fleeming Jenkin cable-laying vessel",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Bryant Ranch 486 MW Bridge-to-Grid Power",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 15,
+          "project": "Eastern Minor Signalling Works Framework",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Supply and Delivery of Distribution Transformers and Accessories",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Marine works – Szczecin seaport access: ship passing siding on Świnoujście–Szczecin waterway",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Aqueduct works – Maintenance of distribution networks and structures, Romagna Acque Società delle Fonti",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Delfin FLNG Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "SoftBank Rockdale Data Center Campus",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Structures construction – Market dialogue invitation, Contract 2215 Helicopter Platform, Nye Aker",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Corpus Christi LNG Export Increase",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "OQ Natural Gas Liquids Extraction Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Vicuña Copper-Gold Project Stage One",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Grønnedal Rare Earths Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "PARCO Refinery Upgrade",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Rio Grande LNG Additional Liquefaction Trains",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "East Java Block Farm-out (Hidayah)",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Upper Calliope Solar Farm",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Bellville Graphene Plant",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Rotary rail grinding across the entire standard-gauge network of ÖBB Infra AG (photo)",
+        "infra-2: Sinazongwe Thermal Power Plant (photo)",
+        "infra-3: Longwall shearer lease with service and warranty cover, PGG S.A. KWK Bolesław Śmiały branch (photo)",
+        "infra-4: Reconstruction of Liepāja port berth No. 46: design, construction works and author supervision (photo)"
       ]
     }
   ]

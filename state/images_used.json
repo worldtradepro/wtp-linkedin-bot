@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-06",
-      "id": "infra-2",
-      "url": "https://cdn.prod.website-files.com/65d656d7af48f196e88745fe/691c44626373d306345e84e2_KAO%20data.jpg",
-      "hash": "e89f9c190a26730154eaf51f63f0cf4bde47d293"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "infra-1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Cypress_knee_6016.JPG",
-      "hash": "dc07d56b5d066ac2a5cde7317db7836eae3ccfeb"
-    },
-    {
-      "date": "2026-11-07",
-      "id": "infra-2",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Installed_heat_recovery_%2831380297942%29.jpg/1920px-Installed_heat_recovery_%2831380297942%29.jpg",
-      "hash": "169f29a173ce7f7ce169fde69e100e106905572b"
-    },
-    {
       "date": "2026-11-08",
       "id": "infra-1",
       "url": "https://api.apa.com.au/media/cxvemogb/2026-09-23-bulloo-interlink-laydown-yard-at-darling-downs-solar-farm-001.jpg",
@@ -467,6 +449,30 @@
       "id": "infra-4",
       "url": "https://www.energyvault.com/hubfs/share-images/og-new-england.jpg",
       "hash": "0176ed1b7a9fa15b48bcf7527eb5c3af53d9721e"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1690226613377-aa7c2facb58d",
+      "hash": "8ed48c55aef0faed5d03f6e891e32cd79719a387"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1509390288171-ce2088f7d08e",
+      "hash": "c34f813bb70e5fe5896d96ed6c131a1d731c96e3"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1769240628075-e4728cfba211",
+      "hash": "e1dfb70e8d8bdb3db144514c2f20d3d14867071e"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1704826703095-4a84381b6d09",
+      "hash": "7014c94810cdced018874259ee11a3da03b6db4d"
     }
   ]
 }

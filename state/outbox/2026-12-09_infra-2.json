@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-09:infra-2",
+ "account": "infra",
+ "dueAt": "2026-12-09T10:00:00.000Z",
+ "text": "🇿🇲 🏗️ Sinazongwe Thermal Power Plant project in Zambia\n\nThe developer of the large Sinazongwe thermal plant in Zambia is targeting a funding close and the start of building work. The page reports this goal, but capacity, value and contractors are not stated.\n\nProject snapshot\n📍 Zambia · Power & Transmission\n🔧 Stage: Development, before tender\n📊 Scale: Unknown\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: Africa Energy Intelligence\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: American Public Power Association / Unsplash\n\n#Infrastructure #PowerTransmission #Zambia",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-09/infra-2.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-08T02:41:02.374Z",
+ "postId": null
+}
