@@ -121,6 +121,13 @@ Focus on ANY of the following signals:
 - Capacity expansions, restarts, brownfield upgrades, or retrofits/conversions at existing facilities
 - Long-term charter or lease agreements for vessels, equipment, or infrastructure
   (these signal ongoing operational procurement for maintenance, spares, and services)
+- Status changes of a named project: delay, suspension, cancellation, a court ruling or regulator decision
+  that blocks, voids or revokes its approval, first oil / first gas / first LNG / start-up, a partner or
+  operator leaving or joining (these change what suppliers can sell and when; event_type Delay/Cancellation,
+  Delivery/Commissioning or Acquisition/Sale)
+- Early upstream steps toward a development: a concession or production sharing contract signed for a
+  named field or plant, a development plan (PDO / FDP) submitted or approved, a revived or re-planned field
+  development with a target start date. A pure exploration well result with no development plan is NOT a signal
 - Data centre projects (sector "Logistics & Infrastructure", subsector "Data Centers"): new campuses,
   expansions, financing, construction contracts, and their dedicated power supply. A power plant, grid
   connection, turbine or battery order made FOR a data centre keeps its own energy subsector.
@@ -233,7 +240,7 @@ Output schema for each opportunity (JSON array):
     "contractors":     "array of {name, role}; [] if none",
     "financiers":      "array of names; [] if none",
     "reference_id":    "string — tender number / official project ID if stated; empty otherwise",
-    "event_type":      "string — what THIS article reports, one of: Tender | Award | FID | Financing | Permit/Approval | Study/FEED | Construction start | Delivery/Commissioning | Acquisition/Sale | Renewal/Extension | Offtake/Supply agreement | Equipment/vessel order | Other (an MoU/agreement is not an Award; a vessel delivery is Delivery/Commissioning; a sale is Acquisition/Sale)",
+    "event_type":      "string — what THIS article reports, one of: Tender | Award | FID | Financing | Permit/Approval | Study/FEED | Construction start | Delivery/Commissioning | Acquisition/Sale | Renewal/Extension | Offtake/Supply agreement | Equipment/vessel order | Delay/Cancellation | Other (a delay, suspension, cancellation or an approval voided by a court is Delay/Cancellation; an MoU/agreement is not an Award; a vessel delivery is Delivery/Commissioning; a sale is Acquisition/Sale)",
     "key_dates":       "array of {label, date} as stated in the text; [] if none",
     "value_amount":    "string — number only, TOTAL deal/project value as stated; empty if not stated; NEVER a unit price (per MW, per tonne)",
     "value_unit":      "string — thousand | million | billion | unstated",
@@ -594,6 +601,12 @@ def run(input_file: str = None, date_str: str = None,
         "pipeline project", "terminal expansion", "port expansion",
         "power plant", "solar farm", "wind farm", "electrolyser",
         "data center", "data centre", "hyperscale",
+        # 2026-12-08 (Rystad check): status changes and early upstream steps
+        "first oil", "first gas", "first lng", "first cargo", "start-up", "starts production", "begins production",
+        "production start", "delay", "postpone", "suspend", "cancel", "scrapped", "shelved", "on hold",
+        "court", "annul", "revok", "quash", "voids", "development plan", "plan for development",
+        "production sharing", "concession", "tieback", "tie-back", "farm-in", "farm-out", "operatorship",
+        "field development", "gas field", "oil field", "oilfield", "exits",
     ]
 
     def has_strong_signal(article):

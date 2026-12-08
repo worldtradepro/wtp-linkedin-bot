@@ -217,6 +217,7 @@ export function eventTitle(f) {
   if (ev === 'Study/FEED') return con ? `${who || 'Owner'} picks ${con} for FEED on ${what}` : `FEED under way on ${who ? (/s$/.test(who) ? who + "' " : who + "'s ") : ''}${what}`;
   if (ev === 'Renewal/Extension') return `${who || 'Owner'} extends contract on ${what}${con ? ' with ' + con : ''}`;
   if (ev === 'Equipment/vessel order' || key === 'ship') return s === 'S5' && con ? `${who || 'Owner'} orders ${what} from ${con}` : `${who ? who + ': ' : ''}${f.name}`;
+  if (ev === 'Delay/Cancellation') return `${who ? (/s$/.test(who) ? who + "' " : who + "'s ") : ''}${what} delayed or halted`;
   if (ev === 'Tender') return `${who ? who + ' tenders' : 'Tender out for'} ${what}`;
   if (s === 'S5') return con ? `${who ? who + ' awards' : 'Contract awarded for'} ${what}${where} to ${con}` : `${who ? who + ': ' : ''}${what}${where} awarded`;
   if (s === 'S4') return `${who ? who + ' tenders' : 'Tender out for'} ${what}${where}`;
@@ -235,6 +236,7 @@ export function soWhat(f) {
   if (ev === 'Delivery/Commissioning') return 'In service: operations, maintenance and spare-parts contracts come next.';
   if (ev === 'Acquisition/Sale') return 'New owner: supplier lists and contracts are often reviewed after a change of ownership.';
   if (ev === 'Study/FEED') return 'FEED stage: the FEED contractor usually shapes the vendor list. Get on it now.';
+  if (ev === 'Delay/Cancellation') return 'Delayed or halted: tenders and orders on this project slip. Check the new timetable before quoting.';
   if (s === 'S5' && key === 'ship') return 'Order placed: engines, deck machinery and outfitting packages usually follow from the yard.';
   if (s === 'S5') return con ? `EPC chosen: subcontracts and equipment packages usually go out from ${con} next.` : 'Contract awarded: subcontract and equipment packages usually come next.';
   if (s === 'S4') return 'Bids are open: bidders usually ask equipment suppliers and subcontractors for quotes now.';

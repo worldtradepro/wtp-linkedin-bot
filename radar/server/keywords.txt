@@ -188,6 +188,47 @@ prefabricated module
 topside module
 compression module
 power module
+# ── Project status changes (2026-12-08, Rystad check: start-ups, delays, court rulings, plans, partner exits) ──
+first oil
+first gas
+first LNG
+first cargo
+production start
+starts production
+begins production
+start-up
+delayed
+postponed
+suspended
+cancelled
+canceled
+scrapped
+shelved
+put on hold
+court ruling
+supreme court
+quashed
+annulled
+revoked
+plan for development
+development plan
+production sharing contract
+production sharing agreement
+development licence
+tieback
+tie-back
+farm-in
+farm-out
+operatorship
+concession
+field approval
+field approvals
+voids
+oil field
+oilfield
+gas field
+gas discovery
+exits
 # ── Energy: Oil & Gas Upstream ────────────────────────────────────────────────
 FPSO
 FSO

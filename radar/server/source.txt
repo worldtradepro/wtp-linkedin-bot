@@ -62,6 +62,30 @@ Traditional|OilGas_LNG|Galp|https://www.galp.com/corp/en/media/press-releases|5|
 Traditional|OilGas_LNG|MOL Group|https://www.mol.com/en/press-releases|5|google_news
 Traditional|OilGas_LNG|Orlen|https://www.orlen.pl/en/about-the-company/media/press-releases-categories/all|5
 Traditional|OilGas_LNG|Perenco|https://www.perenco.com/news/|5|google_news
+### 2026-12-08 (owner, Rystad check): oil majors and upstream regulators were missing; event searches for first oil/gas, development plans,
+### delays/cancellations/court rulings, new concessions and partner exits (the award-only searches never let these through).
+Traditional|OilGas_Majors|ExxonMobil|https://corporate.exxonmobil.com/news|5|google_news|ExxonMobil (FID OR "investment decision" OR "first oil" OR "first gas" OR startup OR concession OR "development plan" OR LNG OR FPSO OR delay OR project) when:2d
+Traditional|OilGas_Majors|Shell|https://www.shell.com/news-and-insights/newsroom.html|5|google_news|Shell (FID OR "investment decision" OR "first oil" OR "first gas" OR startup OR LNG OR FPSO OR "development plan" OR delay OR project) (oil OR gas OR LNG) when:2d
+Traditional|OilGas_Majors|Chevron|https://www.chevron.com/newsroom|5|google_news|Chevron (FID OR "investment decision" OR "first oil" OR "first gas" OR startup OR LNG OR "development plan" OR delay OR project OR field) when:2d
+Traditional|OilGas_Majors|Saudi Aramco|https://www.aramco.com/en/news-media|5|google_news|Aramco (project OR FID OR "first oil" OR "first gas" OR startup OR expansion OR delay OR increment OR "gas plant" OR refinery) when:2d
+Traditional|OilGas_Majors|ConocoPhillips|https://www.conocophillips.com/news-media/|5|google_news|ConocoPhillips (FID OR "first oil" OR "first gas" OR startup OR LNG OR project OR field OR delay) when:2d
+Traditional|OilGas_Majors|Woodside|https://www.woodside.com/media-centre|5|google_news|Woodside (FID OR "first LNG" OR "first gas" OR startup OR LNG OR project OR field OR exit OR delay) when:2d
+Traditional|OilGas_Majors|Santos|https://www.santos.com/news/|5|google_news|"Santos" (Barossa OR Pikka OR Narrabri OR Dorado OR LNG OR FID OR "first oil" OR "first gas" OR project) when:2d
+Traditional|OilGas_Majors|Aker BP|https://akerbp.com/en/news/|5|google_news|"Aker BP" when:2d
+Traditional|OilGas_Majors|Var Energi|https://varenergi.no/en/news/|5|google_news|"Var Energi" OR "Vår Energi" when:2d
+Traditional|OilGas_Majors|Energy Oman and OQ|https://www.energyoman.om|5|google_news|"Energy Oman" OR "OQ Exploration" OR "Oman LNG" OR "Duqm LNG" OR Makarem when:2d
+Traditional|OilGas_Majors|Staatsolie and Suriname offshore|https://www.staatsolie.com|5|google_news|Suriname (Staatsolie OR "Block 58" OR "Block 52" OR GranMorgu OR Sloanea OR FPSO OR FLNG OR offshore) when:2d
+Traditional|OilGas_Majors|Guyana Stabroek|https://www.exxonmobil.com.gy|5|google_news|(Guyana OR Stabroek) (FPSO OR "first oil" OR development OR discovery OR approval OR project) when:2d
+Traditional|OilGas_Majors|Namibia and Orange Basin|https://www.namcor.com.na|5|google_news|(Namibia OR "Orange Basin") (Venus OR Mopane OR Graff OR FPSO OR "development plan" OR FID OR appraisal) when:2d
+Traditional|OilGas_Regulators|Norwegian Offshore Directorate|https://www.sodir.no/en/whats-new/news/|5|google_news|"Norwegian Offshore Directorate" OR Sodir when:2d
+Traditional|OilGas_Regulators|Norway field developments (search)|https://news.google.com|5|google_news|(Norway OR Norwegian) ("plan for development" OR PDO OR tieback OR tie-back OR "field development") when:2d
+Traditional|OilGas_Regulators|UK NSTA and OPRED|https://www.nstauthority.co.uk/news-publications/|5|google_news|("North Sea Transition Authority" OR NSTA OR OPRED OR "field development plan") (approval OR approved OR consent OR development OR field) when:2d
+Media|Event_Search|First oil and first gas (search)|https://news.google.com|3|google_news|("first oil" OR "first gas" OR "first LNG" OR "first cargo" OR "production start" OR "starts production" OR "begins production") (field OR project OR FPSO OR platform OR plant OR train) when:2d
+Media|Event_Search|Development plans approved (search)|https://news.google.com|3|google_news|("plan for development" OR "field development plan" OR "development plan" OR "development concept") (approved OR approval OR submitted OR submits OR sanctioned) (oil OR gas OR field OR LNG) when:2d
+Media|Event_Search|Project delays and cancellations (search)|https://news.google.com|3|google_news|(oil OR gas OR LNG OR refinery OR petrochemical OR FPSO) project (delayed OR delay OR postponed OR suspended OR cancelled OR canceled OR scrapped OR shelved OR "on hold" OR halted) when:2d
+Media|Event_Search|Court rulings and revoked approvals (search)|https://news.google.com|3|google_news|(court OR tribunal OR "supreme court") (ruling OR ruled OR overturns OR quashes OR invalid OR annuls OR revokes OR blocks) (oilfield OR "oil field" OR "gas field" OR pipeline OR LNG OR refinery OR "field approvals") when:2d
+Media|Event_Search|New concessions and PSCs (search)|https://news.google.com|3|google_news|("production sharing contract" OR "production sharing agreement" OR concession OR "development licence") (signed OR signs OR awarded OR awards) (gas OR oil OR LNG) (development OR field OR plant) when:2d
+Media|Event_Search|Partner exits and operator changes (search)|https://news.google.com|3|google_news|(exit OR exits OR withdraws OR "farm-in" OR "farm-out" OR "new operator" OR "takes operatorship") (field OR project OR LNG OR block) (oil OR gas) when:2d
 Traditional|Gas_Infrastructure|National Grid|https://www.nationalgrid.com/media-centre|5
 Traditional|Gas_Infrastructure|Gassco|https://gassco.eu/en/news/|5|google_news
 Traditional|Gas_Infrastructure|Gasunie|https://www.gasunie.nl/en/news|5

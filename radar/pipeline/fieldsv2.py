@@ -16,7 +16,7 @@ import difflib
 
 EVENT_TYPES = ["Tender", "Award", "FID", "Financing", "Permit/Approval", "Study/FEED",
                "Construction start", "Delivery/Commissioning", "Acquisition/Sale",
-               "Renewal/Extension", "Offtake/Supply agreement", "Equipment/vessel order", "Other"]
+               "Renewal/Extension", "Offtake/Supply agreement", "Equipment/vessel order", "Delay/Cancellation", "Other"]
 
 PROJECT_FIELDS = ["owner", "site", "capacity", "contractors", "financiers", "reference_id"]
 EVENT_FIELDS = ["event_type", "key_dates", "value_amount", "value_unit", "value_currency", "value_basis"]
@@ -30,7 +30,7 @@ V2_FIELDS = {
     "financiers":     "array of lender / investor names; [] if none",
     "reference_id":   "string - tender number or official project ID if stated; empty otherwise",
     "event_type":     "string - what THIS news item reports, one of: " + " | ".join(EVENT_TYPES)
-                      + ". An MoU or agreement is not an Award; a vessel delivery is Delivery/Commissioning; a sale of a company or asset is Acquisition/Sale",
+                      + ". An MoU or agreement is not an Award; a vessel delivery is Delivery/Commissioning; a sale of a company or asset is Acquisition/Sale; a delay, suspension, cancellation or an approval voided by a court is Delay/Cancellation",
     "key_dates":      "array of {'label': 'bid deadline|FID expected|completion|award|...', 'date': 'as stated'}; [] if none",
     "value_amount":   "string - number only, TOTAL value of the deal/project as stated (e.g. '600'); empty if not stated. NEVER a unit price (per MW, per tonne ...)",
     "value_unit":     "string - one of: thousand | million | billion | unstated  (the scale of value_amount)",
@@ -74,7 +74,7 @@ EVENT_LABEL = {
     "Study/FEED": "Study / FEED under way", "Construction start": "Construction under way",
     "Delivery/Commissioning": "Delivered / commissioned", "Acquisition/Sale": "Acquisition / sale",
     "Renewal/Extension": "Agreement renewed", "Offtake/Supply agreement": "Supply agreement signed",
-    "Equipment/vessel order": "Order placed",
+    "Equipment/vessel order": "Order placed", "Delay/Cancellation": "Delayed / halted",
 }
 STAGE_LABEL = {
     "S1-Feasibility": "Feasibility stage", "S2-Development": "Development stage",
@@ -203,7 +203,7 @@ EVENT_PHRASE = {
     "Permit/Approval": "approval granted", "Study/FEED": "study or FEED under way", "Construction start": "construction under way",
     "Delivery/Commissioning": "delivered or commissioned", "Acquisition/Sale": "acquisition or sale",
     "Renewal/Extension": "agreement renewed", "Offtake/Supply agreement": "supply agreement signed",
-    "Equipment/vessel order": "order placed",
+    "Equipment/vessel order": "order placed", "Delay/Cancellation": "delayed or halted",
 }
 STAGE_WORD = {"S1-Feasibility": "feasibility", "S2-Development": "development", "S3-Pre-FID": "pre-FID",
               "S4-Tender": "tender", "S5-Awarded": "awarded"}

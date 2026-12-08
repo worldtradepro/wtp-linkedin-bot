@@ -11,7 +11,8 @@ KW = [("Acquisition/Sale", r"\b(acquir|acquisition|buys?|bought|purchas|sells?|s
       ("Offtake/Supply agreement", r"\b(ppa|power purchase|offtake|supply (deal|agreement)|leases?)"),
       ("Award", r"\b(awarded|wins?|won|contract|selected)"),
       ("Delivery/Commissioning", r"\b(commission|energi[sz]ed|opens?|opened|inaugurat|goes live|operational|delivered)"),
-      ("FID", r"\b(fid|final investment decision)")]
+      ("FID", r"\b(fid|final investment decision)"),
+      ("Delay/Cancellation", r"\b(delay|postpon|suspend|cancel|scrapp|shelv|on hold|halt|court|annul|revok|quash|void)")]
 _RX = [(k, re.compile(p, re.I)) for k, p in KW]
 
 
