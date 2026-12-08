@@ -419,6 +419,12 @@
       "mode": "schedule",
       "at": "2026-12-07T13:02:44.578Z",
       "dueAt": "2026-12-08T13:00:00.000Z"
+    },
+    "cd_transformer_haul": {
+      "postId": "6b1791ce8f7a00e624f88d53",
+      "mode": "schedule",
+      "at": "2026-12-08T05:12:46.859Z",
+      "dueAt": "2026-12-09T13:00:00.000Z"
     }
   }
 }
