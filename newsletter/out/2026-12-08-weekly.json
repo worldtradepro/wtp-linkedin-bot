@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "edition": "weekly",
+  "skip": false,
+  "subject": "US$580m award: Žilina–Košice railway modernisation, Liptovský…",
+  "preview": "208 new projects in 59 countries · 28 tenders · 129 awards · 165 trade-flow signals, 13 critical",
+  "counts": {
+    "epc": 208,
+    "tenders": 28,
+    "awards": 129,
+    "flow": 165,
+    "critical": 13,
+    "calls": 9,
+    "calendar": 0,
+    "notes": true,
+    "sectors": [
+      "energy:82",
+      "power:63",
+      "metals:19",
+      "agri:4",
+      "chem:2",
+      "infra:5",
+      "shipping:33"
+    ]
+  }
+}

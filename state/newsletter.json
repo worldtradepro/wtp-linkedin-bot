@@ -90,5 +90,12 @@
     "failed": 0,
     "at": "2026-12-01T16:11:08.773Z",
     "subject": "US$836m award: Tashan Phase III 2x1000 MW coal-fired power…"
+  },
+  "2026-12-08-weekly": {
+    "done": true,
+    "sent": 37,
+    "failed": 0,
+    "at": "2026-12-08T10:59:28.020Z",
+    "subject": "US$580m award: Žilina–Košice railway modernisation, Liptovský…"
   }
 }
