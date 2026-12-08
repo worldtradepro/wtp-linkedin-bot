@@ -12,6 +12,8 @@
  ],
  "source": "globe/publish.mjs",
  "createdAt": "2026-12-07T09:49:03.303Z",
- "postId": null,
- "note": "plan A 2026-12-07: one morning picture a day in turn - 12-08 is the ship ranking, this one posts 12-09 09:00"
+ "postId": "6b181107222dc89d213c3466",
+ "note": "plan A 2026-12-07: one morning picture a day in turn - 12-08 is the ship ranking, this one posts 12-09 09:00",
+ "bookedAt": "2026-12-08T14:15:36.054Z",
+ "bookedFor": "2026-12-09T09:00:00.000Z"
 }
