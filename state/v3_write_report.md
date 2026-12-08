@@ -1,5 +1,21 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-08 05:01 UTC - write, model claude-haiku-5-5, rows 16
+{'page unreadable': 4, 'full': 12, 'differ': 12}
+
+- RUMSL 150 MW Round-the-Clock Solar Supply (11468) | server None / haiku full | differs: capacity [150 MW | ]
+- Rajkot Municipal Rooftop Solar Packages (11467) | server None / haiku full | differs: 
+- Teliwara Grid Substation, Jaisalmer (11466) | server None / haiku full | differs: 
+- Al Taweelah Alumina Refinery Recovery (11459) | server None / haiku full | differs: event_type [Delivery/Commissioning | Other]
+- Delta Forge 1 AI Campus (11458) | server None / haiku full | differs: owner [Applied Digital | Applied Digital (APLD ComputeCo 4 LLC)], capacity [150 MW | 150 MW critical IT load]
+- Asyad Shipping LNG Carrier Newbuild Order (11454) | server None / haiku full | differs: capacity [ | 3 LNG carriers of 174,000 cubic metres each]
+- Suzhou Port Feeder Containership Newbuilds (11452) | server None / haiku full | differs: capacity [2,700 teu; 1,600 teu | 2,700 teu and 1,600 teu feeder containerships], value [CNY 400.8 million | RMB 400.8 million]
+- RGT-3 Lumut FSRU Charter (11444) | server None / haiku full | differs: owner [MISC | MISC and Petronas Gas], capacity [170,000 cbm | 170,000 cbm FSRU], event_type [Award | Other]
+- Prince Rupert Floating LNG Export Project (11433) | server None / haiku full | differs: 
+- Protos Waste-to-Energy Carbon Capture Plant (11427) | server None / haiku full | differs: owner [ | Encyclis Ltd.], capacity [ | around 370,000 tons of CO2 per year]
+- Skye to South Uist subsea cable renewal (11426) | server None / haiku full | differs: capacity [ | 33 kV AC cables; 40 km interconnector plus 20 km route within Skye]
+- China Baowu LNG Dual-Fuel Bulker Charter (11418) | server None / haiku full | differs: event_type [Award | Other]
+
 ## 2026-12-07 21:54 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
