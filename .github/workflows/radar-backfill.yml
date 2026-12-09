@@ -1,0 +1,65 @@
+name: radar-backfill
+
+# One-off media backfill 2026-07-31 .. 2026-10-24 (owner 2026-12-09): radar/backfill_media.py re-reads those weeks from Google News
+# with Haiku and APPENDS the rows to their real dates (never replaces a day). Start: push radar/backfill_media_run_now.txt with one
+# line "START END MODE" (MODE dry|write), e.g. "2026-08-01 2026-08-07 dry". Report: state/backfill_media_report.md.
+
+on:
+  push:
+    paths: ['radar/backfill_media_run_now.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-backfill
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      WTP_BOT_SECRET: ${{ secrets.WTP_BOT_SECRET }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+      ANALYZE_MODEL: ${{ vars.ANALYZE_MODEL || 'claude-haiku-5-5' }}
+      PIPELINE_MODE: shadow
+    steps:
+      - name: Is this runner let through by the site?
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "::error::The site refuses this runner (host firewall). Push the run-now file again."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r radar/requirements.txt pypdf
+      - run: npm install -g @anthropic-ai/claude-code@latest && claude --version
+      - name: Backfill (week by week)
+        run: |
+          read START END MODE < radar/backfill_media_run_now.txt
+          s="$START"
+          while [ "$(date -d "$s" +%s)" -le "$(date -d "$END" +%s)" ]; do
+            e=$(date -d "$s + 6 days" +%F); [ "$(date -d "$e" +%s)" -gt "$(date -d "$END" +%s)" ] && e="$END"
+            python radar/backfill_media.py "$s" "$e" "$MODE" || echo "::warning::week $s failed"
+            s=$(date -d "$e + 1 day" +%F)
+          done
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "wtp-bot"
+          git config user.email "wtp-bot@users.noreply.github.com"
+          git add state/backfill_media_report.md 2>/dev/null; true
+          git diff --cached --quiet || (git commit -m "radar backfill report $(date -u +%F)" && git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})
