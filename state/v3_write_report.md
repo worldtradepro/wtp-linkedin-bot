@@ -1,5 +1,31 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-09 01:53 UTC - write, model claude-haiku-5-5, rows 28
+{'page unreadable': 6, 'full': 22, 'differ': 22}
+
+- Mazoon Copper Project Concentrate Offtake (11677) | server None / haiku full | differs: owner [Minerals Development Oman (MDO) via Mazoon Mining | Minerals Development Oman (MDO) via subsidiary Mazoon Mining], value [ | OMR 807 million]
+- Hycroft Sulfide Resource Processing Selection (11676) | server None / haiku full | differs: 
+- DayOne Portugal Data Centre (11668) | server None / haiku full | differs: capacity [ | 440 MW colocation]
+- AdaniConneX Telangana Data Centre Programme (11667) | server None / haiku full | differs: owner [Adani Group (AdaniConneX) | AdaniConneX (joint venture of Adani Enterprises and EdgeConneX, 50% each)]
+- Southern Algeria Railway (11665) | server None / haiku full | differs: contractors [['Local contractors (unnamed)', 'Chinese contractors (unnamed)'] | ['Infra-Rail', 'Cosider construction subsidiaries', 'ANESRIF']]
+- Pudimadaka Green Hydrogen Hub Offtake Process (11661) | server None / haiku full | differs: event_type [Other | Tender]
+- Jaisalmer Solar Module Cleaning Systems Tender (11660) | server None / haiku full | differs: capacity [296 MW | ]
+- Bihar Electrolyzer Manufacturing Tender (11659) | server None / haiku full | differs: capacity [1 GW | 1 GW electrolyzer manufacturing capacity]
+- NaBFID Solar and Storage Lending Facility (11658) | server None / haiku full | differs: capacity [ | 2.4 GW solar and 2 GWh battery energy storage], financiers [['Multilateral Investment Guarantee Agency (MIGA)'] | ['MIGA', 'IBRD']]
+- Hemerdon Tungsten and Tin Mine Restart (11655) | server None / haiku full | differs: 
+- Sheyang Offshore Wind Phase 2 (11643) | server None / haiku full | differs: capacity [700MW | 700MW (phase 2)], contractors [['PowerChina Huadong Engineering Corporation'] | ['Huadong Engineering Corporation (PowerChina subsidiary)']]
+- CMA CGM-Chartered Containership Newbuilds (11642) | server None / haiku full | differs: capacity [8,776 teu | Three containerships: 8,776 teu, 2,866 teu and 1,839 teu], contractors [['New Times Shipbuilding'] | ['New Times Shipbuilding', 'HD Hyundai Heavy Industries']]
+- Petrobras PLSV long-term charters (11641) | server None / haiku full | differs: owner [Petrobras | TECHDOF AS and DOFCON], capacity [ | 650 t pipelay (Skandi Buzios); 300 t each (Skandi Olinda, Skandi Recife)], contractors [['DOF Group ASA'] | ['DOF Group']]
+- Petrobras Pipelay Vessel Charters (11640) | server None / haiku full | differs: owner [DOF Group | TechDOF and DOFCON], capacity [ | 650 t pipelay (Buzios); 300 t each (Olinda, Recife)], contractors [['DOF Group'] | ['DOF Group', 'Norskan']]
+- DHT VLCC Newbuild Resale Acquisition (11639) | server None / haiku full | differs: capacity [ | 10 VLCC newbuildings], contractors [[] | ['Hengli Shipbuilding', 'Quantum Crude Tankers']]
+- Montauban Gold-Silver Project (11638) | server None / haiku full | differs: 
+- Horne Smelter Emissions Reduction Investment (11637) | server None / haiku full | differs: 
+- Marathon Copper-Palladium Project (11636) | server None / haiku full | differs: contractors [['Weir Group'] | ['Weir']]
+- GeoKiln–VOLT MDC Hydrogen Power Supply (11630) | server None / haiku full | differs: owner [GeoKiln Energy Innovation; VOLT MDC | GeoKiln Energy Innovation and VOLT MDC]
+- Former LyondellBasell Houston Refinery Restart (11629) | server None / haiku full | differs: owner [Valero Energy | Valero Refining-Texas LP], capacity [165,000 b/d | 165,000 b/d restart target], value [ | USD 320.5 million]
+- Clean Holding Newton County Data Centre and Gas Power Plant (11628) | server None / haiku full | differs: 
+- Borealis Market Leg (11627) | server None / haiku full | differs: owner [Boardwalk | Texas Gas Transmission LLC], capacity [ | 400+ MMcfd firm; potential expansion to 1.75 bcfd]
+
 ## 2026-12-08 20:27 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
