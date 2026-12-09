@@ -21,6 +21,7 @@ ROOT = os.path.dirname(HERE)
 START, END = sys.argv[1], sys.argv[2]
 MODE = (sys.argv[3] if len(sys.argv) > 3 else "dry").lower()
 LOCAL = os.environ.get("BACKFILL_LOCAL") == "1"            # local test: fetch + screen only, no model, no site
+DECODE = os.environ.get("BACKFILL_DECODE") == "1"          # publisher URLs: Google refuses (429) runners, so off by default
 
 sys.path.insert(0, SRV)
 import feedparser
@@ -134,6 +135,17 @@ def main():
         "- Historical events (FID already taken, project already built) UNLESS the article\n  was published within the past 36 hours AND reports a genuinely new development.\n  If the article is simply a republished or re-indexed old story, omit it.",
         "- This is a BACKFILL of past news: judge each article as of its Published date (it was new news on that day).\n  Omit only a republished or re-indexed old story.")
     assert "BACKFILL" in oa.SYSTEM_PROMPT, "prompt rule not found"
+    a0 = (D(START) - datetime.timedelta(days=2)).isoformat()
+    a1 = (D(END) + datetime.timedelta(days=2)).isoformat()
+    rsp = pa.rx.site_call("GET", "/wp-json/wtp/v1/opportunities", params={"secret": os.environ["WP_OPPS_SECRET"], "from": a0, "to": a1,
+                                                                          "limit": 10000, "include_dups": 1})
+    have = [(r["report_date"], oa._normalize_name(r.get("project_name") or "")) for r in json.loads(rsp.text).get("items", [])]
+    log.info(f"site already has {len(have)} rows {a0}..{a1}")
+
+    def known(r, d):
+        n = oa._normalize_name(r.get("project_name") or "")
+        return any(abs((D(hd) - D(d)).days) <= 2 and oa._similarity(n, hn) >= 0.6 for hd, hn in have if hn)
+
     report = [f"## {START} .. {END} - {MODE} - {datetime.datetime.utcnow():%Y-%m-%d %H:%M} UTC", ""]
     tot = defaultdict(int)
     for d in sorted(by_day):
@@ -143,7 +155,7 @@ def main():
         out = []
         for r in rows:                                       # publisher URL instead of Google's redirect; id = hash of that URL
             u = r.get("source_url") or ""
-            if "news.google." in u:
+            if DECODE and "news.google." in u:
                 try:
                     real = decode(u)
                 except Exception as e:
@@ -157,6 +169,10 @@ def main():
         json.dump(out, open(os.path.join(rp.DATA_DIR, f"opportunities_{d}.json"), "w", encoding="utf-8"), ensure_ascii=False)
         rp.step_classify(d)
         out = pa.rows_for(d)
+        dup = [r for r in out if known(r, d)]
+        out = [r for r in out if r not in dup]
+        tot["skipped_known"] += len(dup)
+        have.extend((d, oa._normalize_name(r.get("project_name") or "")) for r in out)
         tot["articles"] += len(arts)
         tot["rows"] += len(out)
         tot["decoded"] += sum(1 for r in out if "news.google." not in (r.get("source_url") or ""))
@@ -170,7 +186,7 @@ def main():
                     tot["inserted"] += int(json.loads(rsp.text).get("inserted") or 0)
                 except Exception:
                     pass
-        line = f"- {d}: {len(arts)} articles -> {len(out)} rows{res}"
+        line = f"- {d}: {len(arts)} articles -> {len(out)} new rows ({len(dup)} already on the site){res}"
         log.info(line)
         report.append(line)
     report.insert(1, f"Totals: {dict(tot)}")
