@@ -83,10 +83,26 @@
    "group": "ship",
    "days": 14,
    "note": "moved by hand 2026-12-07 (owner: 13:00 is the video's): the 12-07 ship ranking posts 12-08 09:00, so no new ranking is built for 12-08"
+  },
+  "2026-12-10": {
+   "type": "rank",
+   "no": 3,
+   "file": "top3-mideast-003.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@8e7700a514255b6686ff90e110c94dadf912246b/globe/2026-12-10/top3-mideast-003.jpg",
+   "postId": "outbox:globe:2026-12-10",
+   "dueAt": "2026-12-10T09:00:00.000Z",
+   "picks": [
+    "Nahr Bin Omar Gas Project",
+    "Misfah and Duqm power plants",
+    "Mazoon Copper Project"
+   ],
+   "group": "mideast",
+   "days": 7
   }
  },
- "rankNo": 2,
- "rankIndex": 2,
+ "rankNo": 3,
+ "rankIndex": 3,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -97,10 +113,16 @@
    "Asyad LNG Carrier Order",
    "Danaos Containership Charters",
    "Two VLCC Tanker Newbuild Order"
+  ],
+  "mideast": [
+   "Nahr Bin Omar Gas Project",
+   "Misfah and Duqm power plants",
+   "Mazoon Copper Project"
   ]
  },
  "rankTurns": {
   "power": 1,
-  "ship": 1
+  "ship": 1,
+  "mideast": 1
  }
 }

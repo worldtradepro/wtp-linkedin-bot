@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-10",
+ "account": "main",
+ "dueAt": "2026-12-10T09:00:00.000Z",
+ "text": "$2.6bn. This week's biggest Middle East deal on our project list.\n\nTop 3, week to 8 Dec:\n\n🥇 Construction has started on Iraq's Nahr Bin Omar gas project in Basra. The $2.6bn covers the whole two-stage plant, which will process 300 million cubic feet of gas a day.\n🥈 Oman's Misfah and Duqm gas power plants (about 2,600 MW) have closed about $2.6bn (RO1bn) of financing from nine lenders, and building has started. Power is due from 2028.\n🥉 Oman's MDO signed two 10-year copper concentrate sales deals with Trafigura and OQ Trading, worth OMR807m (about $2.1bn) in total, covering 70% of output from the Mazoon project.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#MiddleEast #projects #EPC",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@8e7700a514255b6686ff90e110c94dadf912246b/globe/2026-12-10/top3-mideast-003.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-09T12:01:59.784Z",
+ "postId": null
+}
