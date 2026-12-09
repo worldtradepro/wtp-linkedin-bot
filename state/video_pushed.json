@@ -425,6 +425,12 @@
       "mode": "schedule",
       "at": "2026-12-08T05:12:46.859Z",
       "dueAt": "2026-12-09T13:00:00.000Z"
+    },
+    "cd_dam_concrete_cooling": {
+      "postId": "6b18b569ee4647a4ea47c431",
+      "mode": "schedule",
+      "at": "2026-12-09T01:56:57.956Z",
+      "dueAt": "2026-12-10T13:00:00.000Z"
     }
   }
 }
