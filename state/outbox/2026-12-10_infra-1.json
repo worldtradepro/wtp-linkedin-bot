@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-10:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-10T07:00:00.000Z",
+ "text": "🇺🇸 🏗️ Clean Holding Company's 3.3 GW Newton County data centre and gas power plant in United States\n\nProject snapshot\n📍 United States · Data Centers\n🏢 Owner: Clean Holding Company\n⚡ Capacity: 3.3 GW\n💰 Value: USD 12.5 billion\n🔧 Stage: Earliest lead\n🎯 Worth a look for: data-centre builders, power, cooling and electrical equipment suppliers\n\nSource: DatacenterDynamics\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Jason Mavrommatis / Unsplash\n\n#Infrastructure #DataCenters #UnitedStates",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-10/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-09T16:37:06.682Z",
+ "postId": null
+}

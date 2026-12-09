@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-08",
-      "id": "infra-1",
-      "url": "https://api.apa.com.au/media/cxvemogb/2026-09-23-bulloo-interlink-laydown-yard-at-darling-downs-solar-farm-001.jpg",
-      "hash": "5563949b65f78ef6c1be84a374f8f2d1e8e210bb"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "infra-2",
-      "url": "https://www.chevron.com/-/media/chevron/newsroom/2022/Q3/planned-infrastructure-and-innovative-design-drives-lower-carbon-progress-1568x882.jpg",
-      "hash": "be8fb0ab50ed5157c0807b746cae41c46e0e4203"
-    },
-    {
       "date": "2026-11-10",
       "id": "infra-2",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Shahamah_LNG_carrier.jpg/1920px-Shahamah_LNG_carrier.jpg",
@@ -473,6 +461,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1704826703095-4a84381b6d09",
       "hash": "7014c94810cdced018874259ee11a3da03b6db4d"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1473876637954-4b493d59fd97",
+      "hash": "068758e95a5e29536b72e5f925127bf39f1d0fe7"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "infra-2",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Kanata-offers-First-Nations-to-take-up-to-50-percent-stake-in-Canadian-FLNG-project.jpeg",
+      "hash": "713e02008df8e1677c7564861aa062496c616ffc"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1654083198752-56ff209c8129",
+      "hash": "f7e49de9fde17ccd3a8a635095e2775caf53fc10"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1704826701171-7e12444bc093",
+      "hash": "828dc6fc8fa876d7f8f449443b63578a1397fe97"
     }
   ]
 }

@@ -1,128 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-08",
-      "search": "brave",
-      "checked": 9,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Google Wyoming Data Centre",
-          "result": "commons: 12 files for \"Google Wyoming Data Centre\""
-        },
-        {
-          "rank": 2,
-          "project": "Bahamas LNG Hub",
-          "result": "commons: 12 files for \"LNG\""
-        },
-        {
-          "rank": 3,
-          "project": "Project Aaka Campus",
-          "result": "commons: 12 files for \"Aaka\""
-        },
-        {
-          "rank": 4,
-          "project": "Venergy VLCC Order",
-          "result": "commons: 0 files for \"Venergy VLCC\""
-        },
-        {
-          "rank": 5,
-          "project": "Bulloo Interlink Gas Pipeline",
-          "result": "photo: official photo (owner: APA, apa.com.au)"
-        },
-        {
-          "rank": 6,
-          "project": "Bio-LNG Production Plant",
-          "result": "commons: 12 files for \"Bio LNG Production\""
-        },
-        {
-          "rank": 7,
-          "project": "Mary’s Creek Water Reclamation Facility",
-          "result": "commons: 12 files for \"Mary Creek Water Reclamation\""
-        },
-        {
-          "rank": 8,
-          "project": "LNG Supply Agreement",
-          "result": "commons: 12 files for \"LNG Supply Agreement\""
-        },
-        {
-          "rank": 9,
-          "project": "Chevron Pipeline Work",
-          "result": "photo: official photo (owner: Chevron, chevron.com)"
-        },
-        {
-          "rank": 10,
-          "project": "Transformers – 550 MVA Trafobänke 380-220kV",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Marine construction works – Extension of dock 9 and filling of dock 8 at Port of Málaga",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Design, Supply and Installation for Selçuklu (Konya) Solar Power Plant (SPP) Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "\"Design, Construct, Supply, and Installation of 66 kV sub-transmission lines from Kenema to Kailahun and associated substation at Kailahun.\"",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "New Burton Mine Services",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Medium-voltage switchboards – prj_129276",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Marine construction works – Works for underwater pipelines Colonnella and Rodella",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Pipeline relaying works – Replacement of pipelines and new gas distribution – 4 LOTS (East, West, South, North)",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "TRAVAUX DE CONSTRUCTION/REHABILITATION DES INFRASTRUCTURES SOCIO-ECONOMIQUES (ETABLISSEMENTS SCOLAIRES, CENTRE DE SANTE, MAGASIN DE STOCKAGE, INFRASTRUCTURES COMMUNAUTAIRES) DANS LES COMMUNES DE KOUSSERI, MAKARY ET LOGONE BIRNI",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Floating structures – NRP Neubau Reserve Ponton 60m",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Ships – Design and construction of a research training vessel for Politechnika Morska in Szczecin",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Floating structures – Modular barrier system",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Construction work for oil and gas – New multifunctional building Schmitzers Wiese_Ground heat probe facility",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Bulloo Interlink Gas Pipeline (photo)",
-        "infra-2: Chevron Pipeline Work (photo)"
-      ]
-    },
-    {
       "date": "2026-11-09",
       "search": "brave",
       "checked": 5,
@@ -4436,6 +4314,175 @@
         "infra-2: Sinazongwe Thermal Power Plant (photo)",
         "infra-3: Longwall shearer lease with service and warranty cover, PGG S.A. KWK Bolesław Śmiały branch (photo)",
         "infra-4: Reconstruction of Liepāja port berth No. 46: design, construction works and author supervision (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "award",
+      "search": "brave",
+      "checked": 11,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Supply and replacement of three-phase oil-immersed HV/MV transformers with on-load tap changers, overhead design",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 3,
+          "project": "Clean Holding Newton County Data Centre and Gas Power Plant",
+          "result": "photo: stock photo (gas turbine power station)"
+        },
+        {
+          "rank": 4,
+          "project": "Prince Rupert Floating LNG Export Project",
+          "result": "photo: news photo (LNG Prime, lngprime.com)"
+        },
+        {
+          "rank": 5,
+          "project": "Delta Forge 1 AI Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 6,
+          "project": "Asyad Shipping LNG Carrier Newbuild Order",
+          "result": "deep card (value found in source; owner found)"
+        },
+        {
+          "rank": 7,
+          "project": "GeoKiln–VOLT MDC Hydrogen Power Supply",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 8,
+          "project": "Horne Smelter Emissions Reduction Investment",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 9,
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "Sheyang Offshore Wind Phase 2",
+          "result": "picture is padded with blurred sides, cannot fill a card"
+        },
+        {
+          "rank": 11,
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 12,
+          "project": "Berth with Ro-Ro ramp and logistics area in northern Kundziņsala: design, construction, author supervision",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 13,
+          "project": "Underground power line studies and works – Loire (42), DR Sillon Rhodanien",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Supply of storage units and MV/LV substations for MEE Lotnisko, MEE Ścieki, MEE Wojciechowo, MEE Pelplin",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "GY-W-1 Construction of Jinzhu North Interchange Bridge and Relevant Connecting Roads",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Integrated design and build of drinking-water interconnection: Ferriera, Gran Sasso, Campo Poz…",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Marine construction and dredging works, 2027-2031",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Borealis Market Leg",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Hycroft Sulfide Resource Processing Selection",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Mazoon Copper Project Concentrate Offtake",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "District-heating energy plant turnkey contract, Risløkka (Market Dialogue E02)",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Montauban Gold-Silver Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Petrobras PLSV long-term charters",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Hemerdon Tungsten and Tin Mine Restart",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Southern Algeria Railway",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Construction of 22 Dams and Excavated Reservoirs in Zambézia, Tete and Manica Provinces (3 Lots)",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Acquisition of a Mobile 225/150/15 kV Substation and Modernization of Existing Substations",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "China Baowu LNG Dual-Fuel Bulker Charter",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Clean Holding Newton County Data Centre and Gas Power Plant (photo)",
+        "infra-2: Prince Rupert Floating LNG Export Project (photo)",
+        "infra-3: GeoKiln–VOLT MDC Hydrogen Power Supply (photo)",
+        "infra-4: Berth with Ro-Ro ramp and logistics area in northern Kundziņsala: design, construction, author supervision (photo)",
+        "main-deep: Asyad Shipping LNG Carrier Newbuild Order (deep card + photo)"
       ]
     }
   ]
