@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-11-makers",
+ "account": "main",
+ "dueAt": "2026-12-11T09:00:00.000Z",
+ "text": "What does the US make most? On our supplier list: pressure vessels, with 1,874 makers.\n\nThe five equipment groups with the most makers in the US:\n\n🥇 Pressure vessels: 1,874 makers\n🥈 Industrial valves: 1,408 makers\n🥉 Marine equipment: 1,258 makers\n4. Pumps and compressors: 1,069 makers\n5. Cranes and conveyors: 871 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from the US?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@0bda5e112f3c4841947c5f8fc873599e91d30013/globe/2026-12-11-makers/who-makes-united-states-004.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-10T15:23:13.718Z",
+ "postId": null
+}
