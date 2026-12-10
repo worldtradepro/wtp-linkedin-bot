@@ -1,43 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-09",
-      "search": "brave",
-      "checked": 5,
-      "photos": 0,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Google Wyoming Data Centre",
-          "result": "commons: 12 files for \"Google Wyoming Data Centre\""
-        },
-        {
-          "rank": 2,
-          "project": "Mary’s Creek Water Reclamation Facility",
-          "result": "commons: 12 files for \"Mary Creek Water Reclamation\""
-        },
-        {
-          "rank": 3,
-          "project": "Design, Supply and Installation for Selçuklu (Konya) Solar Power Plant (SPP) Project",
-          "result": "commons: 0 files for \"Design Supply Installation Selcuklu Konya SPP Plant\""
-        },
-        {
-          "rank": 4,
-          "project": "\"Design, Construct, Supply, and Installation of 66 kV sub-transmission lines from Kenema to Kailahun and associated substation at Kailahun.\"",
-          "result": "commons: 0 files for \"Design Construct Supply Installation Kenema Kailahun Kailahun substation\""
-        },
-        {
-          "rank": 5,
-          "project": "TRAVAUX DE CONSTRUCTION/REHABILITATION DES INFRASTRUCTURES SOCIO-ECONOMIQUES (ETABLISSEMENTS SCOLAIRES, CENTRE DE SANTE, MAGASIN DE STOCKAGE, INFRASTRUCTURES COMMUNAUTAIRES) DANS LES COMMUNES DE KOUSSERI, MAKARY ET LOGONE BIRNI",
-          "result": "commons: 0 files for \"TRAVAUX REHABILITATION DES INFRASTRUCTURES SOCIO ECONOMIQUES ETABLISSEMENTS SCOLAIRES SANTE MAGASIN STOCKAGE INFRASTRUCTURES COMMUNAUTAIRES DANS LES COMMUNES KOUSSERI MAKARY LOGONE BIRNI\""
-        }
-      ],
-      "kept": [
-        "infra-1: Google Wyoming Data Centre (fact card)",
-        "infra-2: Mary’s Creek Water Reclamation Facility (fact card)"
-      ]
-    },
-    {
       "date": "2026-11-10",
       "search": "brave",
       "checked": 18,
@@ -4483,6 +4446,174 @@
         "infra-3: GeoKiln–VOLT MDC Hydrogen Power Supply (photo)",
         "infra-4: Berth with Ro-Ro ramp and logistics area in northern Kundziņsala: design, construction, author supervision (photo)",
         "main-deep: Asyad Shipping LNG Carrier Newbuild Order (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 10,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "AMEA Nefertiti Battery Energy Storage",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Project Alkali",
+          "result": "photo: stock photo (mining excavator)"
+        },
+        {
+          "rank": 4,
+          "project": "DayOne Portugal Data Centre",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Horne Smelter Emissions Reduction Investment",
+          "result": "photo: stock photo (steel mill furnace)"
+        },
+        {
+          "rank": 6,
+          "project": "Railway construction works – Reconstruction and Modernisation of the Golubovci-Bar Section on the Vrbnica-Bar Railway Line in Montenegro",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 7,
+          "project": "Low- and medium-voltage cables (1–30 kV) at HNE",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Electricity power line construction and preparation of project documentation",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "Sheyang Offshore Wind Phase 2",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 11,
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Supply and replacement of three-phase oil-immersed HV/MV transformers with on-load tap changers, overhead design",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "APU Sustainability",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Top Oil Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "LJ6 quay construction, Länsiprojekti",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "GY-W-1 Construction of Jinzhu North Interchange Bridge and Relevant Connecting Roads",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Integrated design and build of drinking-water interconnection: Ferriera, Gran Sasso, Campo Poz…",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Borealis Market Leg",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Hycroft Sulfide Resource Processing Selection",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Mazoon Copper Project Concentrate Offtake",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "District-heating energy plant turnkey contract, Risløkka (Market Dialogue E02)",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "400/154/33 kV Bayramiç Havza Substation",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "New service and transformer building in Schwedt/Oder, Handelsstraße 3a, Lot 32a – Geothermal",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Montauban Gold-Silver Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Petrobras PLSV long-term charters",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Hemerdon Tungsten and Tin Mine Restart",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Southern Algeria Railway",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Construction of 22 Dams and Excavated Reservoirs in Zambézia, Tete and Manica Provinces (3 Lots)",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Project Alkali (photo)",
+        "infra-2: Horne Smelter Emissions Reduction Investment (photo)",
+        "infra-3: Railway construction works – Reconstruction and Modernisation of the Golubovci-Bar Section on the Vrbnica-Bar Railway Line in Montenegro (photo)",
+        "infra-4: Sheyang Offshore Wind Phase 2 (photo)"
       ]
     }
   ]

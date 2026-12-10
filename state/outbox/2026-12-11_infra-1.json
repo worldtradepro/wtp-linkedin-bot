@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-11:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-11T07:00:00.000Z",
+ "text": "🇹🇷 🏗️ Project Alkali in Türkiye: an overview of the project\n\nProject snapshot\n📍 Türkiye · Mine Development\n🔧 Stage: Nearing a decision\n📊 Scale: Medium\n🎯 Worth a look for: mining-equipment makers, process-plant EPC, materials suppliers\n\nSource: iatistandard\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Team Kiesel / Unsplash\n\n#Infrastructure #WESODALTD #MineDevelopment #Trkiye",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-11/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-10T03:47:20.033Z",
+ "postId": null
+}

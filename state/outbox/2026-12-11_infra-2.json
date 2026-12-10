@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-11:infra-2",
+ "account": "infra",
+ "dueAt": "2026-12-11T10:00:00.000Z",
+ "text": "🇨🇦 🏗️ Glencore invests in Horne Smelter emissions reduction in Canada\n\nGlencore will spend about US$282 million on emissions cuts at its Horne copper smelter in Quebec, following Bill 11, which extended the permit to March 2033. The arsenic deadline is March 16, 2029.\n\nProject snapshot\n📍 Canada · Processing & Smelting\n🏢 Owner: Glencore\n💰 Value: USD 282 million\n🔧 Stage: Development, before tender\n🎯 Worth a look for: mining-equipment makers, process-plant EPC, materials suppliers\n\nSource: northernminer\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: yasin hemmati / Unsplash\n\n#Copper #Infrastructure #ProcessingSmelting #Canada",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-11/infra-2.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-10T03:47:20.521Z",
+ "postId": null
+}
