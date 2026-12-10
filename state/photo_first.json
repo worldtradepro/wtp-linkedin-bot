@@ -4454,7 +4454,7 @@
       "deepKind": "",
       "mainLayout": "",
       "search": "brave",
-      "checked": 10,
+      "checked": 12,
       "photos": 4,
       "deep": 0,
       "candidates": [
@@ -4470,150 +4470,150 @@
         },
         {
           "rank": 3,
-          "project": "Project Alkali",
-          "result": "photo: stock photo (mining excavator)"
-        },
-        {
-          "rank": 4,
           "project": "DayOne Portugal Data Centre",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 5,
-          "project": "Horne Smelter Emissions Reduction Investment",
-          "result": "photo: stock photo (steel mill furnace)"
-        },
-        {
-          "rank": 6,
-          "project": "Railway construction works – Reconstruction and Modernisation of the Golubovci-Bar Section on the Vrbnica-Bar Railway Line in Montenegro",
-          "result": "photo: stock photo (freight train)"
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "project": "Low- and medium-voltage cables (1–30 kV) at HNE",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 8,
+          "rank": 5,
           "project": "Electricity power line construction and preparation of project documentation",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 9,
+          "rank": 6,
           "project": "CMA CGM-Chartered Containership Newbuilds",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
+          "rank": 7,
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Supply and replacement of three-phase oil-immersed HV/MV transformers with on-load tap changers, overhead design",
+          "result": "photo: stock photo (offshore oil platform)"
+        },
+        {
+          "rank": 9,
+          "project": "APU Sustainability",
+          "result": "photo: stock photo (wheat field harvest)"
+        },
+        {
           "rank": 10,
-          "project": "Sheyang Offshore Wind Phase 2",
-          "result": "photo: stock photo (wind turbines)"
+          "project": "Top Oil Project",
+          "result": "photo: stock photo (oil tanker)"
         },
         {
           "rank": 11,
-          "project": "Emergency generators 2027 – Varavoimakoneet",
-          "result": "not checked"
+          "project": "LJ6 quay construction, Länsiprojekti",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 12,
-          "project": "Supply and replacement of three-phase oil-immersed HV/MV transformers with on-load tap changers, overhead design",
-          "result": "not checked"
+          "project": "GY-W-1 Construction of Jinzhu North Interchange Bridge and Relevant Connecting Roads",
+          "result": "photo: stock photo (freight train)"
         },
         {
           "rank": 13,
-          "project": "APU Sustainability",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Top Oil Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "LJ6 quay construction, Länsiprojekti",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "GY-W-1 Construction of Jinzhu North Interchange Bridge and Relevant Connecting Roads",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
           "project": "Integrated design and build of drinking-water interconnection: Ferriera, Gran Sasso, Campo Poz…",
           "result": "not checked"
         },
         {
-          "rank": 18,
+          "rank": 14,
           "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
           "result": "not checked"
         },
         {
-          "rank": 19,
+          "rank": 15,
           "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
           "result": "not checked"
         },
         {
-          "rank": 20,
+          "rank": 16,
           "project": "Borealis Market Leg",
           "result": "not checked"
         },
         {
-          "rank": 21,
+          "rank": 17,
           "project": "Hycroft Sulfide Resource Processing Selection",
           "result": "not checked"
         },
         {
-          "rank": 22,
+          "rank": 18,
           "project": "Mazoon Copper Project Concentrate Offtake",
           "result": "not checked"
         },
         {
-          "rank": 23,
+          "rank": 19,
           "project": "District-heating energy plant turnkey contract, Risløkka (Market Dialogue E02)",
           "result": "not checked"
         },
         {
-          "rank": 24,
+          "rank": 20,
           "project": "400/154/33 kV Bayramiç Havza Substation",
           "result": "not checked"
         },
         {
-          "rank": 25,
+          "rank": 21,
           "project": "New service and transformer building in Schwedt/Oder, Handelsstraße 3a, Lot 32a – Geothermal",
           "result": "not checked"
         },
         {
-          "rank": 26,
+          "rank": 22,
           "project": "Montauban Gold-Silver Project",
           "result": "not checked"
         },
         {
-          "rank": 27,
+          "rank": 23,
           "project": "Petrobras PLSV long-term charters",
           "result": "not checked"
         },
         {
-          "rank": 28,
+          "rank": 24,
           "project": "Hemerdon Tungsten and Tin Mine Restart",
           "result": "not checked"
         },
         {
-          "rank": 29,
+          "rank": 25,
           "project": "Southern Algeria Railway",
           "result": "not checked"
         },
         {
-          "rank": 30,
+          "rank": 26,
           "project": "Construction of 22 Dams and Excavated Reservoirs in Zambézia, Tete and Manica Provinces (3 Lots)",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Acquisition of a Mobile 225/150/15 kV Substation and Modernization of Existing Substations",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Supply of storage units and MV/LV substations for MEE Lotnisko, MEE Ścieki, MEE Wojciechowo, MEE Pelplin",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Delta Forge 1 AI Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 30,
+          "project": "Doraleh Container Terminal Expansion",
           "result": "not checked"
         }
       ],
       "kept": [
-        "infra-1: Project Alkali (photo)",
-        "infra-2: Horne Smelter Emissions Reduction Investment (photo)",
-        "infra-3: Railway construction works – Reconstruction and Modernisation of the Golubovci-Bar Section on the Vrbnica-Bar Railway Line in Montenegro (photo)",
-        "infra-4: Sheyang Offshore Wind Phase 2 (photo)"
+        "infra-1: Supply and replacement of three-phase oil-immersed HV/MV transformers with on-load tap changers, overhead design (photo)",
+        "infra-2: APU Sustainability (photo)",
+        "infra-3: Top Oil Project (photo)",
+        "infra-4: GY-W-1 Construction of Jinzhu North Interchange Bridge and Relevant Connecting Roads (photo)"
       ]
     }
   ]
