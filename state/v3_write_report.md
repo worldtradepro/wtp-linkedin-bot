@@ -1,5 +1,28 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-11 08:05 UTC - write, model claude-haiku-5-5, rows 29
+{'page unreadable': 10, 'project_only': 1, 'differ': 19, 'full': 18}
+
+- Barapukuria 300MW Fourth Power Plant (13823) | server None / haiku project_only | differs: owner [Government of Bangladesh | Bangladesh Power Development Board (BPDB)], value [ | BDT 60.1 billion]
+- Fast Cables Lahore Solar Expansion (13822) | server None / haiku full | differs: capacity [1.1 MW | 4.2 MW total installed solar; 1.1 MW added]
+- Sokhna Port Expansion (13811) | server None / haiku full | differs: owner [SCZONE | SCZONE (Suez Canal Economic Zone)]
+- Copper World Mine (13805) | server None / haiku full | differs: owner [Hudbay Minerals Inc. and joint venture partner Mitsubishi Corp. | Hudbay Minerals Inc. with joint venture partner Mitsubishi Corp.], capacity [ | approximately 102,000 mt of copper per year in initial 10 years], value [ | USD 2 billion]
+- Contships feeder containership newbuild programme (13799) | server None / haiku full | differs: capacity [ | 1,324 teu feeder containerships; 10 firm, 20 on option], contractors [['Hubei Guangji Green Energy Shipbuilding Group'] | ['Hubei Guangji Green Energy Shipbuilding Group', 'Shanghai Waigaoqiao Shipbuilding', 'Shanghai Merchant Ship Design and Research Institute']]
+- OOCL Containership Newbuild Order (13798) | server None / haiku full | differs: owner [Orient Overseas Container Line (COSCO Shipping Holdings) | Orient Overseas Container Line (OOCL), parent COSCO Shipping Holdings], capacity [12 containerships | 12 containerships of 11,900 teu]
+- Navigator-Milaha Ammonia Carrier Joint Venture (13797) | server None / haiku full | differs: owner [Navigator Gas and Milaha | Navigator Gas; Milaha (via Qatar Shipping)]
+- Congo Copper-Cobalt Refinery Studies (13796) | server None / haiku full | differs: owner [ | Buenassa Resources], capacity [ | 30,000 t/y copper cathode and about 5,000 t/y cobalt metal (initial phase)], event_type [Study/FEED | Financing], financiers [['United States'] | ['U.S. International Development Finance Corporation (DFC)', 'Trade and Development Agency', 'Congo industrial development fund']]
+- Eastern Nigeria Gas Pipeline (13793) | server None / haiku full | differs: 
+- Uganda Industrial Site High-Voltage Substation (13792) | server None / haiku full | differs: 
+- Gdansk FSRU Project (13789) | server None / haiku full | differs: owner [Gaz-System | Hoegh Evi], contractors [['Hanwha Ocean', 'Hoegh Evi'] | ['Hanwha Ocean']]
+- NTPC Green Energy Telangana Renewable Portfolio (13784) | server None / haiku full | differs: owner [NTPC Green Energy | NTPC Green Energy Limited (NGEL), subsidiary of NTPC Limited]
+- Sarnia 100 MW Green Hydrogen Development (13778) | server None / haiku full | differs: contractors [[] | ['GHD Group Pty Ltd']], financiers [['Government of Ontario (Hydrogen Innovation Fund)'] | ['Ontario government Hydrogen Innovation Fund, administered by IESO']]
+- Ogwashi-Uku Integrated Feed Mill (13776) | server None / haiku full | differs: capacity [1,500 tonnes per day | 1,500 tonnes per day poultry feed mill; 300 tonnes per day aqua feed mill; 125,000 tonnes silo bag storage]
+- Edify Energy NSW Roadmap Tender 8 and 9 contracts (13749) | server None / haiku full | differs: 
+- Goonumbla BESS (13748) | server None / haiku full | differs: 
+- Arxen Gas-Fired Power Turbines (13734) | server None / haiku full | differs: capacity [close to 900 MW | close to 900 MW across four gas turbines], event_type [Award | Equipment/vessel order]
+- MRES 145 MW Gas-Fired Plant (13728) | server None / haiku full | differs: 
+- Sarawak Offshore Gas Fields Cluster (13710) | server None / haiku full | differs: owner [Shell and partners | Sarawak Shell Bhd], capacity [ | up to about 320 million cubic feet of gas per day]
+
 ## 2026-12-11 01:33 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
