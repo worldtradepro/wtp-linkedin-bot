@@ -551,6 +551,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1603479147545-1ae6bc737e48",
       "hash": "8d94d6ee04414f36fa3f58c47c9f5b67438d3d83"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1611581372056-30cf28a7bd2e",
+      "hash": "766da3a2221a54b5eeea32fc4861dd36e65b8a8e"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1727806920040-b527d46221cd",
+      "hash": "addfda200b2c196e19af2c897c0701ebf49bbf82"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-3",
+      "url": "https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Photo-Credit-Edify-Energy_Cultural-Heritage-Survey-Brewongle-Solar-Farm.jpg",
+      "hash": "b4bf1a43ed2a427351320fbad5ecd4142d833b47"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-4",
+      "url": "https://hoeghevi.com/wp-content/uploads/2024/09/hoegh-maintenance-07.jpg",
+      "hash": "a730256f002c9497650ee6bcc5cef6ee63568026"
     }
   ]
 }

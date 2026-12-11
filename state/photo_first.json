@@ -4518,168 +4518,169 @@
       "date": "2026-12-12",
       "market": "",
       "deepKind": "",
-      "mainLayout": "",
+      "mainLayout": "award",
       "search": "brave",
-      "checked": 18,
+      "checked": 7,
       "photos": 4,
       "deep": 0,
       "candidates": [
         {
           "rank": 1,
-          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "project": "OOCL Containership Newbuild Order",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 2,
-          "project": "AMEA Nefertiti Battery Energy Storage",
+          "project": "Generators – Sigalda Extension HEP Generating Unit",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 3,
-          "project": "DayOne Portugal Data Centre",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "MRES 145 MW Gas-Fired Plant",
+          "result": "photo: stock photo (gas turbine power station)"
         },
         {
           "rank": 4,
-          "project": "Low- and medium-voltage cables (1–30 kV) at HNE",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Barapukuria 300MW Fourth Power Plant",
+          "result": "photo: stock photo (thermal power plant)"
         },
         {
           "rank": 5,
-          "project": "Electricity power line construction and preparation of project documentation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Arxen Gas-Fired Power Turbines",
+          "result": "deep card (value found in source; owner found)"
         },
         {
           "rank": 6,
-          "project": "CMA CGM-Chartered Containership Newbuilds",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Edify Energy NSW Roadmap Tender 8 and 9 contracts",
+          "result": "photo: news photo (pv magazine Australia, pv-magazine-australia.com)"
         },
         {
           "rank": 7,
-          "project": "Emergency generators 2027 – Varavoimakoneet",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Gdansk FSRU Project",
+          "result": "photo: official photo (owner: Hoegh Evi, hoeghevi.com)"
         },
         {
           "rank": 8,
-          "project": "LJ6 quay construction, Länsiprojekti",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Low- and medium-voltage cables, 1–36 kV",
+          "result": "not checked"
         },
         {
           "rank": 9,
-          "project": "Integrated design and build of drinking-water interconnection: Ferriera, Gran Sasso, Campo Poz…",
-          "result": "photo: stock photo (irrigation canal)"
+          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
+          "result": "not checked"
         },
         {
           "rank": 10,
-          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Blyth 400kV Phase 1 Part 2",
+          "result": "not checked"
         },
         {
           "rank": 11,
-          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Fast Cables Lahore Solar Expansion",
+          "result": "not checked"
         },
         {
           "rank": 12,
-          "project": "Borealis Market Leg",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
+          "result": "not checked"
         },
         {
           "rank": 13,
-          "project": "Hycroft Sulfide Resource Processing Selection",
-          "result": "photo: news photo (Canadian Mining Journal, canadianminingjournal.com)"
+          "project": "Generating sets – VTM logistics support for medical elements – purchase, stage 1",
+          "result": "not checked"
         },
         {
           "rank": 14,
-          "project": "Mazoon Copper Project Concentrate Offtake",
-          "result": "photo: news photo (Times of Oman, timesofoman.com)"
+          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
+          "result": "not checked"
         },
         {
           "rank": 15,
-          "project": "District-heating energy plant turnkey contract, Risløkka (Market Dialogue E02)",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Eastern Nigeria Gas Pipeline",
+          "result": "not checked"
         },
         {
           "rank": 16,
-          "project": "400/154/33 kV Bayramiç Havza Substation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Congo Copper-Cobalt Refinery Studies",
+          "result": "not checked"
         },
         {
           "rank": 17,
-          "project": "New service and transformer building in Schwedt/Oder, Handelsstraße 3a, Lot 32a – Geothermal",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Sarawak Offshore Gas Fields Cluster",
+          "result": "not checked"
         },
         {
           "rank": 18,
-          "project": "Montauban Gold-Silver Project",
-          "result": "photo: stock photo (open pit mine)"
+          "project": "Goonumbla BESS",
+          "result": "not checked"
         },
         {
           "rank": 19,
-          "project": "Petrobras PLSV long-term charters",
+          "project": "Uganda Industrial Site High-Voltage Substation",
           "result": "not checked"
         },
         {
           "rank": 20,
-          "project": "Hemerdon Tungsten and Tin Mine Restart",
+          "project": "Copper World Mine",
           "result": "not checked"
         },
         {
           "rank": 21,
-          "project": "Southern Algeria Railway",
+          "project": "Sokhna Port Expansion",
           "result": "not checked"
         },
         {
           "rank": 22,
-          "project": "Construction of 22 Dams and Excavated Reservoirs in Zambézia, Tete and Manica Provinces (3 Lots)",
+          "project": "Mine roof supports – spare parts for longwall supports, Polska Grupa Górnicza S.A. – lot 295-27-17",
           "result": "not checked"
         },
         {
           "rank": 23,
-          "project": "Acquisition of a Mobile 225/150/15 kV Substation and Modernization of Existing Substations",
+          "project": "Design, build, commission bio-waste fermentation plant, biomethane production, ul. Zabraniecka 4, Warsaw",
           "result": "not checked"
         },
         {
           "rank": 24,
-          "project": "Supply of storage units and MV/LV substations for MEE Lotnisko, MEE Ścieki, MEE Wojciechowo, MEE Pelplin",
-          "result": "not checked"
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no deep card: source page has too little text (259 chars)"
         },
         {
           "rank": 25,
+          "project": "AMEA Nefertiti Battery Energy Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "DayOne Portugal Data Centre",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 27,
           "project": "Delta Forge 1 AI Campus",
           "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
         },
         {
-          "rank": 26,
+          "rank": 28,
           "project": "Doraleh Container Terminal Expansion",
           "result": "not checked"
         },
         {
-          "rank": 27,
-          "project": "Underground power line studies and works – Loire (42), DR Sillon Rhodanien",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Scatec Brazil 180 MW Battery Storage Auction Award",
-          "result": "not checked"
-        },
-        {
           "rank": 29,
-          "project": "Marine construction and dredging works, 2027-2031",
+          "project": "Electricity power line construction and preparation of project documentation",
           "result": "not checked"
         },
         {
           "rank": 30,
-          "project": "Supply and Delivery of Distribution Transformers and Accessories",
-          "result": "not checked"
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no deep card: source page has too little text (259 chars)"
         }
       ],
       "kept": [
-        "infra-1: Integrated design and build of drinking-water interconnection: Ferriera, Gran Sasso, Campo Poz… (photo)",
-        "infra-2: Hycroft Sulfide Resource Processing Selection (photo)",
-        "infra-3: Mazoon Copper Project Concentrate Offtake (photo)",
-        "infra-4: Montauban Gold-Silver Project (photo)"
+        "infra-1: MRES 145 MW Gas-Fired Plant (photo)",
+        "infra-2: Barapukuria 300MW Fourth Power Plant (photo)",
+        "infra-3: Edify Energy NSW Roadmap Tender 8 and 9 contracts (photo)",
+        "infra-4: Gdansk FSRU Project (photo)",
+        "main-deep: Arxen Gas-Fired Power Turbines (deep card + photo)"
       ]
     }
   ]
