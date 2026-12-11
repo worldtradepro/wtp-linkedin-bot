@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-12:infra-2",
+ "account": "infra",
+ "dueAt": "2026-12-12T10:00:00.000Z",
+ "text": "🇺🇸 🏗️ Hycroft Mining makes processing selection for Hycroft sulfide resource in USA\n\nHycroft Mining selected pressure oxidation (POX) for the sulfide resource at its Nevada mine.\n\nProject snapshot\n📍 USA · Mine Development\n🏢 Owner: Hycroft Mining\n🔧 Stage: Development, before tender\n📊 Scale: Unknown\n🎯 Worth a look for: mining-equipment makers, process-plant EPC, materials suppliers\n\nSource: canadianminingjournal\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: Canadian Mining Journal\n\n#Mining #Infrastructure #HycroftMining #MineDevelopment #USA",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-12/infra-2.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-11T00:48:53.801Z",
+ "postId": null
+}

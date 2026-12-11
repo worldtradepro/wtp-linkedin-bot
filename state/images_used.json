@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-10",
-      "id": "infra-2",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Shahamah_LNG_carrier.jpg/1920px-Shahamah_LNG_carrier.jpg",
-      "hash": "173de417ba6ebe770cb86a15a5eaad4b6590afa4"
-    },
-    {
       "date": "2026-11-11",
       "id": "infra-2",
       "url": "https://www.topsoe.com/hubfs/HDF%20signing_web.jpeg",
@@ -533,6 +527,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/flagged/photo-1550719723-8602e87f2dc8",
       "hash": "c23b0cbdb5aed03d748c12ce5a6ea9a4f3f150d2"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1705313378500-4eee8707ffff",
+      "hash": "b78ba17b55cd731e880aa044e1d0f1f77e3d9fc4"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-2",
+      "url": "https://www.canadianminingjournal.com/wp-content/uploads/2026/06/HycroftMining-212-1024x576.jpg",
+      "hash": "3ef963392488e5c1de4154ba005eb22b2ef673d9"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-3",
+      "url": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1796731387-1796731387-mbimovpulbn8.jpg",
+      "hash": "e8ef41da77c683b3fc333a2361ddf5f56332b5fd"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1603479147545-1ae6bc737e48",
+      "hash": "8d94d6ee04414f36fa3f58c47c9f5b67438d3d83"
     }
   ]
 }
