@@ -530,7 +530,7 @@
   "note": "JGC's own news pages (JP/EN) and trade press worked. The TDnet filing was not opened directly. Only one new item turned up. Other 2026 awards are already on your list, and the 2025 Masela FEED and ENE"
  },
  "Jan De Nul": {
-  "note": "failed: model answer unusable: L date. Only three items were confirmed, so the list is probably incomplete.\\\"}\\n```\",\"ttft_ms\":1830,\"type\":\"result\",\"duration_ms\":24350,"
+  "note": "failed: model answer unusable: erify the Landeyjahöfn, London Gateway or Peru port items, so they are not included.\\\"}\",\"ttft_ms\":1144,\"type\":\"result\",\"duration_ms\":263"
  },
  "Jiangnan Shipyard": {
   "added": 4,
@@ -609,7 +609,15 @@
   "note": "L&T's own press release pages and trade press worked. A Tashkent airport order (reported in October, over INR 15,000 crore) and a Noida Metro Aqua Line extension order (reported in November) were not "
  },
  "Linde Engineering": {
-  "note": "failed: model answer unusable: he Phoenix semiconductor gas deal was skipped because the client is unnamed.\\\"}\\n```\",\"ttft_ms\":1816,\"type\":\"result\",\"duration_ms\":48046,"
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 1,
+  "had": 2,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Web search worked, but only one new item was found. The Saudi Gulf Projects page returned 403 and I skipped it, so the Borouge details come from search summaries and the cited source was not opened. T"
  },
  "MAN Energy Solutions": {
   "added": 6,
@@ -621,6 +629,18 @@
    "company": 6
   },
   "note": "Everllence's press pages worked; the page only showed releases from Nov–Dec 2026, so other months were found via search and may be incomplete. No filings or tender portals were checked. The Dec 4, 202"
+ },
+ "MODEC": {
+  "added": 2,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 2,
+  "had": 8,
+  "kinds": {
+   "company": 1,
+   "press": 1
+  },
+  "note": "MODEC's own 2026 news page and Blackridge worked. Searches returned no new 2026 FPSO awards beyond the projects already listed. I did not read the last part of the news page, and I did not check TDnet"
  },
  "Maire Tecnimont": {
   "added": 1,
@@ -667,6 +687,18 @@
   },
   "note": "MCC's monthly contract briefings (SSE/HKEX, relayed by Chinese financial media) worked, but they list only the top few contracts per month. Nearly all of them are already in your list, so only one new"
  },
+ "Metso": {
+  "added": 3,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 3,
+  "had": 9,
+  "kinds": {
+   "company": 1,
+   "press": 2
+  },
+  "note": "Trade press and Metso releases worked. Several orders (Asian copper smelter about EUR 180m, South Asian zinc smelter, Asia-Pacific copper concentrator EUR 30m) were left out because the client or coun"
+ },
  "Mitsubishi Heavy Industries": {
   "added": 3,
   "checked": "2026-11-21",
@@ -677,6 +709,17 @@
    "company": 3
   },
   "note": "MHI and Mitsubishi Power news pages and a search aggregator worked. TDnet was not searched. Defence orders (Mogami frigates) were excluded as out of scope, and the Alabama PowerSouth and ITER items co"
+ },
+ "NMDC Group": {
+  "added": 2,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 2,
+  "had": 6,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Web search worked for trade press (SaudiGulf Projects, Dredging Today, Zawya, MEED). Direct page fetches returned 403 and 429, and I did not work around them. I did not find the ADX filings, EWEC's ow"
  },
  "National Petroleum Construction Company (NPCC)": {
   "added": 1,
@@ -689,6 +732,17 @@
   },
   "note": "NMDC Energy's newsroom loaded but listed only results, with no new awards. The ADX filing was not opened. SaudiGulf Projects, Upstream and the offshore search results were blocked or paywalled. The AE"
  },
+ "Nesma & Partners": {
+  "added": 2,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 2,
+  "had": 2,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Trade press (SaudiGulf Projects, Zawya, MEED, TradeArabia) worked. The Tadawul filing page returned 403 and the Zawya pages returned 400, so I used press coverage of them. I left out the Jubail Southe"
+ },
  "Offshore Oil Engineering (COOEC)": {
   "added": 0,
   "checked": "2026-11-16",
@@ -697,6 +751,17 @@
   "had": 7,
   "kinds": {},
   "note": "I took both items from a search-engine summary of the SSE half-year report, because the PDF could not be read as text. Details are thin and should be checked. Qatar awards were already in your list. T"
+ },
+ "Orascom Construction": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 1,
+  "had": 6,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Search snippets only; I did not open pages. Orascom's Q3 2026 results mention an unnamed UAE seawater desalination award and more Saudi power work, but no client or project is named, so I left them ou"
  },
  "Petrofac": {
   "added": 0,
@@ -707,8 +772,34 @@
   "kinds": {},
   "note": "Searches found no new dated Petrofac contract awards in the window. Petrofac entered administration in Oct 2025 and its UAE unit was sold in mid-2026. One MEED-derived item (29 Jun 2026, a $1.8bn Alge"
  },
+ "Petrojet": {
+  "added": 2,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 2,
+  "had": 5,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Zawya, Ahram, MEED, Egypt Oil & Gas and Arabic press worked. I found no filings, since Petrojet is unlisted, and I did not open the company site. The Cronos subcontract rests on a single trade report."
+ },
  "PowerChina": {
-  "note": "failed: model answer unusable: ource for Brunei or Algeria, and the Brunei capacity and value are unconfirmed.\\\"}\\n```\",\"ttft_ms\":892,\"type\":\"result\",\"duration_ms\":4367"
+  "note": "failed: model answer unusable: rial bids appeared only as snippets without a project page, so I left them out.\\\"}\\n```\",\"ttft_ms\":1157,\"type\":\"result\",\"duration_ms\":417"
+ },
+ "SBM Offshore": {
+  "note": "failed: model answer unusable:  read. The SBM PDF release was unreadable, so I used trade press for this item.\\\"}\\n```\",\"ttft_ms\":1095,\"type\":\"result\",\"duration_ms\":244"
+ },
+ "Saipem": {
+  "added": 5,
+  "checked": "2026-12-12",
+  "dropped": 2,
+  "found": 7,
+  "had": 27,
+  "kinds": {
+   "company": 1,
+   "press": 4
+  },
+  "note": "Saipem's own press-release pages returned 403 on fetch, so I used their titles and snippets from search, plus trade press (OGJ, Offshore magazine, World Ports, PGJ) for scope. Items from the Feb, Apr "
  },
  "Samsung E&A": {
   "added": 2,
@@ -732,6 +823,39 @@
   },
   "note": "Korean and English trade and business press worked. Marine Link, Asia Economy and Seoul Economic Daily gave dated vessel orders; DART was not opened directly. I found no separate FLNG or offshore-unit"
  },
+ "Sapura Energy": {
+  "added": 3,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 3,
+  "had": 2,
+  "kinds": {
+   "press": 3
+  },
+  "note": "Trade press (The Star, The Edge) worked. Business Today returned 403 and I skipped it. I didn't check Bursa filings directly. The Sept 2026 Petronas/PTTEP work orders were left out as they probably ma"
+ },
+ "Schneider Electric": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 1,
+  "had": 2,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Web search worked, using press releases and trade press. The Schneider and automation.com pages returned 403, so I skipped them. The Digital Realty and Switch US data center deals were announced on 20"
+ },
+ "Seatrium": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 1,
+  "found": 2,
+  "had": 23,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Web search and press pages worked. The Edge Singapore returned 403 and was skipped. I did not open the SGX filings or Seatrium's own news page. The IMI jack-up order is from Feb 2025, so it is out of "
+ },
  "Shanghai Electric": {
   "added": 1,
   "checked": "2026-11-21",
@@ -743,6 +867,28 @@
   },
   "note": "Sina Finance and a PR Newswire release worked. The HKEX half-year report only showed up in search results and was not opened. Owners and scope are often missing from the secondary press. I did not sea"
  },
+ "Siemens Energy": {
+  "added": 3,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 3,
+  "had": 16,
+  "kinds": {
+   "press": 3
+  },
+  "note": "Trade-press searches worked; the SaudiGulfProjects page returned 403 and was skipped. I did not check the XETRA filings or Siemens Energy's own news page directly. Saudi (Taiba 2/Qassim 2, Rumah 2/Nai"
+ },
+ "Siemens Gamesa": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 1,
+  "had": 11,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Trade-press search worked. Windpowermonthly and renewablesnow returned 403, so I skipped them. I left out the German onshore orders (42 MW and 21 MW) and the Egypt 500 MW onshore order because I could"
+ },
  "Sinopec Engineering (SEG)": {
   "added": 2,
   "checked": "2026-11-21",
@@ -753,6 +899,86 @@
    "press": 2
   },
   "note": "Web search and the Sina and Sohu reprints of HKEX filings worked. saudigulfprojects.com returned 403 and was skipped, so I could not date-verify the ADNOC Habshan contract (US$750m) and other H1 2026 "
+ },
+ "Solar Turbines": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 2,
+  "found": 3,
+  "had": 0,
+  "kinds": {
+   "owner": 1
+  },
+  "note": "Trade press (Business Wire, Gas Compression Magazine) worked. Solar Turbines does not appear to list projects on its own site, and no exchange filings apply. The two pipeline items come from regulator"
+ },
+ "Subsea7": {
+  "added": 3,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 3,
+  "had": 21,
+  "kinds": {
+   "company": 1,
+   "filing": 2
+  },
+  "note": "Subsea7's company news page, GlobeNewswire and Euronext Live worked. Subsea7 gives contract values only as bands, so the values shown are the lower bounds of those bands. I did not report the Subsea7–"
+ },
+ "Sungrow": {
+  "added": 6,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 6,
+  "had": 15,
+  "kinds": {
+   "company": 1,
+   "owner": 1,
+   "press": 4
+  },
+  "note": "Web search summaries worked, with press and owner releases for BESS deals. I did not open pages directly, and the Nuveen item rests on a search summary. SZSE filings and tender portals were not checke"
+ },
+ "Technip Energies": {
+  "added": 1,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 1,
+  "had": 32,
+  "kinds": {
+   "company": 1
+  },
+  "note": "Only the Technip Energies press release and Euronext news worked, and only through search snippets, since GlobeNewswire returned 403 when I opened it. I found no other new items. The SkyNRG Delfzijl S"
+ },
+ "TechnipFMC": {
+  "added": 4,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 4,
+  "had": 11,
+  "kinds": {
+   "company": 2,
+   "press": 2
+  },
+  "note": "TechnipFMC's press page, its release pages and trade press (World Oil, Offshore Magazine) worked. I skipped the Petronas Limbayong iEPCI award and the Equinor multi-project award because they match yo"
+ },
+ "Tecnicas Reunidas": {
+  "added": 0,
+  "checked": "2026-12-12",
+  "dropped": 1,
+  "found": 1,
+  "had": 26,
+  "kinds": {},
+  "note": "Company news page and web search worked. Nearly all other 2026 awards found were already on the list. The MEED article on the Upper Zakum EPC packages (2026-06-18) is paywalled, and I treated it as al"
+ },
+ "Topsoe": {
+  "added": 4,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 4,
+  "had": 14,
+  "kinds": {
+   "company": 2,
+   "press": 2
+  },
+  "note": "Topsoe's news page and trade press (Hydrocarbon Processing/Engineering) worked. I did not open filings or tender portals, because Topsoe is unlisted. I left out the Nebraska blue ammonia item (J Westl"
  },
  "Toyo Engineering": {
   "added": 5,
@@ -766,6 +992,17 @@
   },
   "note": "Press and Toyo's own Japanese release (via Zaikei) worked; chemanalyst and esgnews returned 403 and were skipped; no TDnet or marketscreener pages were opened, so the GNFC ammonium nitrate-II job (abo"
  },
+ "Van Oord": {
+  "added": 3,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 3,
+  "had": 11,
+  "kinds": {
+   "press": 3
+  },
+  "note": "Trade press (Baird Maritime, offshoreWIND.biz) worked. Company, filing and tender portals were not checked. Several 2026 awards were already in the list. I left out the Naïa Island Dubai award (Aug 20"
+ },
  "Wison New Energies": {
   "added": 2,
   "checked": "2026-11-16",
@@ -777,5 +1014,17 @@
    "press": 1
   },
   "note": "Web search and Wison Engineering's press release worked. The Wison Suriname FLNG item had no readable date, so I left it out. HKEX filings, Wison's own news page and tender portals were not checked di"
+ },
+ "thyssenkrupp Uhde": {
+  "added": 4,
+  "checked": "2026-12-12",
+  "dropped": 0,
+  "found": 4,
+  "had": 5,
+  "kinds": {
+   "company": 1,
+   "press": 3
+  },
+  "note": "The thyssenkrupp press pages, nucera's news page and trade press all worked. Dates are unverified for the Juno Joule India 260 MW FEED (nucera) and the Qafco Qatar ammonia EPC (the Zawya page failed t"
  }
 }
