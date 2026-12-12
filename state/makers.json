@@ -1,6 +1,6 @@
 {
- "index": 4,
- "no": 4,
+ "index": 5,
+ "no": 5,
  "runs": {
   "2026-12-06": {
    "type": "makers",
@@ -52,7 +52,17 @@
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@0bda5e112f3c4841947c5f8fc873599e91d30013/globe/2026-12-11-makers/who-makes-united-states-004.jpg",
    "postId": "outbox:globe:2026-12-11-makers",
    "dueAt": "2026-12-11T09:00:00.000Z"
+  },
+  "2026-12-13": {
+   "type": "makers",
+   "key": "Pumps and compressors",
+   "no": 5,
+   "file": "who-makes-pumps-005.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bdffecdd372de147eed573302a08b76d42f175f0/globe/2026-12-13-makers/who-makes-pumps-005.jpg",
+   "postId": "outbox:globe:2026-12-13-makers",
+   "dueAt": "2026-12-13T09:00:00.000Z"
   }
  },
- "supplierNo": 4
+ "supplierNo": 5
 }

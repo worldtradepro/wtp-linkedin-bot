@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-13-makers",
+ "account": "main",
+ "dueAt": "2026-12-13T09:00:00.000Z",
+ "text": "Who makes pumps? The US leads our supplier list with 1,069 makers.\n\nPumps and compressors: 5,990 companies in 62 countries on our list. The five countries with the most makers:\n\n🥇 United States: 1,069 makers, 1,194 companies in all\n🥈 Turkey: 818 makers, 818 companies in all\n🥉 China: 726 makers, 789 companies in all\n4. Japan: 183 makers, 190 companies in all\n5. India: 116 makers, 119 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy pumps from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bdffecdd372de147eed573302a08b76d42f175f0/globe/2026-12-13-makers/who-makes-pumps-005.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-12T02:23:53.616Z",
+ "postId": null
+}
