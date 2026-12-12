@@ -1,5 +1,27 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-12 08:13 UTC - write, model claude-haiku-5-5, rows 26
+{'page unreadable': 8, 'full': 18, 'differ': 18}
+
+- Guddu Power Plant Rehabilitation (14044) | server None / haiku full | differs: contractors [['Harbin Electric'] | ['Harbin Electric consortium with AEPL and ZC', 'National Engineering Services of Pakistan (Nespak)']]
+- Reșița Data Centre (14033) | server None / haiku full | differs: owner [ | Reșița Data Infrastructure SRL]
+- Harmony Winds Rotor Sail Installation (14025) | server None / haiku full | differs: owner [Mitsui O.S.K. Lines (MOL) | Mitsui O.S.K. Lines, Ltd (MOL)], capacity [42,000 DWT | 2 Rotor Sails, 3.5m diameter each], contractors [['Anemoi Marine Technologies', 'Oshima Shipbuilding'] | ['Anemoi Marine Technologies Ltd', 'Oshima Shipbuilding']]
+- TenneT Offshore Converter Platform Hook-up and Commissioning (14018) | server None / haiku full | differs: capacity [2GW | 2 GW offshore grid program], event_type [Other | Equipment/vessel order], contractors [['Jack-Up Barge', 'Seatrium Offshore Renewable Services'] | ['Seatrium Offshore Renewable Services (ORS)', 'Jack-Up Barge']]
+- Haru Battery Energy Storage System (14013) | server None / haiku full | differs: value [ | USD 121 million], financiers [[] | ['Standard Bank']]
+- DEWA Integrated Solar and Storage Tender (14012) | server None / haiku full | differs: capacity [3.2 GW solar; 9.6 GWh storage | 3.2 GW solar, 9.6 GWh energy storage]
+- Baltica 2 Offshore Wind Farm (14010) | server None / haiku full | differs: owner [PGE and Ørsted (co-venturers) | PGE and Ørsted], contractors [['Van Oord', 'Smulders Poland', 'Etermar', 'Grupa Przemysłowa Baltic'] | ['Van Oord']]
+- Cloughton Gas Field Development (14005) | server None / haiku full | differs: owner [Europa Oil & Gas | Europa Oil & Gas (Holdings) PLC], event_type [Other | Permit/Approval]
+- ERCOT Large-Load Interconnection Projects (18 projects removed) (14000) | server None / haiku full | differs: 
+- Irena Gas Field Development (13995) | server None / haiku full | differs: 
+- Krishnagiri Pooling Station ISTS Transmission System (13988) | server None / haiku full | differs: 
+- Solapur Government Buildings Grid-Connected Solar Systems (13987) | server None / haiku full | differs: 
+- 110 MW Gujarat Wind Project BoS Package (13986) | server None / haiku full | differs: 
+- Khor Al Zubair LNG Import Terminal (13984) | server None / haiku full | differs: 
+- NSW Wind, Solar and Storage Awards (13979) | server None / haiku full | differs: 
+- North West Shelf LNG Extension (13975) | server None / haiku full | differs: 
+- Turtle Creek Gas Generation Plant (13971) | server None / haiku full | differs: value [ | USD 800 million], contractors [[] | ['Siemens']]
+- LCI 400 MW Gas and CCS Power Plant (13970) | server None / haiku full | differs: owner [LCI (backed by I Squared) | Low Carbon Infrastructure (LCI)], value [ | USD 2.9 billion]
+
 ## 2026-12-12 01:31 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
