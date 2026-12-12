@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-13:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-13T07:00:00.000Z",
+ "text": "🇵🇰 🏗️ Fast Cables Limited's Lahore solar expansion in Pakistan\n\nFast Cables Limited has commissioned an extra 1.1 MW solar system at its Lahore factory, raising installed solar capacity to 4.2 MW.\n\nProject snapshot\n📍 Pakistan · Solar\n🏢 Owner: Fast Cables Limited\n⚡ Capacity: 4.2 MW total installed solar; 1.1 MW added\n🔧 Stage: Awarded\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: energyupdate\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: ダモ リ / Unsplash\n\n#Solar #Infrastructure #FastCablesLimited #Pakistan",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-13/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-12T00:54:18.205Z",
+ "postId": null
+}

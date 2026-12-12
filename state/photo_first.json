@@ -1,153 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-11",
-      "search": "brave",
-      "checked": 27,
-      "photos": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "300 MW Solar-Plus-Storage Procurement",
-          "result": "commons: 12 files for \"Plus\""
-        },
-        {
-          "rank": 2,
-          "project": "LNG-Powered Containerships Order",
-          "result": "commons: 11 files for \"LNG Powered Containerships\""
-        },
-        {
-          "rank": 3,
-          "project": "Jerritt Canyon Gold Mine Restart",
-          "result": "commons: 0 files for \"Jerritt Canyon Gold Restart Mine\""
-        },
-        {
-          "rank": 4,
-          "project": "6.3 GW Renewable Power Procurement",
-          "result": "commons: 12 files for \"Renewable\""
-        },
-        {
-          "rank": 5,
-          "project": "Newbuild LNG Dual-Fuel Car Carriers",
-          "result": "commons: 0 files for \"Newbuild LNG Dual Fuel Car Carriers\""
-        },
-        {
-          "rank": 6,
-          "project": "250 MW Power Plant in Texas",
-          "result": "photo: official photo (contractor: Topsoe, topsoe.com)"
-        },
-        {
-          "rank": 7,
-          "project": "Offshore Wind EPC Contract",
-          "result": "commons Barrow Offshore wind turbines NR: picture rejected"
-        },
-        {
-          "rank": 8,
-          "project": "200 MW FDRE Procurement",
-          "result": "commons: 12 files for \"FDRE\""
-        },
-        {
-          "rank": 9,
-          "project": "Offshore Jack-Up Rig Contracts",
-          "result": "commons: 12 files for \"Offshore Jack Rig\""
-        },
-        {
-          "rank": 10,
-          "project": "Vadodara–Mumbai Expressway Construction",
-          "result": "commons: 2 files for \"Vadodara Mumbai Expressway\""
-        },
-        {
-          "rank": 11,
-          "project": "Railway construction works – Nouveau tracé Vuisternens - Romont",
-          "result": "commons: 0 files for \"Nouveau Vuisternens Romont Railway\""
-        },
-        {
-          "rank": 12,
-          "project": "Sodegaura LNG Units",
-          "result": "commons: 1 files for \"Sodegaura LNG\""
-        },
-        {
-          "rank": 13,
-          "project": "Weizhou Oilfield Expansion",
-          "result": "commons: 1 files for \"Weizhou Oilfield\""
-        },
-        {
-          "rank": 14,
-          "project": "AHTS Contract Extension",
-          "result": "commons: 12 files for \"AHTS Extension\""
-        },
-        {
-          "rank": 15,
-          "project": "Containership Order",
-          "result": "commons: 12 files for \"Containership\""
-        },
-        {
-          "rank": 16,
-          "project": "Methanol-Ready Boxship Order",
-          "result": "commons: 0 files for \"Methanol Ready Boxship\""
-        },
-        {
-          "rank": 17,
-          "project": "Construction work for gas pipelines - Segarcea - Băilești – Calafat - Plenița - 3 LOTS",
-          "result": "commons: 0 files for \"Segarcea Bailesti Calafat Plenita LOTS\""
-        },
-        {
-          "rank": 18,
-          "project": "Gas turbines - Supply of two turbine islands for Łagisza with accompanying services",
-          "result": "commons: 12 files for \"Supply\""
-        },
-        {
-          "rank": 19,
-          "project": "UKNNL - Fabrication, Machining, Associated Supplies and Services Open Framework",
-          "result": "commons: 0 files for \"UKNNL Fabrication Machining Associated Supplies Services Open Framework\""
-        },
-        {
-          "rank": 20,
-          "project": "Floating Data Centers Power Systems",
-          "result": "commons: 12 files for \"Floating Centers Systems\""
-        },
-        {
-          "rank": 21,
-          "project": "Mining equipment - Equipment for JSW S.A. including battery-powered tractors",
-          "result": "commons: 12 files for \"Mining equipment Equipment JSW\""
-        },
-        {
-          "rank": 22,
-          "project": "BSC Cutter Capability Gap Initial Market Engagement",
-          "result": "commons: 0 files for \"BSC Cutter Capability Gap Initial Market Engagement\""
-        },
-        {
-          "rank": 23,
-          "project": "Well-support services – Gręžinių su vandens tiekimo įranga repair and maintenance",
-          "result": "commons: 3 files for \"Well Greziniu\""
-        },
-        {
-          "rank": 24,
-          "project": "Design, Supply and Installation of high voltage substations (total number of transformers as follows: 3x300 MVA 400/230 kV, 9x125 MVA 230/66 kV and 17x30 MVA 66/20 kV of combined transformation capacity), including the Supply of necessary spare parts",
-          "result": "commons: 12 files for \"Design Supply Installation MVA MVA MVA Supply\""
-        },
-        {
-          "rank": 25,
-          "project": "Hydro-electric plant construction - Murkraftwerk Leoben-Ost - Stahlwasserbau",
-          "result": "commons: 0 files for \"Hydro Murkraftwerk Leoben Ost Stahlwasserbau plant\""
-        },
-        {
-          "rank": 26,
-          "project": "District-heating plant construction - Energy supply engineering in Zwolle",
-          "result": "commons Nationale Boomplantdag Prinses Beatrix plant eerste bo voor bos in Zwolle, Bestanddeelnr 930-7451: picture rejected"
-        },
-        {
-          "rank": 27,
-          "project": "Downhole services - Directional drilling technology for GeoMetEr LWB-01 - Langenweißbach",
-          "result": "commons: 0 files for \"Downhole Directional GeoMetEr LWB Langenwei\""
-        }
-      ],
-      "kept": [
-        "infra-1: 300 MW Solar-Plus-Storage Procurement (fact card)",
-        "infra-2: 250 MW Power Plant in Texas (photo)"
-      ]
-    },
-    {
       "date": "2026-11-12",
       "search": "brave",
       "checked": 2,
@@ -4681,6 +4534,174 @@
         "infra-3: Edify Energy NSW Roadmap Tender 8 and 9 contracts (photo)",
         "infra-4: Gdansk FSRU Project (photo)",
         "main-deep: Arxen Gas-Fired Power Turbines (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 11,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "OOCL Containership Newbuild Order",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Generators – Sigalda Extension HEP Generating Unit",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Low- and medium-voltage cables, 1–36 kV",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Blyth 400kV Phase 1 Part 2",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Fast Cables Lahore Solar Expansion",
+          "result": "photo: stock photo (solar farm)"
+        },
+        {
+          "rank": 7,
+          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Generating sets – VTM logistics support for medical elements – purchase, stage 1",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 9,
+          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "Eastern Nigeria Gas Pipeline",
+          "result": "photo: news photo (African Energy, africa-energy.com)"
+        },
+        {
+          "rank": 11,
+          "project": "Congo Copper-Cobalt Refinery Studies",
+          "result": "photo: official photo (owner: Buenassa Resources, buenassa.com)"
+        },
+        {
+          "rank": 12,
+          "project": "Sarawak Offshore Gas Fields Cluster",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Goonumbla BESS",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Uganda Industrial Site High-Voltage Substation",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Copper World Mine",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Sokhna Port Expansion",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "District-heating plant – planning, construction and commissioning of wood-chip-fired heating plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Mine roof supports – spare parts for longwall supports, Polska Grupa Górnicza S.A. – lot 295-27-17",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Design, build, commission bio-waste fermentation plant, biomethane production, ul. Zabraniecka 4, Warsaw",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 21,
+          "project": "AMEA Nefertiti Battery Energy Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "DayOne Portugal Data Centre",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 23,
+          "project": "Delta Forge 1 AI Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 24,
+          "project": "Electricity power line construction and preparation of project documentation",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 26,
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Supply of storage units and MV/LV substations for MEE Lotnisko, MEE Ścieki, MEE Wojciechowo, MEE Pelplin",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "LJ6 quay construction, Länsiprojekti",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Fast Cables Lahore Solar Expansion (photo)",
+        "infra-2: Generating sets – VTM logistics support for medical elements – purchase, stage 1 (photo)",
+        "infra-3: Eastern Nigeria Gas Pipeline (photo)",
+        "infra-4: Congo Copper-Cobalt Refinery Studies (photo)"
       ]
     }
   ]

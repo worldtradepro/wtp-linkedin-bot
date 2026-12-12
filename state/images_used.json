@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-11",
-      "id": "infra-2",
-      "url": "https://www.topsoe.com/hubfs/HDF%20signing_web.jpeg",
-      "hash": "c0988333bdb233c289794c324797148f9b4e7691"
-    },
-    {
       "date": "2026-11-12",
       "id": "infra-1",
       "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/10/FDRE-Projects-Create-New-Revenue-Streams-Through-Surplus-Power-Sales.jpg",
@@ -575,6 +569,30 @@
       "id": "infra-4",
       "url": "https://hoeghevi.com/wp-content/uploads/2024/09/hoegh-maintenance-07.jpg",
       "hash": "a730256f002c9497650ee6bcc5cef6ee63568026"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1641959166358-6d08825fb88f",
+      "hash": "67b7ece0972aff288eef3a34590a249e0c372b78"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1592024731310-1d79b4d1351c",
+      "hash": "69593e7505de29f5b8420919e24987383d28fb85"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "infra-3",
+      "url": "https://www.africa-energy.com/storage/95055/AKK-pipeline-NNPC.jpeg",
+      "hash": "066d96e87817240b4d14fac2a0e33d74c0f3c0fc"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "infra-4",
+      "url": "https://static.wixstatic.com/media/34e69c_0358581eac124fe2aa1e9afdb645f789~mv2.jpeg/v1/fill/w_1206,h_939,al_c,q_85/34e69c_0358581eac124fe2aa1e9afdb645f789~mv2.jpeg",
+      "hash": "7882d7050cbf17c381dbc32b52268561f37953bb"
     }
   ]
 }
