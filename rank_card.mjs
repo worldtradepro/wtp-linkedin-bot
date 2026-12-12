@@ -75,7 +75,14 @@ ${photo ? `<div class="ph"><img src="${photo}"></div>` : ''}
 <script>
 // the headline never reaches the No.1 figure: it shrinks until there is clear space between them
 document.fonts.ready.then(() => { const h = document.querySelector('h1'), o = document.querySelector('.one'); let f = parseFloat(getComputedStyle(h).fontSize);
-  while (f > 40 && h.getBoundingClientRect().right > o.getBoundingClientRect().left - 30) { f -= 2; h.style.fontSize = f + 'px'; } document.body.dataset.fit = '1'; });
+  while (f > 40 && h.getBoundingClientRect().right > o.getBoundingClientRect().left - 30) { f -= 2; h.style.fontSize = f + 'px'; }
+  // 2026-12-12: a one-line row text that is too wide no longer fails the whole card (three runs lost the 12 Dec post): the line
+  // first shrinks to 78% of its size, and if it is still too wide it is cut at a word with "…" so the build check sees no cut text
+  document.querySelectorAll('.r .w,.r .c').forEach((e) => { const wide = () => e.scrollWidth > e.clientWidth + 1; if (!wide()) return;
+    const f0 = parseFloat(getComputedStyle(e).fontSize); let s = f0; while (wide() && s > f0 * 0.78) { s -= 1; e.style.fontSize = s + 'px'; }
+    if (!wide()) return; const t = [...e.childNodes].reverse().find((n) => n.nodeType === 3 && n.textContent.trim()); if (!t) return;
+    const words = t.textContent.trim().split(/\\s+/); while (wide() && words.length > 1) { words.pop(); t.textContent = words.join(' ').replace(/[\\s,;:·(–-]+$/, '') + '…'; } });
+  document.body.dataset.fit = '1'; });
 </script>
 </body></html>`;
 }
