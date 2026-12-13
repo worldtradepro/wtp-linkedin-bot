@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-12",
-      "id": "infra-1",
-      "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/10/FDRE-Projects-Create-New-Revenue-Streams-Through-Surplus-Power-Sales.jpg",
-      "hash": "55bd39e0510fdd535120919ee0cd1512083f310e"
-    },
-    {
-      "date": "2026-11-12",
-      "id": "infra-2",
-      "url": "https://etimg.etb2bimg.com/thumb/msid-135722778,imgsize-56341,width-1200,height=627,overlay-etinfra,resizemode-75/news/ports-shipping/ravi-mehrotra-led-foresight-group-launches-1-2-bn-fleet-expansion-with-vlac-order-at-hd-hyundai.jpg",
-      "hash": "c328d3ee1b4b6191df59f89b4d56dbebeea434cc"
-    },
-    {
       "date": "2026-11-13",
       "id": "infra-1",
       "url": "https://images.rigzone.com/images/news/articles/USA-DOE-Closes-480MM-Loan-to-Expand-American-Energy-Output-185069-1200x628.png",
@@ -593,6 +581,30 @@
       "id": "infra-4",
       "url": "https://static.wixstatic.com/media/34e69c_0358581eac124fe2aa1e9afdb645f789~mv2.jpeg/v1/fill/w_1206,h_939,al_c,q_85/34e69c_0358581eac124fe2aa1e9afdb645f789~mv2.jpeg",
       "hash": "7882d7050cbf17c381dbc32b52268561f37953bb"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "infra-1",
+      "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/12/Dubai-Selects-Winner-of-3.2-GW-Solar-9.6-GWh-Energy-Storage-Auction.jpg",
+      "hash": "f9a2cc247bcb0d18806d4f587d5d41f50071c65e"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1683632398898-81d7db605188",
+      "hash": "8792ea02c582985c40a71a7c9092e76891e14cac"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1750074905324-1bc842224ec5",
+      "hash": "cde9701a0fe898dbcb6f49d82a8437412313394d"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "infra-4",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Woodside-secures-court-win-for-NWS-LNG-project.jpg",
+      "hash": "070d91f092e82ab01e84603930d2d39d7e3be9c2"
     }
   ]
 }

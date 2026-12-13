@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-14:infra-3",
+ "account": "infra",
+ "dueAt": "2026-12-14T13:00:00.000Z",
+ "text": "🇭🇷 🏗️ Energean develops Irena gas field in Croatia (300,000 cu. m/d)\n\nProject snapshot\n📍 Croatia · Oil & Gas\n🏢 Owner: Energean\n⚡ Capacity: 300,000 cu. m/d\n🔧 Stage: Development, before tender\n🎯 Worth a look for: process EPC, pipeline contractors, compressor and valve suppliers\n\nSource: offshore-mag\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Zoshua Colah / Unsplash\n\n#Infrastructure #OilGas #Croatia",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-14/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-13T04:59:15.802Z",
+ "postId": null
+}
