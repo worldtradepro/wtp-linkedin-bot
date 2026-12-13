@@ -1,5 +1,12 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-13 06:24 UTC - write, model claude-haiku-5-5, rows 3
+{'full': 3, 'differ': 3}
+
+- Pakistan Refinery Modernisation Programme (14157) | server None / haiku full | differs: capacity [ | 320,000 bpd combined crude processing across five refineries]
+- Mrima Hill Rare Earth Project (14156) | server None / haiku full | differs: contractors [[] | ['ReElement Technologies', 'Bunker Hill Mining']]
+- NTPC Gujarat RTC Wind Project (14152) | server None / haiku full | differs: capacity [1,050 MW | 1,050 MW wind component of 500 MW RTC project]
+
 ## 2026-12-13 00:08 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
