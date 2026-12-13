@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-14",
+ "account": "main",
+ "dueAt": "2026-12-14T09:00:00.000Z",
+ "text": "$2.6bn. This week's biggest oil & gas deal on our project list.\n\nTop 3, week to 12 Dec:\n\n🥇 Iraq has started building the Nahr Bin Omar gas project in Basra. The $2.6bn project cost covers gas processing, pipelines, storage tanks and a marine export terminal at Umm Qasr.\n🥈 Petrobras gave Seagems a four-year contract worth about $427m (contract value) for the pipelay vessel Jade. Work in deep water off Brazil starts in January 2028.\n🥉 Egypt's San Misr (EMC) won a $70m, three-year contract from Eni to maintain five oil production and gas separation stations at Iraq's Zubair oilfield near Basra.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#oilandgas #energy #EPC",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@cf4971b94521eda1d8cb574722185f457d0b87ce/globe/2026-12-14/top3-oilgas-004.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-13T13:55:19.421Z",
+ "postId": null
+}

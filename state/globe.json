@@ -99,10 +99,26 @@
    ],
    "group": "mideast",
    "days": 7
+  },
+  "2026-12-14": {
+   "type": "rank",
+   "no": 4,
+   "file": "top3-oilgas-004.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@cf4971b94521eda1d8cb574722185f457d0b87ce/globe/2026-12-14/top3-oilgas-004.jpg",
+   "postId": "outbox:globe:2026-12-14",
+   "dueAt": "2026-12-14T09:00:00.000Z",
+   "picks": [
+    "Nahr Bin Omar Gas Project",
+    "Seagems Jade Petrobras contract",
+    "Zubair Oilfield Maintenance"
+   ],
+   "group": "oilgas",
+   "days": 7
   }
  },
- "rankNo": 3,
- "rankIndex": 3,
+ "rankNo": 4,
+ "rankIndex": 4,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -118,11 +134,17 @@
    "Nahr Bin Omar Gas Project",
    "Misfah and Duqm power plants",
    "Mazoon Copper Project"
+  ],
+  "oilgas": [
+   "Nahr Bin Omar Gas Project",
+   "Seagems Jade Petrobras contract",
+   "Zubair Oilfield Maintenance"
   ]
  },
  "rankTurns": {
   "power": 1,
   "ship": 1,
-  "mideast": 1
+  "mideast": 1,
+  "oilgas": 1
  }
 }
