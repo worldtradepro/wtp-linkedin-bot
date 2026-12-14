@@ -1,5 +1,10 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-14 06:24 UTC - write, model claude-haiku-5-5, rows 1
+{'full': 1, 'differ': 1}
+
+- Semirara Island Coal Mine Contract (24787) | server None / haiku full | differs: owner [Government of the Philippines | Philippine Government], contractors [['DMCI Mining'] | ['DMCI Mining (for Consunji Group)', 'San Miguel Global Power-led consortium', 'Eurodite, Desco, PT Petrosea consortium']]
+
 ## 2026-12-13 23:48 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
