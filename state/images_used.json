@@ -617,6 +617,24 @@
       "id": "infra-4",
       "url": "https://constructionreviewonline.com/wp-content/uploads/2026/12/ercot-substation.jpg",
       "hash": "098b7fd5059595c5f568ebe487e85549cc65e109"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1693774557231-e2be6c3594e8",
+      "hash": "73382df07cb2964ea39ac09230b1c678e96d22aa"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-2",
+      "url": "https://images.rigzone.com/images/news/articles/Europa-Oil-to-File-New-Permit-Application-for-Cloughton-Gas-Field-185290-1200x628.png",
+      "hash": "0ef669ec144911c890562a06b76fe6a799e05f48"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1754512213929-4e3a8c23296b",
+      "hash": "b0bd069b8d96c583ad5088d6e3baf722b6a15947"
     }
   ]
 }

@@ -4554,166 +4554,165 @@
       "deepKind": "",
       "mainLayout": "",
       "search": "brave",
-      "checked": 9,
-      "photos": 4,
+      "checked": 30,
+      "photos": 3,
       "deep": 0,
       "candidates": [
         {
           "rank": 1,
-          "project": "Pipe system installation – call-off for district heating, gas and water pipe works",
-          "result": "photo: stock photo (gas pipeline)"
+          "project": "Track construction works – call-off for track renovations",
+          "result": "picture is padded with blurred sides, cannot fill a card"
         },
         {
           "rank": 2,
-          "project": "Track construction works – call-off for track renovations",
-          "result": "not checked"
-        },
-        {
-          "rank": 3,
           "project": "Mrima Hill Rare Earth Project",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "project": "Circuit breakers – transmission network elements, DBR-1 2026Q3",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 5,
-          "project": "Pakistan Refinery Modernisation Programme",
-          "result": "photo: stock photo (oil refinery)"
+          "rank": 4,
+          "project": "Semirara Island Coal Mine Contract",
+          "result": "photo: stock photo (coal mine)"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "project": "Ferry boats – Construction and supply of electric IJ ferries (80 series)",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 7,
-          "project": "Quay construction work – renewal and expansion of dangerous goods berth in Elbehafen Brunsbüttel",
-          "result": "photo: stock photo (port cranes)"
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "project": "OOCL Containership Newbuild Order",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 9,
+          "rank": 7,
           "project": "Generators – Sigalda Extension HEP Generating Unit",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
+          "rank": 8,
+          "project": "DayOne Portugal Data Centre",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
           "rank": 10,
-          "project": "ERCOT Large-Load Interconnection Projects (18 projects removed)",
-          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 11,
-          "project": "DayOne Portugal Data Centre",
-          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+          "project": "Sarnia 100 MW Green Hydrogen Development",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 12,
-          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
-          "result": "not checked"
+          "project": "AMEA Nefertiti Battery Energy Storage",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 13,
-          "project": "DHT VLCC Newbuild Resale Acquisition",
-          "result": "no deep card: source page has too little text (259 chars)"
+          "project": "FW Supply & Deliver - OHL Conductor - Multi Site",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 14,
-          "project": "Sarnia 100 MW Green Hydrogen Development",
-          "result": "not checked"
+          "project": "Low- and medium-voltage cables, 1–36 kV",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 15,
-          "project": "AMEA Nefertiti Battery Energy Storage",
-          "result": "not checked"
+          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 16,
-          "project": "FW Supply & Deliver - OHL Conductor - Multi Site",
-          "result": "not checked"
+          "project": "Blyth 400kV Phase 1 Part 2",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 17,
-          "project": "Low- and medium-voltage cables, 1–36 kV",
-          "result": "not checked"
+          "project": "Electricity power line construction and preparation of project documentation",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 18,
-          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
-          "result": "not checked"
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 19,
-          "project": "Blyth 400kV Phase 1 Part 2",
-          "result": "not checked"
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 20,
-          "project": "Electricity power line construction and preparation of project documentation",
-          "result": "not checked"
+          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 21,
-          "project": "CMA CGM-Chartered Containership Newbuilds",
-          "result": "no deep card: source page has too little text (259 chars)"
+          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 22,
-          "project": "Emergency generators 2027 – Varavoimakoneet",
-          "result": "not checked"
+          "project": "LJ6 quay construction, Länsiprojekti",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 23,
-          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
-          "result": "not checked"
+          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 24,
-          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
-          "result": "not checked"
+          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 25,
-          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
-          "result": "not checked"
+          "project": "Cloughton Gas Field Development",
+          "result": "photo: news photo (rigzone, rigzone.com)"
         },
         {
           "rank": 26,
-          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
-          "result": "not checked"
+          "project": "Reșița Data Centre",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 27,
-          "project": "Cloughton Gas Field Development",
-          "result": "not checked"
+          "project": "MODEC and COSCO Shipping Heavy Industry MoU on future FPSO hull and topside work (MODUS MDH concept)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 28,
-          "project": "Reșița Data Centre",
-          "result": "not checked"
+          "project": "Borealis Market Leg",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 29,
-          "project": "MODEC and COSCO Shipping Heavy Industry MoU on future FPSO hull and topside work (MODUS MDH concept)",
-          "result": "not checked"
+          "project": "District-heating energy plant turnkey contract, Risløkka (Market Dialogue E02)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 30,
-          "project": "Borealis Market Leg",
-          "result": "not checked"
+          "project": "LCI 400 MW Gas and CCS Power Plant",
+          "result": "photo: stock photo (gas pipeline)"
         }
       ],
       "kept": [
-        "infra-1: Pipe system installation – call-off for district heating, gas and water pipe works (photo)",
-        "infra-2: Pakistan Refinery Modernisation Programme (photo)",
-        "infra-3: Quay construction work – renewal and expansion of dangerous goods berth in Elbehafen Brunsbüttel (photo)",
-        "infra-4: ERCOT Large-Load Interconnection Projects (18 projects removed) (photo)"
+        "infra-1: Semirara Island Coal Mine Contract (photo)",
+        "infra-2: Cloughton Gas Field Development (photo)",
+        "infra-3: LCI 400 MW Gas and CCS Power Plant (photo)"
       ]
     }
   ]
