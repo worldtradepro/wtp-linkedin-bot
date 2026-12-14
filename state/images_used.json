@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-13",
-      "id": "infra-1",
-      "url": "https://images.rigzone.com/images/news/articles/USA-DOE-Closes-480MM-Loan-to-Expand-American-Energy-Output-185069-1200x628.png",
-      "hash": "6eba6a6346a48b70c8c9d383f90bfca16ab78b7f"
-    },
-    {
-      "date": "2026-11-13",
-      "id": "infra-2",
-      "url": "https://eu-images.contentstack.com/v3/assets/blt864e32313783fe03/blt6e4374683284f2c2/6a99be3a8378c89eb604c820/On_completion_Botley_West_could_deliver_840MW_of_renewable_power_to_the_national_grid..jpg",
-      "hash": "96fdde667158ee4a2f3533e1c20648991bdb8561"
-    },
-    {
       "date": "2026-11-14",
       "id": "infra-1",
       "url": "https://lngprime.com/wp-content/uploads/2026/11/Chinese-yard-to-start-second-FLNG-conversion-job-for-Golar.jpeg",
@@ -605,6 +593,30 @@
       "id": "infra-4",
       "url": "https://lngprime.com/wp-content/uploads/2026/12/Woodside-secures-court-win-for-NWS-LNG-project.jpg",
       "hash": "070d91f092e82ab01e84603930d2d39d7e3be9c2"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1649829725145-d93731589a6e",
+      "hash": "2616605bfd89429f8a98a5f796393f8e9822b7ca"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1588011930968-eadac80e6a5a",
+      "hash": "2ae4cdb3e7c876faa78e6cb4c6aaae6259b9b915"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1683331817198-358e0a1be916",
+      "hash": "f4a4db573a0eca4145df2929e5c6dada07317f01"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "infra-4",
+      "url": "https://constructionreviewonline.com/wp-content/uploads/2026/12/ercot-substation.jpg",
+      "hash": "098b7fd5059595c5f568ebe487e85549cc65e109"
     }
   ]
 }

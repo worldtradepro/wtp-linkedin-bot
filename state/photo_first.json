@@ -1,168 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-13",
-      "search": "brave",
-      "checked": 5,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Project Elkhorn",
-          "result": "photo: news photo (rigzone, rigzone.com)"
-        },
-        {
-          "rank": 2,
-          "project": "DOF CSV Seven-Year Assignment",
-          "result": "news offshore-energy.biz: picture rejected (shape / text / not a photo)"
-        },
-        {
-          "rank": 3,
-          "project": "Fountain Lake Jetty - Main Works Contract",
-          "result": "commons: 12 files for \"Fountain Lake Jetty Main\""
-        },
-        {
-          "rank": 4,
-          "project": "Northern Morocco Wind IPP Phase 1",
-          "result": "news africa-energy.com: picture rejected (shape / text / not a photo)"
-        },
-        {
-          "rank": 5,
-          "project": "Botley West Solar Farm",
-          "result": "photo: news photo (Solar Power Portal, solarpowerportal.co.uk)"
-        },
-        {
-          "rank": 6,
-          "project": "Calibrant Energy Solar and Battery Storage Portfolio",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "Torus Foundry Modular AI Data Center",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "Hydraulic turbine pump/turbine modernization, Integrator SE",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "Railway signalling works: design, extraordinary maintenance and upgrades",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Kalyanpur Synchronous Condensers",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Construction work for oil and gas pipelines – AUS_Pipelinebau_SPO_Lot 2_Center",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Nigeria Off-Grid Solar Mini-Grids",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Marine construction works – Rosslare Europort, Berth 3 Upgrade",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Construction work for electricity power lines – TG CPI HTA BT & Underground Works Marseille",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Relocation of 132kV UKPN Cut Throat Lane Switching Station",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Tarragona Green Hydrogen Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Gothenburg LBG Liquefaction Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Rowan Digital Infrastructure Hyperscale Financing",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Zimbabwe Large-Scale Renewable IPP",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Mauritania Hybrid Renewable IPP",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "National Renewable Energy Program Round 8 Solar and Wind",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Höegh Ammonia-Capable Car Carrier Battery Storage",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Amur Small-Scale LNG Plant Phase 2",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Singapore LNG Floating Storage Licensing",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Viking CCS expansion well engineering and subsurface studies",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Stennis Space Center LNG Supply Agreement",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Lewis Hub (Western Isles Interconnector)",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "ONGC Offshore Jack-up Rig Contracts",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Nigeria Onshore Gas Pipeline",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Dangote Gode Ammonia and Urea Complex",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Project Elkhorn (photo)",
-        "infra-2: Botley West Solar Farm (photo)"
-      ]
-    },
-    {
       "date": "2026-11-14",
       "search": "brave",
       "checked": 11,
@@ -4708,6 +4546,174 @@
         "infra-2: Guddu Power Plant Rehabilitation (photo)",
         "infra-3: Irena Gas Field Development (photo)",
         "infra-4: North West Shelf LNG Extension (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 9,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Pipe system installation – call-off for district heating, gas and water pipe works",
+          "result": "photo: stock photo (gas pipeline)"
+        },
+        {
+          "rank": 2,
+          "project": "Track construction works – call-off for track renovations",
+          "result": "not checked"
+        },
+        {
+          "rank": 3,
+          "project": "Mrima Hill Rare Earth Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Circuit breakers – transmission network elements, DBR-1 2026Q3",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Pakistan Refinery Modernisation Programme",
+          "result": "photo: stock photo (oil refinery)"
+        },
+        {
+          "rank": 6,
+          "project": "Ferry boats – Construction and supply of electric IJ ferries (80 series)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Quay construction work – renewal and expansion of dangerous goods berth in Elbehafen Brunsbüttel",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 8,
+          "project": "OOCL Containership Newbuild Order",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "Generators – Sigalda Extension HEP Generating Unit",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "ERCOT Large-Load Interconnection Projects (18 projects removed)",
+          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
+        },
+        {
+          "rank": 11,
+          "project": "DayOne Portugal Data Centre",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 12,
+          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "DHT VLCC Newbuild Resale Acquisition",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 14,
+          "project": "Sarnia 100 MW Green Hydrogen Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "AMEA Nefertiti Battery Energy Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "FW Supply & Deliver - OHL Conductor - Multi Site",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Low- and medium-voltage cables, 1–36 kV",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Blyth 400kV Phase 1 Part 2",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Electricity power line construction and preparation of project documentation",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "CMA CGM-Chartered Containership Newbuilds",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 22,
+          "project": "Emergency generators 2027 – Varavoimakoneet",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Glăvănești substation turnkey (design, build, materials) – CARMEN grid modernisation, Lot 1, Vol. 3.2.2",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Chaleurs Estivales market DR Paris: earthworks and LV/MV power line accessories",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Cloughton Gas Field Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Reșița Data Centre",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "MODEC and COSCO Shipping Heavy Industry MoU on future FPSO hull and topside work (MODUS MDH concept)",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Borealis Market Leg",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Pipe system installation – call-off for district heating, gas and water pipe works (photo)",
+        "infra-2: Pakistan Refinery Modernisation Programme (photo)",
+        "infra-3: Quay construction work – renewal and expansion of dangerous goods berth in Elbehafen Brunsbüttel (photo)",
+        "infra-4: ERCOT Large-Load Interconnection Projects (18 projects removed) (photo)"
       ]
     }
   ]
