@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-15-makers",
+ "account": "main",
+ "dueAt": "2026-12-15T09:00:00.000Z",
+ "text": "What does Germany make most? On our supplier list: marine equipment, with 558 makers.\n\nThe five equipment groups with the most makers in Germany:\n\n🥇 Marine equipment: 558 makers\n🥈 Explosion-proof equipment: 475 makers\n🥉 Battery storage systems: 405 makers\n4. Hydrogen equipment: 273 makers\n5. Solar modules and inverters: 263 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from Germany?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@c46f9cb8089db7c52af8979c52771c5a6cb7272b/globe/2026-12-15-makers/who-makes-germany-006.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-14T00:47:30.760Z",
+ "postId": null
+}

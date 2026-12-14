@@ -1,6 +1,6 @@
 {
- "index": 5,
- "no": 5,
+ "index": 6,
+ "no": 6,
  "runs": {
   "2026-12-06": {
    "type": "makers",
@@ -62,7 +62,17 @@
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bdffecdd372de147eed573302a08b76d42f175f0/globe/2026-12-13-makers/who-makes-pumps-005.jpg",
    "postId": "outbox:globe:2026-12-13-makers",
    "dueAt": "2026-12-13T09:00:00.000Z"
+  },
+  "2026-12-15": {
+   "type": "makers",
+   "key": "Germany",
+   "no": 6,
+   "file": "who-makes-germany-006.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@c46f9cb8089db7c52af8979c52771c5a6cb7272b/globe/2026-12-15-makers/who-makes-germany-006.jpg",
+   "postId": "outbox:globe:2026-12-15-makers",
+   "dueAt": "2026-12-15T09:00:00.000Z"
   }
  },
- "supplierNo": 5
+ "supplierNo": 6
 }
