@@ -97,5 +97,12 @@
     "failed": 0,
     "at": "2026-12-08T10:59:28.020Z",
     "subject": "US$580m award: Žilina–Košice railway modernisation, Liptovský…"
+  },
+  "2026-12-15-weekly": {
+    "done": true,
+    "sent": 45,
+    "failed": 0,
+    "at": "2026-12-15T19:37:31.325Z",
+    "subject": "US$9.1bn award: Sigalda Extension HEP Generating Unit"
   }
 }

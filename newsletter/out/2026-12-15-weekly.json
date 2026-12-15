@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "edition": "weekly",
+  "skip": false,
+  "subject": "US$9.1bn award: Sigalda Extension HEP Generating Unit",
+  "preview": "212 new projects in 73 countries · 32 tenders · 119 awards · 169 trade-flow signals, 24 critical",
+  "counts": {
+    "epc": 212,
+    "tenders": 32,
+    "awards": 119,
+    "flow": 169,
+    "critical": 24,
+    "calls": 9,
+    "calendar": 0,
+    "notes": true,
+    "sectors": [
+      "energy:72",
+      "power:80",
+      "metals:14",
+      "agri:5",
+      "infra:8",
+      "shipping:33"
+    ]
+  }
+}
