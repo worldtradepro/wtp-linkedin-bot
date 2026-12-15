@@ -647,6 +647,30 @@
       "id": "infra-4",
       "url": "https://www.africa-energy.com/storage/95056/UETCL-Uganda.jpg",
       "hash": "d9d5192d64038fe1b75d888bea24ca5ed54f8d77"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-1",
+      "url": "https://images.marinelink.com/images/maritime/w800/credit-fleet-175607.jpg",
+      "hash": "9f2467c65fcee1edfff084f9fcbaef8518ae2acc"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-2",
+      "url": "https://www.powermag.com/wp-content/uploads/2026/12/finish-terrae-enel-green-power-chile.jpg",
+      "hash": "cdd7349917c80f3f12f775eb04aea1dbf51df015"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-3",
+      "url": "https://www.northernminer.com/wp-content/uploads/2024/02/koniambo-nickel.png",
+      "hash": "6a8edcfd4b1543aea8b0552253db2574f43f0313"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-4",
+      "url": "https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/solar-battery-render-Yanara.jpg",
+      "hash": "ae2cd5005a133914d3d75fc9ea8a1cb585f763ff"
     }
   ]
 }

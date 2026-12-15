@@ -4559,166 +4559,166 @@
       "deepKind": "",
       "mainLayout": "",
       "search": "brave",
-      "checked": 25,
+      "checked": 5,
       "photos": 4,
       "deep": 0,
       "candidates": [
         {
           "rank": 1,
-          "project": "Track construction works – call-off for track renovations",
-          "result": "photo: stock photo (freight train)"
+          "project": "Grimaldi 9,800 ceu car carrier newbuild series",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 2,
-          "project": "Mrima Hill Rare Earth Project",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "project": "Fleet Nuclear Shipyard-Built Floating Nuclear Plant Demo",
+          "result": "photo: news photo (MarineLink, marinelink.com)"
         },
         {
           "rank": 3,
-          "project": "Circuit breakers – transmission network elements, DBR-1 2026Q3",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 4,
-          "project": "Ferry boats – Construction and supply of electric IJ ferries (80 series)",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 5,
-          "project": "OOCL Containership Newbuild Order",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 6,
-          "project": "Generators – Sigalda Extension HEP Generating Unit",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 7,
-          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
-          "result": "picture is padded with blurred sides, cannot fill a card"
-        },
-        {
-          "rank": 8,
-          "project": "Sarnia 100 MW Green Hydrogen Development",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 9,
-          "project": "AMEA Nefertiti Battery Energy Storage",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 10,
-          "project": "FW Supply & Deliver - OHL Conductor - Multi Site",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 11,
-          "project": "Low- and medium-voltage cables, 1–36 kV",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 12,
-          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 13,
-          "project": "Blyth 400kV Phase 1 Part 2",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 14,
-          "project": "Electricity power line construction and preparation of project documentation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 15,
-          "project": "Construction work for electricity power lines – Enedis, weather-related faults, DR Bretagne",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 16,
-          "project": "Dredgers – SVD G-N, Gabčíkovo and Čunovo stations – supply of suction dredgers with accessories",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 17,
-          "project": "LJ6 quay construction, Länsiprojekti",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 18,
-          "project": "Reșița Data Centre",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 19,
-          "project": "MODEC and COSCO Shipping Heavy Industry MoU on future FPSO hull and topside work (MODUS MDH concept)",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 20,
-          "project": "Turtle Creek Gas Generation Plant",
+          "project": "Enel Chile Battery Storage Buildout",
           "result": "photo: news photo (POWER Magazine, powermag.com)"
         },
         {
-          "rank": 21,
-          "project": "Harmony Winds Rotor Sail Installation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "rank": 4,
+          "project": "Koniambo Nickel Operation",
+          "result": "photo: news photo (The Northern Miner, northernminer.com)"
         },
         {
-          "rank": 22,
-          "project": "Planned Preventative Maintenance, LOLER & PUWER Inspections for the Moved About Plant and Inspection of Ladders and Gantry’s",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
+          "rank": 5,
+          "project": "Capacity Investment Scheme Tender 9",
+          "result": "photo: news photo (pv magazine Australia, pv-magazine-australia.com)"
         },
         {
-          "rank": 23,
-          "project": "Sarawak Offshore Gas Fields Cluster",
-          "result": "photo: news photo (rigzone, rigzone.com)"
-        },
-        {
-          "rank": 24,
-          "project": "Goonumbla BESS",
-          "result": "picture is padded with blurred sides, cannot fill a card"
-        },
-        {
-          "rank": 25,
-          "project": "Uganda Industrial Site High-Voltage Substation",
-          "result": "photo: news photo (African Energy, africa-energy.com)"
-        },
-        {
-          "rank": 26,
-          "project": "Copper World Mine",
+          "rank": 6,
+          "project": "Raygorodok Gold Processing Plant",
           "result": "not checked"
         },
         {
+          "rank": 7,
+          "project": "European Energy Danish Solar Portfolio",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 8,
+          "project": "Kinsol 300 MW Solar Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "SBM Offshore FPSO topsides package",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 10,
+          "project": "Supply of oil-filled MV/LV distribution transformers for Elektrorazpredelenie Sever AD",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Gas mains maintenance: ordinary and extraordinary works on methane and LPG networks, emergency support",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Circuit breakers – transmission network elements, DBR-1 2026Q3",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "MODEC–COSCO FPSO collaboration",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Sutton Hyperscale Data Center Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 15,
+          "project": "Baker Hughes Subsea & Flexibles (SSPS) Acquisition",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Kalgoorlie Vanadium Flow Battery",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Ras Laffan LNG Supply to Petronet",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "LNG Dual-Fuel VLCC Newbuilds (AET charters)",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Lampung FSRU LNG Import Terminal Tug Charter",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "European offshore wind site characterisation survey",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Island Offshore Class Renewal (three vessels)",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Fiddlers Creek Underground Gold Mine",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "District-heating plant construction work: Energiepark Altstadt, turnkey design and construction",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Teesport Container Terminal 2 Fender Replacement",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Ferry boats – Construction and supply of electric IJ ferries (80 series)",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "OOCL Containership Newbuild Order",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
           "rank": 27,
-          "project": "Sokhna Port Expansion",
+          "project": "Generators – Sigalda Extension HEP Generating Unit",
           "result": "not checked"
         },
         {
           "rank": 28,
-          "project": "District-heating plant – planning, construction and commissioning of wood-chip-fired heating plant",
+          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
           "result": "not checked"
         },
         {
           "rank": 29,
-          "project": "Mine roof supports – spare parts for longwall supports, Polska Grupa Górnicza S.A. – lot 295-27-17",
+          "project": "Sarnia 100 MW Green Hydrogen Development",
           "result": "not checked"
         },
         {
           "rank": 30,
-          "project": "Design, build, commission bio-waste fermentation plant, biomethane production, ul. Zabraniecka 4, Warsaw",
+          "project": "AMEA Nefertiti Battery Energy Storage",
           "result": "not checked"
         }
       ],
       "kept": [
-        "infra-1: Track construction works – call-off for track renovations (photo)",
-        "infra-2: Turtle Creek Gas Generation Plant (photo)",
-        "infra-3: Sarawak Offshore Gas Fields Cluster (photo)",
-        "infra-4: Uganda Industrial Site High-Voltage Substation (photo)"
+        "infra-1: Fleet Nuclear Shipyard-Built Floating Nuclear Plant Demo (photo)",
+        "infra-2: Enel Chile Battery Storage Buildout (photo)",
+        "infra-3: Koniambo Nickel Operation (photo)",
+        "infra-4: Capacity Investment Scheme Tender 9 (photo)"
       ]
     }
   ]
