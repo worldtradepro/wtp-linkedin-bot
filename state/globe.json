@@ -115,10 +115,26 @@
    ],
    "group": "oilgas",
    "days": 7
+  },
+  "2026-12-16": {
+   "type": "rank",
+   "no": 5,
+   "file": "top3-datacenter-005.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@00f9e4e37762730198a877d67b598cf2c7183e70/globe/2026-12-16/top3-datacenter-005.jpg",
+   "postId": "outbox:globe:2026-12-16",
+   "dueAt": "2026-12-16T09:00:00.000Z",
+   "picks": [
+    "Delta Forge 1 AI Campus",
+    "Core Scientific AI Data Centers",
+    "StarMason HCMC Data Centre"
+   ],
+   "group": "datacenter",
+   "days": 14
   }
  },
- "rankNo": 4,
- "rankIndex": 4,
+ "rankNo": 5,
+ "rankIndex": 5,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -139,12 +155,18 @@
    "Nahr Bin Omar Gas Project",
    "Seagems Jade Petrobras contract",
    "Zubair Oilfield Maintenance"
+  ],
+  "datacenter": [
+   "Delta Forge 1 AI Campus",
+   "Core Scientific AI Data Centers",
+   "StarMason HCMC Data Centre"
   ]
  },
  "rankTurns": {
   "power": 1,
   "ship": 1,
   "mideast": 1,
-  "oilgas": 1
+  "oilgas": 1,
+  "datacenter": 1
  }
 }

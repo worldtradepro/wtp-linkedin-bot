@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-16",
+ "account": "main",
+ "dueAt": "2026-12-16T09:00:00.000Z",
+ "text": "$1.49bn. Last 2 weeks' biggest data centre deal on our project list.\n\nTop 3, 2 weeks to 14 Dec:\n\n🥇 Applied Digital's unit priced $1.49bn of 8.5% senior secured notes due 2031 to fund a 150 MW AI data center at Delta Forge 1 in Boyce, Louisiana.\n🥈 Core Scientific closed a $1.125bn bridge loan (the full financing commitment) for AI data centres. It drew $925m on 23 Nov, and the loan is due in 364 days.\n🥉 Work has started on a $480m data centre in Ho Chi Minh City, the initial investment by StarMason, a Sembcorp and BB Holding venture. It has 60 MW of IT load, expandable to 90 MW.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#datacenters #infrastructure #construction",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@00f9e4e37762730198a877d67b598cf2c7183e70/globe/2026-12-16/top3-datacenter-005.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-15T02:46:11.022Z",
+ "postId": null
+}
