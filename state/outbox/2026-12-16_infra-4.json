@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-16:infra-4",
+ "account": "infra",
+ "dueAt": "2026-12-16T16:00:00.000Z",
+ "text": "🇺🇬 🏗️ High-voltage substation for Uganda industrial site\n\nA high-voltage substation in Uganda, built to supply a new industrial location, has begun commercial operation, per a news item dated 10 December 2026.\n\nProject snapshot\n📍 Uganda · Power & Transmission\n🔧 Stage: Awarded\n📊 Scale: Unknown\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: Africa Energy Intelligence\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: African Energy\n\n#Infrastructure #PowerTransmission #Uganda",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-16/infra-4.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-15T04:09:19.579Z",
+ "postId": null
+}

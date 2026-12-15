@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-14",
-      "id": "infra-1",
-      "url": "https://lngprime.com/wp-content/uploads/2026/11/Chinese-yard-to-start-second-FLNG-conversion-job-for-Golar.jpeg",
-      "hash": "6c76444efffefc436351a3c93c54762ba2130347"
-    },
-    {
-      "date": "2026-11-14",
-      "id": "infra-2",
-      "url": "https://media.datacenterdynamics.com/media/images/SDC-Austin_sabey_texas.2e16d0ba.fill-1200x630.jpg",
-      "hash": "6a3d0cb7e4dd0c6a56180d6971fd0190a6034c54"
-    },
-    {
       "date": "2026-11-15",
       "id": "infra-1",
       "url": "https://media.datacenterdynamics.com/media/images/airtrunk_vizag.2e16d0ba.fill-1200x630.png",
@@ -635,6 +623,30 @@
       "id": "infra-3",
       "url": "https://images.unsplash.com/photo-1754512213929-4e3a8c23296b",
       "hash": "b0bd069b8d96c583ad5088d6e3baf722b6a15947"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1568514328861-5465017e40fc",
+      "hash": "a93df18b5e1fe4a9d32f842d53e958b332dd53c9"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-2",
+      "url": "https://www.powermag.com/wp-content/uploads/2026/12/rendering-of-turtle-creek-gas-plant-indiana.png",
+      "hash": "87acf5a235a782348d750613fcbe08b4785a4011"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-3",
+      "url": "https://images.rigzone.com/images/news/articles/Shell-Approves-Development-of-Malaysian-Gas-Fields-185281-1200x628.png",
+      "hash": "d0afdcdbe2bd9bda12047605a88fc3d786ae560a"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "infra-4",
+      "url": "https://www.africa-energy.com/storage/95056/UETCL-Uganda.jpg",
+      "hash": "d9d5192d64038fe1b75d888bea24ca5ed54f8d77"
     }
   ]
 }

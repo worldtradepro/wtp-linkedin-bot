@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-16:infra-2",
+ "account": "infra",
+ "dueAt": "2026-12-16T10:00:00.000Z",
+ "text": "🇺🇸 🏗️ Hallador Energy's 460 MW Turtle Creek gas generation plant in United States\n\nHallador Energy reached a final investment decision on the 460 MW Turtle Creek gas plant beside its Merom coal station in Indiana.\n\nProject snapshot\n📍 United States · Power & Transmission\n🏢 Owner: Hallador Energy\n⚡ Capacity: 460 MW\n💰 Value: USD 800 million\n🛠️ Contractors: Siemens\n🔧 Stage: Awarded\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: POWER Magazine\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: POWER Magazine\n\n#Coal #Infrastructure #PowerTransmission #UnitedStates",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-16/infra-2.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-15T04:09:19.277Z",
+ "postId": null
+}

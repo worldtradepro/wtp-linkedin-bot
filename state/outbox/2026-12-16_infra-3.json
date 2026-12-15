@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-16:infra-3",
+ "account": "infra",
+ "dueAt": "2026-12-16T13:00:00.000Z",
+ "text": "🇲🇾 🏗️ Sarawak Shell Bhd: Sarawak Offshore Gas Fields Cluster in Malaysia\n\nShell and partners have approved development of four offshore gas fields off Bintulu, Sarawak, namely TePu and TuNai.\n\nProject snapshot\n📍 Malaysia · Oil & Gas\n🏢 Owner: Sarawak Shell Bhd\n⚡ Capacity: up to about 320 million cubic feet of gas per day\n🔧 Stage: Awarded\n🎯 Worth a look for: process EPC, pipeline contractors, compressor and valve suppliers\n\nSource: Rigzone\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: rigzone\n\n#LNG #Infrastructure #OilGas #Malaysia",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-16/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-15T04:09:19.432Z",
+ "postId": null
+}
