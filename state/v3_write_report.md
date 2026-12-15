@@ -1,5 +1,33 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-15 12:41 UTC - write, model claude-haiku-5-5, rows 33
+{'page unreadable': 9, 'full': 22, 'differ': 24, 'project_only': 1, 'limited': 1}
+
+- Eloise Copper Mine Processing Plant Expansion (25098) | server None / haiku full | differs: capacity [ | 1.1 million tonnes per annum], contractors [[] | ['GR Engineering Services']]
+- Fiddlers Creek Underground Gold Mine (25097) | server None / haiku full | differs: 
+- Sutton Hyperscale Data Center Campus (25083) | server None / haiku full | differs: owner [Robert Kraft | The Kraft Group; Unified Global Packaging Group (UGPG)], value [USD 16 billion | USD 16.75 billion]
+- Island Offshore Class Renewal (three vessels) (25076) | server None / haiku project_only | differs: 
+- European offshore wind site characterisation survey (25074) | server None / haiku full | differs: 
+- Grimaldi 9,800 ceu car carrier newbuild series (25073) | server None / haiku full | differs: capacity [9,800 ceu | 9,800 ceu car carriers, five vessels]
+- SBM Offshore FPSO topsides package (25071) | server None / haiku full | differs: owner [SBM Offshore | ]
+- Koniambo Nickel Operation (25070) | server None / haiku full | differs: owner [Koniambo Nickel (KNS) | Société Minière du Sud Pacifique (SMSP)], capacity [ | 1.2 Mt per year of nickel ore (planned)], financiers [[] | ['Glencore']]
+- Kinsol 300 MW Solar Project (25069) | server None / haiku full | differs: owner [Kinsol Power Zambia Limited | Kinjal Energy LLP], capacity [300 MW | 300 MW AC solar (first phase 150 MW)]
+- Raygorodok Gold Processing Plant (25068) | server None / haiku full | differs: owner [Zijin | RG Gold (part of Zijin Mining Group)], capacity [10 Mt | 10 Mt per year new plant; 16 Mt total mine capacity]
+- 200-Turbine Offshore Wind Farm Application (25067) | server None / haiku limited | differs: capacity [200 turbines | ], value [13 billion | ], event_type [Permit/Approval | ]
+- European Energy Danish Solar Portfolio (25066) | server None / haiku full | differs: owner [European Energy | European Energy; Sampension (50% each) in Holsted Solar Park P/S], capacity [ | 323 MW solar (175 MW Holsted, 148 MW Glejbjerg); 87 MW/351 MWh battery planned]
+- MODEC–COSCO FPSO collaboration (25061) | server None / haiku full | differs: contractors [['MODEC', 'COSCO Shipping Heavy Industry'] | []]
+- Lampung FSRU LNG Import Terminal Tug Charter (25059) | server None / haiku full | differs: 
+- LNG Dual-Fuel VLCC Newbuilds (AET charters) (25057) | server None / haiku full | differs: owner [AET | AET (unit of MISC)], capacity [ | 2 newbuild LNG dual-fuel VLCCs], event_type [Offtake/Supply agreement | Award]
+- Ras Laffan LNG Supply to Petronet (25056) | server None / haiku full | differs: 
+- Enel Chile Battery Storage Buildout (25055) | server None / haiku full | differs: capacity [more than 1 GW | 400 MW / 1,640 MWh battery storage], financiers [['European Investment Bank (EIB Global)'] | ['EIB Global (European Investment Bank)']]
+- Palmer Wind Farm (25031) | server None / haiku full | differs: capacity [ | 288 MW, 40 turbines], event_type [Construction start | Offtake/Supply agreement], contractors [['InfraBuild Reinforcing (IBR)'] | ['InfraBuild Reinforcing', 'BMD']]
+- Capacity Investment Scheme Tender 9 (25030) | server None / haiku full | differs: owner [Australian federal government | ]
+- Kalgoorlie Vanadium Flow Battery (25029) | server None / haiku full | differs: capacity [10 hour | 50 MW / 10 hours], value [ | AUD 150 million], contractors [[] | ['Australian Vanadium Ltd (VSUN)', 'CIMIC']]
+- Fleet Nuclear Shipyard-Built Floating Nuclear Plant Demo (25021) | server None / haiku full | differs: 
+- Baker Hughes Subsea & Flexibles (SSPS) Acquisition (25020) | server None / haiku full | differs: owner [Expro | Baker Hughes]
+- Berwick Bank B Offshore Wind Farm (25013) | server None / haiku full | differs: capacity [1.4GW | 1.4 GW], event_type [Other | Equipment/vessel order]
+- Repsol 150 MW Hydrogen Project (25010) | server None / haiku full | differs: owner [Repsol S.A., with Enagás Renovable S.A. | Repsol S.A., Enagás Renovable S.A.], capacity [150 megawatts | 150 MW], event_type [Award | Equipment/vessel order]
+
 ## 2026-12-15 05:07 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
