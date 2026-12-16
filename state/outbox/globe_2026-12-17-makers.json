@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-17-makers",
+ "account": "main",
+ "dueAt": "2026-12-17T09:00:00.000Z",
+ "text": "What does Turkey make most? On our supplier list: pumps and compressors, with 818 makers.\n\nThe five equipment groups with the most makers in Turkey:\n\n🥇 Pumps and compressors: 818 makers\n🥈 Pipe fittings: 342 makers\n🥉 Industrial valves: 310 makers\n4. Cranes and conveyors: 310 makers\n5. Battery storage systems: 245 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from Turkey?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@93dd478c83fa6cfcd5871a6571b782a3d2d98cd1/globe/2026-12-17-makers/who-makes-turkey-007.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-16T01:06:14.206Z",
+ "postId": null
+}
