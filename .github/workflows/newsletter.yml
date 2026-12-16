@@ -65,6 +65,14 @@ jobs:
         if: ${{ github.event_name == 'schedule' }}
         run: |
           if node -e "process.exit(require('./config.json').newsletter.weekly.paused ? 0 : 1)"; then echo "::warning::World Trade Pro Weekly is paused in config.json (newsletter.weekly.paused) - nothing built or sent"; echo "PAUSED=1" >> "$GITHUB_ENV"; fi
+      - name: Already sent this week? (a late scheduled run on Wednesday must not send a second issue)
+        # ses_send.mjs only knows "<today>-weekly": a Tuesday trigger GitHub starts after midnight looked unsent
+        # (2026-12-16 00:21 UTC). Read the newest sent-record from main, not the commit this run was queued on.
+        if: ${{ github.event_name == 'schedule' && env.PAUSED != '1' }}
+        run: |
+          git fetch -q origin main
+          git show origin/main:state/newsletter.json > /tmp/sent.json 2>/dev/null || echo '{}' > /tmp/sent.json
+          if node newsletter_week_guard.mjs /tmp/sent.json; then echo "PAUSED=1" >> "$GITHUB_ENV"; fi
       - name: Check secrets
         if: env.PAUSED != '1'
         run: |
