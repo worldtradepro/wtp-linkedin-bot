@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-15",
-      "id": "infra-1",
-      "url": "https://media.datacenterdynamics.com/media/images/airtrunk_vizag.2e16d0ba.fill-1200x630.png",
-      "hash": "ad6d64128482cd62d34e38e0a7fca1314bb68838"
-    },
-    {
-      "date": "2026-11-15",
-      "id": "infra-2",
-      "url": "https://constructionreviewonline.com/wp-content/uploads/2026/11/images-2026-11-13T210754.564.jpeg",
-      "hash": "449a43e936a747ee06955e4b2e0474c4d907a329"
-    },
-    {
       "date": "2026-11-16",
       "id": "infra-1",
       "url": "https://www.africa-energy.com/storage/93371/Ilikwa-solar.jpg",
@@ -671,6 +659,30 @@
       "id": "infra-4",
       "url": "https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/solar-battery-render-Yanara.jpg",
       "hash": "ae2cd5005a133914d3d75fc9ea8a1cb585f763ff"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "infra-1",
+      "url": "https://www.sbmoffshore.com/wp-content/uploads/2024/09/SBMO_WEB_SQ_LR_EDITED_Prosperity-FPSO-Sailaway_LR_SBM-Offshore-1017_HR_EDITED_Photo-SBM-Offshore.jpg",
+      "hash": "ec4ac6ae49960a9a16855f7707c87ee22808d9cf"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1709489662983-3674d790b224",
+      "hash": "7978d203413e40f430670d037c41fbe42d4ae7f7"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "infra-3",
+      "url": "https://europeanenergy.com/wp-content/uploads/2024/09/europeanenergy-italysolar-123.jpg",
+      "hash": "4c953fd886e224cedb2b270f834df355e559c42e"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "infra-4",
+      "url": "https://africanminingmarket.com/wp-content/uploads/2026/12/kinsol_soleo_zambia_solar_project202612.jpg",
+      "hash": "c8eabb3304ea021f8db3aa16425c96c534119c01"
     }
   ]
 }

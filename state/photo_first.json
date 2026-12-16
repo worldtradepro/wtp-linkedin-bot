@@ -1,133 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-15",
-      "search": "brave",
-      "checked": 8,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Vinmetal steelmaking package EPC, Vietnam",
-          "result": "commons: 1 files for \"Vinmetal\""
-        },
-        {
-          "rank": 2,
-          "project": "AirTrunk Andhra Pradesh Data Centers",
-          "result": "photo: news photo (datacenterdynamics, datacenterdynamics.com)"
-        },
-        {
-          "rank": 3,
-          "project": "Sanmenxia Shanzhou South Slope bauxite mine mining works (phase 1)",
-          "result": "commons: 0 files for \"Shanzhou Slope mine\""
-        },
-        {
-          "rank": 4,
-          "project": "Lynn and Inner Dowsing Offshore Wind O&M",
-          "result": "news splash247.com: picture rejected (shape / text / not a photo)"
-        },
-        {
-          "rank": 5,
-          "project": "AQUA MONTIS – Torrent regulation in mountain basins, Larissa, Lamia, Trikala, Mouzakiou, Agia forest areas",
-          "result": "commons: 0 files for \"AQUA MONTIS Torrent Larissa Lamia Trikala Mouzakiou Agia\""
-        },
-        {
-          "rank": 6,
-          "project": "Oil drilling equipment – Uzlazne cijevi (tubing), zaštitne cijevi (casing) i čelične cijevi/Tubing, Casing and Steel Pipes",
-          "result": "commons: 0 files for \"Uzlazne tubing casing Tubing Casing Steel Pipes\""
-        },
-        {
-          "rank": 7,
-          "project": "Electricity power lines – Works and maintenance of HTB overhead lines 2028–2035, DR Corse",
-          "result": "commons: 0 files for \"Electricity HTB Corse\""
-        },
-        {
-          "rank": 8,
-          "project": "Patmos Fairfield Technology Campus",
-          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
-        },
-        {
-          "rank": 9,
-          "project": "Generators – MotorGenerator – SE Integrator",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Steeple Solar Farm",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Shokeir Wind Farm (Gulf of Suez Wind Farm 3)",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Southern Mozambique FSRU-Based LNG Terminal Study",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Southeastern Senegal Solar-Storage IPP",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Jindal Mmamabula Energy Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Shipping Corporation of India Fleet Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Hornsea 3 Inter-Array Cable Installation",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Longtail Development, Stabroek Block",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Pakistan LNG Spot Cargo Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Giga-scale ACC Battery Cell Manufacturing Tender (India)",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Procure of solar panels for the NSC and regional departments",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Plant Design, Supply, Installation, Test and Commissioning for Distribution Network Upgrading, Strengthening and Rehabilitating to improve the reliability of supply Lot 7 (Bambasi ...) and Lot 8 (chiro...)",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Design and Build of a Railway and Related Infrastructure Connecting to the Anaklia Deep-Sea Port",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Lease of two longwall shearers with warranty and service, Polska Grupa Górnicza S.A., KWK ROW Chwałowice",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: AirTrunk Andhra Pradesh Data Centers (photo)",
-        "infra-2: Patmos Fairfield Technology Campus (photo)"
-      ]
-    },
-    {
       "date": "2026-11-16",
       "search": "brave",
       "checked": 4,
@@ -4719,6 +4592,174 @@
         "infra-2: Enel Chile Battery Storage Buildout (photo)",
         "infra-3: Koniambo Nickel Operation (photo)",
         "infra-4: Capacity Investment Scheme Tender 9 (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 5,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Grimaldi 9,800 ceu car carrier newbuild series",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "SBM Offshore FPSO topsides package",
+          "result": "photo: official photo (owner: SBM Offshore, sbmoffshore.com)"
+        },
+        {
+          "rank": 3,
+          "project": "Raygorodok Gold Processing Plant",
+          "result": "photo: stock photo (open pit mine)"
+        },
+        {
+          "rank": 4,
+          "project": "European Energy Danish Solar Portfolio",
+          "result": "photo: official photo (owner: European Energy, europeanenergy.com)"
+        },
+        {
+          "rank": 5,
+          "project": "Kinsol 300 MW Solar Project",
+          "result": "photo: news photo (African Mining Market, africanminingmarket.com)"
+        },
+        {
+          "rank": 6,
+          "project": "Supply of oil-filled MV/LV distribution transformers for Elektrorazpredelenie Sever AD",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "Gas mains maintenance: ordinary and extraordinary works on methane and LPG networks, emergency support",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Circuit breakers – transmission network elements, DBR-1 2026Q3",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "MODEC–COSCO FPSO collaboration",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Sutton Hyperscale Data Center Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 11,
+          "project": "Baker Hughes Subsea & Flexibles (SSPS) Acquisition",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Kalgoorlie Vanadium Flow Battery",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Ras Laffan LNG Supply to Petronet",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "LNG Dual-Fuel VLCC Newbuilds (AET charters)",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Lampung FSRU LNG Import Terminal Tug Charter",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "European offshore wind site characterisation survey",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Island Offshore Class Renewal (three vessels)",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Fiddlers Creek Underground Gold Mine",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "District-heating plant construction work: Energiepark Altstadt, turnkey design and construction",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Teesport Container Terminal 2 Fender Replacement",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Ferry boats – Construction and supply of electric IJ ferries (80 series)",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "OOCL Containership Newbuild Order",
+          "result": "no deep card: source page has too little text (259 chars)"
+        },
+        {
+          "rank": 23,
+          "project": "Generators – Sigalda Extension HEP Generating Unit",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "TenneT Offshore Converter Platform Hook-up and Commissioning",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Sarnia 100 MW Green Hydrogen Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "FW Supply & Deliver - OHL Conductor - Multi Site",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Low- and medium-voltage cables, 1–36 kV",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Power line electrification, reinforcement, undergrounding, electronic communications civil works and studies",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Blyth 400kV Phase 1 Part 2",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Mrima Hill Rare Earth Project",
+          "result": "no deep card: source page has too little text (21 chars)"
+        }
+      ],
+      "kept": [
+        "infra-1: SBM Offshore FPSO topsides package (photo)",
+        "infra-2: Raygorodok Gold Processing Plant (photo)",
+        "infra-3: European Energy Danish Solar Portfolio (photo)",
+        "infra-4: Kinsol 300 MW Solar Project (photo)"
       ]
     }
   ]
