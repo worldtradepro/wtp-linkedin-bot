@@ -1,5 +1,40 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-16 07:47 UTC - write, model claude-haiku-5-5, rows 35
+{'page unreadable': 4, 'full': 29, 'differ': 31, 'limited': 2}
+
+- Sangjani 5 MW Solar Plant (25344) | server None / haiku full | differs: 
+- Qatar LNG Supply Agreement Revision (25343) | server None / haiku full | differs: capacity [ | 60 LNG cargoes per year]
+- Ashram Rare Earths Offtake (25342) | server None / haiku full | differs: capacity [3,000tpa | up to 3,000 tpa of mixed rare earth carbonate]
+- Rhyolite Ridge Lithium-Boron Project (25341) | server None / haiku full | differs: value [USD 996 million | ], financiers [['U.S. Department of Energy'] | []]
+- New Amalga Gold Project (25340) | server None / haiku full | differs: 
+- Scott Base Wind Turbine Installation (25339) | server None / haiku full | differs: capacity [ | 3 x 1 MW], contractors [[] | ['EWT Systems', 'Business in Wind']]
+- Jinko ESS Australia Battery Storage Agreements (25337) | server None / haiku full | differs: owner [ | Jinko ESS], capacity [about 1 GWh | about 1 GWh utility-scale BESS; data centre load above 500 MW], event_type [Offtake/Supply agreement | Other]
+- Solar-Battery Hybrid Project, Stage 1 (25336) | server None / haiku full | differs: owner [ | Yanara], capacity [ | 333 MW solar with 316 MW / 4.5-hour BESS], value [ | AUD 1.1 billion]
+- Contested $2.5B Wind Farm (IPC Assessment) (25335) | server None / haiku full | differs: owner [ | Landfear]
+- Unnamed State Wind Farm (30 Vestas Turbines Added) (25334) | server None / haiku full | differs: owner [ | Bright Energy Investments (joint venture of Potentia Energy and Synergy)], capacity [ | 283 MW (81 turbines)], value [ | 400 million], financiers [[] | ['WA state government']]
+- Saimaa Solar 150 MW Project, Rajasthan (25329) | server None / haiku limited | differs: owner [Saimaa Solar | ], capacity [150 MW | ], event_type [Permit/Approval | ]
+- Sukohan Solar Project (25328) | server None / haiku full | differs: 
+- Uttar Pradesh Rooftop Solar Vendor Empanelment (25327) | server None / haiku full | differs: 
+- Koeberg Unit 2 Return to Service (25323) | server None / haiku full | differs: 
+- MSC Cruises World Class Newbuild Ballast Treatment (25319) | server None / haiku full | differs: capacity [ | 216,600gt per vessel, up to 6,764 passengers]
+- Target Marine Kamsarmax Bulker Newbuilds (25318) | server None / haiku full | differs: capacity [ | 2 firm kamsarmax bulkers, options for 4]
+- Centrofin LR1 Tanker Newbuild Order (25317) | server None / haiku full | differs: capacity [ | six 74,000 dwt LR1 tankers], value [USD 320-350 million | USD 320 million], contractors [['Titan Wind Energy'] | ['Titan Wind Energy', 'Nantong Changfeng New Energy Equipment Technology']]
+- Viking Wind Power Vessel Charter to Aker BP (25316) | server None / haiku full | differs: contractors [['Eidesvik Offshore'] | ['Aker BP']]
+- Eidesvik and Aker BP Vessel Charters (25314) | server None / haiku full | differs: event_type [Offtake/Supply agreement | Award]
+- Belships ultramax bulker newbuilds (25313) | server None / haiku full | differs: capacity [64,000 dwt (each) | 64,000 dwt (two vessels)]
+- Shanghai Beihai Shipping LNG dual-fuel tanker pair (25312) | server None / haiku full | differs: capacity [65,000 dwt (each) | 65,000 dwt], value [CNY 1.03 billion | RMB 1.03 billion], contractors [['Guangzhou Shipyard International (GSI)'] | ['Guangzhou Shipyard International']]
+- Werra 2060 potash project (25311) | server None / haiku full | differs: 
+- Weza Power national electricity distribution grid (25310) | server None / haiku full | differs: capacity [ | 1.2 million connections]
+- Mozambique utility-scale wind IPP (25309) | server None / haiku full | differs: 
+- Gabon utility-scale renewable IPP (25308) | server None / haiku full | differs: owner [ | privately-led developer (not named)]
+- East Anglia THREE Offshore Wind Farm (25301) | server None / haiku full | differs: capacity [1.4GW | 1.4 GW], contractors [['Omterra', 'Aker Solutions', 'NKT', 'Wood Thilsted', 'Seaway 7', 'NR Marine Services', 'OEG', 'Vroon Offshore Services'] | ['Omterra', 'Seaway 7', 'Wood Thilsted']]
+- BASF Ludwigshafen Electric Steam Boiler (25300) | server None / haiku full | differs: capacity [ | 54 MW], financiers [['German federal government'] | ['German Federal Ministry for Economic Affairs and Energy']]
+- Flower Germany Battery Storage Offtake (25298) | server None / haiku full | differs: capacity [96 megawatts | 96 MW]
+- Auyan Mtwara Mini LNG Project (25297) | server None / haiku full | differs: contractors [['Maurel & Prom joint venture with Tanzania Petroleum Development Corporation'] | []]
+- Oracle OpenAI US Data Centre Campuses (25284) | server None / haiku limited | differs: owner [Oracle | ], value [USD 180 billion | ], event_type [Delay/Cancellation | ]
+- Green Bay Mine Restart (25280) | server None / haiku full | differs: capacity [ | 1.8 million tonnes per annum (preliminary economic assessment base case)], contractors [[] | ['BurnVoir Corporate Finance']]
+
 ## 2026-12-16 03:45 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
