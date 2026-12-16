@@ -1,5 +1,43 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-16 23:06 UTC - write, model claude-haiku-5-5, rows 44
+{'page unreadable': 10, 'full': 29, 'differ': 34, 'limited': 5}
+
+- Rhyolite Ridge lithium-boron project (25619) | server None / haiku full | differs: financiers [['U.S. Department of Energy'] | ['US Department of Energy']]
+- Scott Base wind turbines (Antarctica) (25615) | server None / haiku full | differs: owner [ | New Zealand government], capacity [ | 3 x 1 MW], contractors [[] | ['EWT Systems', 'Business in Wind']]
+- Karnataka Agricultural Feeder Solar Projects (25607) | server None / haiku full | differs: 
+- SECI Tranche XXII Solar-Plus-Storage Leh (25606) | server None / haiku full | differs: owner [Solar Energy Corporation of India (SECI) | ], capacity [1.2 GW | ]
+- U-Solar Battery Storage Systems Order (25605) | server None / haiku full | differs: capacity [ | 5.015 MWh]
+- KSWC Rooftop Solar Across 52 Warehouses (25604) | server None / haiku full | differs: owner [Karnataka State Warehousing Corporation (KSWC) | Karnataka State Warehousing Corporation]
+- Terra Clean InSTS-Connected Wind Project Gujarat (25603) | server None / haiku full | differs: capacity [100 MW | ]
+- ISRO SSLV Launch Complex Ground-Mounted Solar Project (25602) | server None / haiku full | differs: owner [Indian Space Research Organization (ISRO) | ISRO]
+- Riyadh Metro Line 7 (25597) | server None / haiku full | differs: owner [Royal Commission for Riyadh City | Royal Commission for Riyadh City (RCRC)], capacity [ | approximately 65 km line]
+- Rimorchiatori Napoletani Tug Newbuilds (25590) | server None / haiku full | differs: contractors [['Sanmar Shipyards'] | ['Sanmar Shipyards', 'Robert Allan Ltd']]
+- RS ATLANTICO PCTC newbuild (25589) | server None / haiku full | differs: event_type [Delivery/Commissioning | Other], contractors [[] | ['Xiamen Shipbuilding Industry Co., Ltd.']]
+- Weza Power Burundi Electricity Distribution Grid (25586) | server None / haiku full | differs: capacity [ | 1.2 million connections]
+- Mozambique Utility-Scale Wind IPP (25585) | server None / haiku full | differs: 
+- Gabon Utility-Scale Renewable IPP (25584) | server None / haiku limited | differs: event_type [Delivery/Commissioning | ]
+- Cameroon-Chad Power Interconnector (25583) | server None / haiku full | differs: 
+- BASF Ludwigshafen Electric Steam Boiler (25582) | server None / haiku full | differs: capacity [ | 54 MW], event_type [Permit/Approval | Financing], financiers [['German federal government'] | ['German Federal Ministry for Economic Affairs and Energy']]
+- Flower battery energy storage offtake in Germany (25581) | server None / haiku full | differs: 
+- Barcarena FSRU LNG terminal operation and maintenance (25578) | server None / haiku full | differs: owner [CELBA, part of Arxen | ]
+- Elbe River Maintenance Dredging (25575) | server None / haiku full | differs: 
+- Jinko ESS Australia utility-scale battery storage agreements (25567) | server None / haiku full | differs: owner [ | Jinko ESS], capacity [1 GWh | about 1 GWh of utility-scale battery storage; data centre projects targeting more than 500 MW computing load], event_type [Offtake/Supply agreement | Other], contractors [['Jinko ESS'] | []]
+- Mortlake Energy Hub (Stage 1) (25566) | server None / haiku full | differs: capacity [ | 333 MW solar with 316 MW / 1,200 MWh battery storage (stage 1)], value [ | USD 710 million], contractors [[] | ['Gamuda Australia']]
+- Unnamed state solar-battery hybrid (stage 1) (25565) | server None / haiku limited | differs: event_type [Financing | ]
+- Contested wind farm (name not stated) (25564) | server None / haiku limited | differs: value [2.5 billion | ], event_type [Other | ]
+- Hoboken Precious Metals Refining Expansion (25561) | server None / haiku limited | differs: owner [Umicore | ], value [EUR 450 million | ], event_type [Other | ]
+- Green Bay mine restart (25548) | server None / haiku full | differs: capacity [ | 1.8 million tonnes per annum], contractors [[] | ['BurnVoir Corporate Finance']]
+- Nigeria Greenfield Refinery (25545) | server None / haiku limited | differs: event_type [Delivery/Commissioning | ]
+- Warri and Port Harcourt refineries partnership (25544) | server None / haiku full | differs: owner [NNPC | NNPC Ltd], contractors [[] | ['Sanjiang-New Future Consortium']], financiers [[] | ['Sanjiang-New Future Consortium']]
+- East Anglia THREE offshore wind farm (25533) | server None / haiku full | differs: owner [ScottishPower and Masdar | ScottishPower (Iberdrola) and Masdar], value [ | GBP 4 billion]
+- Colorado Commercial Laser Fusion Power Plant (25515) | server None / haiku full | differs: capacity [ | 400 MW (potential plant)], contractors [[] | ['Platte River Power Authority']]
+- Cape Station Geothermal Expansion (25514) | server None / haiku full | differs: capacity [up to 1GW | up to 1 GW (400 MW initial plus 600 MW expansion)]
+- Project Kilby Gas-Fired Power Plant (25513) | server None / haiku full | differs: owner [Chevron | Energy Forge One LLC (wholly owned Chevron subsidiary)], capacity [2.67GW | 2.67 GW]
+- Delfin FLNG 1 (25512) | server None / haiku full | differs: capacity [ | 4.4 million tons per year of LNG export]
+- Plug Power 15 TPD Hydrogen Liquefier Sale (US) (25510) | server None / haiku full | differs: owner [Unnamed industrial gas company | ], capacity [15 TPD | 15 TPD hydrogen liquefier]
+- Rotterdam Renewable Fuels Refinery Expansion (25501) | server None / haiku full | differs: capacity [2.7 million tpy | 2.7 million tonnes per year renewable fuels (up from 1.4 million)], value [ | EUR 3.0 billion]
+
 ## 2026-12-16 18:57 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
