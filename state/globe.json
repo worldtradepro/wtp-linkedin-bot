@@ -131,10 +131,26 @@
    ],
    "group": "datacenter",
    "days": 14
+  },
+  "2026-12-18": {
+   "type": "rank",
+   "no": 6,
+   "file": "top3-europe-006.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@b104a4531ddc0f27febf65e3d9b53f103380f1b2/globe/2026-12-18/top3-europe-006.jpg",
+   "postId": "outbox:globe:2026-12-18",
+   "dueAt": "2026-12-18T09:00:00.000Z",
+   "picks": [
+    "Netherton Hub Substations",
+    "Wien Energie Wind Farms (16)",
+    "Luas Red Line tram order"
+   ],
+   "group": "europe",
+   "days": 7
   }
  },
- "rankNo": 5,
- "rankIndex": 5,
+ "rankNo": 6,
+ "rankIndex": 6,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -160,6 +176,11 @@
    "Delta Forge 1 AI Campus",
    "Core Scientific AI Data Centers",
    "StarMason HCMC Data Centre"
+  ],
+  "europe": [
+   "Netherton Hub Substations",
+   "Wien Energie Wind Farms (16)",
+   "Luas Red Line tram order"
   ]
  },
  "rankTurns": {
@@ -167,6 +188,7 @@
   "ship": 1,
   "mideast": 1,
   "oilgas": 1,
-  "datacenter": 1
+  "datacenter": 1,
+  "europe": 1
  }
 }

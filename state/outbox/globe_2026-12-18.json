@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-18",
+ "account": "main",
+ "dueAt": "2026-12-18T09:00:00.000Z",
+ "text": "$530m. This week's biggest Europe deal on our project list.\n\nTop 3, week to 16 Dec:\n\n🥇 SSEN Transmission has given Balfour Beatty a £400m (about $530m) contract to design and build two substations at the Netherton Hub near Peterhead, Scotland.\n🥈 The EIB agreed a €400m (about $438m) loan to Wiener Stadtwerke for 16 wind farms in Austria. The first €150m is signed. The farms cost €732m in total and will add about 408 MW by 2030.\n🥉 Ireland's TII ordered 35 new Alstom Citadis trams for Dublin's Luas Red Line, worth about $235m (€200m). It is the first order under a 15-year framework worth up to €1bn.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#Europe #projects #infrastructure",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@b104a4531ddc0f27febf65e3d9b53f103380f1b2/globe/2026-12-18/top3-europe-006.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-17T06:40:16.703Z",
+ "postId": null
+}
