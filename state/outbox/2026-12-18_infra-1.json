@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-18:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-18T07:00:00.000Z",
+ "text": "🇺🇸 🏗️ Chevron subsidiary Energy Forge One LLC: 2.67 GW Project Kilby gas-fired plant, United States\n\nProject snapshot\n📍 United States · Power & Transmission\n🏢 Owner: Energy Forge One LLC (wholly owned Chevron subsidiary)\n⚡ Capacity: 2.67 GW\n🔧 Stage: Development, before tender\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: Construction Review Africa\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Energie-portal.sk / Unsplash\n\n#Infrastructure #Chevron #PowerTransmission #UnitedStates",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-18/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-17T09:48:01.929Z",
+ "postId": null
+}

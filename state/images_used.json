@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-16",
-      "id": "infra-1",
-      "url": "https://www.africa-energy.com/storage/93371/Ilikwa-solar.jpg",
-      "hash": "f1652f2cfca2dfcbc546e94898b48b1330cba49d"
-    },
-    {
-      "date": "2026-11-16",
-      "id": "infra-2",
-      "url": "https://www.dredgingtoday.com/api/media/file/argenports%20jan%20de%20nul%20bahia.jpg",
-      "hash": "eb16cb165c86b9c5e004fe271980c45ec523d3dc"
-    },
-    {
       "date": "2026-11-17",
       "id": "infra-1",
       "url": "https://etimg.etb2bimg.com/thumb/msid-135876422,imgsize-351660,width-1200,height=627,overlay-etenergy,resizemode-75/power/kpil-secures-2610-crore-international-power-transmission-order.jpg",
@@ -683,6 +671,30 @@
       "id": "infra-4",
       "url": "https://africanminingmarket.com/wp-content/uploads/2026/12/kinsol_soleo_zambia_solar_project202612.jpg",
       "hash": "c8eabb3304ea021f8db3aa16425c96c534119c01"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1772376920820-4fb715c21e79",
+      "hash": "af004cf808aa71ce4e0534d34631ff1b985bbdf5"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1644079446600-219068676743",
+      "hash": "6d1a1291a5e8a24754fa84230a5cd4a21bd71933"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1568502389223-17ca38ed74a5",
+      "hash": "4432abad9004ea4b46aa877f5671175366fc9866"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1776012203102-a024822685cc",
+      "hash": "cf892ac0205a7cab2f2e8effce06d6224bff666d"
     }
   ]
 }
