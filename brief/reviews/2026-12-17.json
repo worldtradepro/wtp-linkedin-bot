@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-17",
+ "slug": "buyer-briefing-2026-w51",
+ "model": "claude-opus-5-5 (Claude subscription)",
+ "blocked": false,
+ "why": "",
+ "before": {
+  "suppliers": 14,
+  "flows": 3,
+  "top": 3
+ },
+ "after": {
+  "suppliers": 12,
+  "flows": 3,
+  "top": 2
+ },
+ "removed": {
+  "suppliers": [
+   10,
+   15
+  ],
+  "flows": [],
+  "top": [
+   1
+  ],
+  "question": false,
+  "guide": false
+ },
+ "notes": [
+  "Deal 2 kept: Hanwha Ocean is building a new FSRU for Hoegh Evi for the Gdansk project. Deals 1 and 3, which have the same value and no buyer, are correctly left out.",
+  "Deal 4 kept: a newbuild order from Eastern Pacific Shipping to Hanwha Ocean.",
+  "Deal 5 kept: five 9,800 ceu car carriers for US$600 million match the material. Deal 35 is the same Grimaldi order and is correctly left out.",
+  "Deal 13 kept: a car carrier newbuild order from SAIC Anji Logistics.",
+  "Deal 17 kept: Hudong-Zhonghua is the shipbuilder. Deal 16, China Shipbuilding Trading as contract signatory, is the same deal and is correctly left out.",
+  "Deal 6 kept: BHEL gas turbine order from Dangote Projects, INR 25 billion.",
+  "Deal 10 removed: it is very likely the same deal as row 6. Same supplier, same buyer, same week, and deal 37 shows the Dangote fertiliser-plant order is for gas turbine generators. Row 10 is the vaguer and possibly duplicated entry.",
+  "Deal 20 kept: a gas turbine supply deal from Omterra to Arxen.",
+  "Deal 18 kept: substation contract from SSEN to Balfour Beatty.",
+  "Deal 7 kept: a supply of umbilicals to ExxonMobil.",
+  "Deal 21 kept: an engineering, procurement and fabrication contract for FPSO topsides from SBM Offshore to BOMESC.",
+  "Deal 14 kept: the won text, 180 MW of turbines for Japan and South Korea, matches the deal's project and capacity.",
+  "Deal 15 removed: the won text says the batteries are for energy storage 'in Indiana'. The material only labels the supply as '(Indiana)', which may be where the batteries are made, not where the project is. There is also no buyer and the source is weak (Wisevoter).",
+  "Deal 41 kept: grinding mills for the new 10 Mt per year plant match the material.",
+  "Top 1 removed: it says Hanwha Ocean had 'three buyers', but only two buyers are named (Hoegh Evi and Eastern Pacific). Deals 1 and 3 are the same US$359 million FSRU with no buyer named, so the count of three is not supported.",
+  "Top 2 kept: the steel pipe (+2.9% month, +24.9% year) and structural steel (+1.9%) figures match prices.",
+  "Top 3 kept: BHEL and Omterra gas turbine orders are in the material, and the turbine price figures (-1.3% month, +1.8% year) match prices.",
+  "Flow 10 kept: it is about an export limit and restates the source correctly. The 'ask suppliers' line is advice, not a new fact.",
+  "Flow 12 kept: shipping risk in Hormuz restates the source, and the 'more risk' line follows from 'attacks against vessels escalate'.",
+  "Flow 2 kept: a tariff change that matches the source.",
+  "Question kept: 2.9% and 24.9% are in prices, and it does not accuse anyone.",
+  "Guide kept: the blurb's promises (where the breaker sits, the special breaker design, the IEC/IEEE 62271-37-013 standard, ratings, RFQ) all appear in the guide summary.",
+  "No block: nothing names a company as doing wrong, most supplier rows are correct, and the issue does not read as paid promotion."
+ ]
+}
