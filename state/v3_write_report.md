@@ -1,5 +1,31 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-17 20:35 UTC - write, model claude-haiku-5-5, rows 27
+{'page unreadable': 5, 'full': 21, 'differ': 22, 'project_only': 1}
+
+- Moss Gold Project (25890) | server None / haiku full | differs: capacity [ | 265,000 oz/yr average payable gold production (per January 2026 PEA), 13.2-year initial mine life]
+- Suso Project Ammonia Cracking Hydrogen Plant (25873) | server None / haiku full | differs: capacity [ | 10 tons per day (tpd) hydrogen unit], contractors [['KBR, Inc.'] | ['KBR, Inc.', 'Hi-Tech Engineering Co., Ltd.']]
+- Panama Canal Corozal and Isla Telfers Terminals (25872) | server None / haiku full | differs: owner [Panama Canal | Panama Canal Authority (ACP)], contractors [[] | ['Terminal Investment Limited (MSC subsidiary)', 'APM Terminals (Maersk subsidiary)', 'CMA Terminals (CMA CGM subsidiary)']]
+- Bridge DC and Itochu Japan Data Center Development (25871) | server None / haiku full | differs: capacity [several hundred megawatts | several hundred megawatts targeted in Japan over the next five to ten years], contractors [['Itochu'] | []]
+- Dithmarschen Wind Projects Turbine Order (25870) | server None / haiku full | differs: owner [Routing Energy (on behalf of several operators) | Eight project companies of several operators, bundled via Routing Energy], capacity [60.8 MW | 60.8 MW (nine turbines: eight N163/6.X and one N133/4800)], contractors [['Nordex Group'] | ['Nordex Group', 'Routing Energy']]
+- Warradarge Wind Farm Stage 2 (25866) | server None / haiku project_only | differs: owner [Bright Energy Investments | Bright Energy Investments (joint venture of Potentia Energy and Synergy)], capacity [ | 283 MW total after Stage 2 (30 new turbines)]
+- Melbourne Data Centre-Linked Renewables and Battery Deal (25865) | server None / haiku full | differs: capacity [650 MW | 400 MW generation (combined, two projects)]
+- MEL3 Data Centre Renewable Power Supply (25863) | server None / haiku full | differs: owner [European Energy Australia | ], capacity [400 MW | 400 MW generation and 200 MW storage]
+- Malikai Deepwater Phase 3 (25859) | server None / haiku full | differs: capacity [ | Output to rise about 60% to around 40,000 barrels per day]
+- Wallenius Wilhelmsen Newbuild and Charter Package (25858) | server None / haiku full | differs: owner [Eastern Pacific Shipping | Eastern Pacific Shipping (reported counterparty)], capacity [7,050 ceu | 42,300 ceu across six 7,050 ceu car carriers], value [ | USD 300 million]
+- Alberta Shipmanagement 64k dwt Ultramax Newbuild (25855) | server None / haiku full | differs: capacity [64,000 dwt | 64,000 dwt ultramax bulker]
+- Woodside-chartered LNG carrier built by Maran Gas (25854) | server None / haiku full | differs: owner [Maran Gas | ], capacity [ | 174,000 cbm]
+- Spirit Energy East Irish Sea Fields Services (25853) | server None / haiku full | differs: 
+- FLNG Hilli Episeyo (25849) | server None / haiku full | differs: financiers [['CSSC (Hong Kong) Shipping Co.'] | ['CSSC (Hong Kong) Shipping Co affiliate']]
+- TensorWave 457 MW OpenAI Capacity Agreement (25836) | server None / haiku full | differs: 
+- Longtail (25820) | server None / haiku full | differs: capacity [ | 1.2 Bcf/d gas and 250,000 b/d condensate (FPSO)], contractors [['OneSubsea'] | ['OneSubsea (SLB, Aker Solutions, Subsea7 JV)', 'TechnipFMC', 'Saipem', 'SBM Offshore']]
+- GETCO Power Transformer Supply Order (25815) | server None / haiku full | differs: capacity [127 power transformers | 2,100 MVA], event_type [Equipment/vessel order | Award]
+- Richland Parish Gas-Fired Plants for Hyperion Data Center (25809) | server None / haiku full | differs: capacity [5.2 GW | 5.2 GW combined], value [ | USD 15 billion]
+- Stack Data Center Campus Substation, Loudoun County (25808) | server None / haiku full | differs: owner [Stack | Stack Infrastructure], capacity [144 MW | 300MW substation; 144MW data center campus], event_type [Delay/Cancellation | Permit/Approval], contractors [[] | ['Northern Virginia Electric Cooperative (NOVEC)']]
+- Radiant Kaleidos Microreactor (25807) | server None / haiku full | differs: 
+- South Bow–Bridger Crude Oil Pipeline (25806) | server None / haiku full | differs: capacity [ | 465,000 barrels per day of binding commitments]
+- Three southern Iraq oilfields development (25790) | server None / haiku full | differs: owner [Iraqi state-owned oil companies | Basra Oil Co; Iraqi state-owned oil companies], capacity [ | 970,000 bopd at Majnoon; southern export capacity from 3.4 to 6.6 MMbpd], contractors [['Chevron', 'ExxonMobil'] | ['ExxonMobil', 'Chevron']]
+
 ## 2026-12-17 15:04 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
