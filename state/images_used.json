@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-17",
-      "id": "infra-1",
-      "url": "https://etimg.etb2bimg.com/thumb/msid-135876422,imgsize-351660,width-1200,height=627,overlay-etenergy,resizemode-75/power/kpil-secures-2610-crore-international-power-transmission-order.jpg",
-      "hash": "1117edbd8744527c5a52802e2a38904d08a8e1c4"
-    },
-    {
-      "date": "2026-11-17",
-      "id": "infra-2",
-      "url": "https://w.media/wp-content/uploads/2026/11/pexels-rompalliharish-4441983-1024x576.jpg",
-      "hash": "ddbdf6fed92fbd5dcf5b82e56703f945dffca47a"
-    },
-    {
       "date": "2026-11-18",
       "id": "infra-1",
       "url": "https://img.offshore-mag.com/files/base/ebm/os/image/2026/11/6afbd01f18fb9e1abaddd3bb-jackdawhighres3scaled.png",
@@ -695,6 +683,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1776012203102-a024822685cc",
       "hash": "cf892ac0205a7cab2f2e8effce06d6224bff666d"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1772376920691-3c454f7f80a0",
+      "hash": "57cc11f704af88aebbcf59b681e57672015bd35c"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-2",
+      "url": "https://images.ctfassets.net/wg1141eg84ns/7ee7AWlltzyiteOzpJCRir/2a809f446b17d71c1b564f1812914ea1/neste-rotterdam-refinery.jpg",
+      "hash": "aa9e2ddae5b3d15c8d31742198c3ff4c002b1b9d"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-3",
+      "url": "https://reneweconomy.com.au/wp-content/uploads/2026/07/winton-north.jpg",
+      "hash": "99fef8e1caedf77d6f0572096b6be8f397721eb5"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-4",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gold_Mine_%28Brisbane%29_-_Moss_Consumption.jpg/1920px-Gold_Mine_%28Brisbane%29_-_Moss_Consumption.jpg",
+      "hash": "0a618d75b2b2f4e5d518c8411eeafadf2100c437"
     }
   ]
 }

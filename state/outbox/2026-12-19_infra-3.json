@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-19:infra-3",
+ "account": "infra",
+ "dueAt": "2026-12-19T13:00:00.000Z",
+ "text": "🇦🇺 🏗️ Melbourne data centre-linked renewables and battery deal in Australia\n\nAirTrunk signed an exclusivity deal with European Energy for two unnamed Victorian projects totalling 400 MW of generation. The output would supply its MEL3 data centre north of Melbourne.\n\nProject snapshot\n📍 Australia · Battery Storage\n⚡ Capacity: 400 MW generation (combined, two projects)\n🔧 Stage: Development, before tender\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: RenewEconomy\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: Renew Economy\n\n#EnergyStorage #Infrastructure #BatteryStorage #Australia",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-19/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-18T09:34:26.264Z",
+ "postId": null
+}

@@ -1,138 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-17",
-      "search": "brave",
-      "checked": 3,
-      "photos": 2,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "International Power Transmission EPC Order",
-          "result": "photo: news photo (indiatimes, energy.economictimes.indiatimes.com)"
-        },
-        {
-          "rank": 2,
-          "project": "Infra-HUMAIN AI Compute Financing",
-          "result": "news capacityglobal.com: agency / stock picture (AdobeStock) - skipped"
-        },
-        {
-          "rank": 3,
-          "project": "AirTrunk Anakapalli Data Centre Campuses",
-          "result": "photo: news photo (W Media, w.media)"
-        },
-        {
-          "rank": 4,
-          "project": "Hammerhead Development (Essequibo 1899 FPSO)",
-          "result": "not checked"
-        },
-        {
-          "rank": 5,
-          "project": "Project Rise Data Center Campus",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Ireland 500MW Long-Duration Energy Storage Procurement",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "Muswellbrook Solar Farm and BESS",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "Oga-Katagami-Akita Offshore Wind Farm",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "Geraldton Port Maximization Project – Berth 1",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Electricity power lines – TG Aéro-souterrains HTA/BT and Programmed Renovation",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Call-off order: disconnectors/earthing switches",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Call-off: supply of medium-voltage switchgear and installations",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Benin Utility-Scale Solar PV Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Market consultation – Firan WSB – Heat Networks Programme",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Taiwan Offshore Wind Subsea Inspection Contract",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Amplitude Energy APAC SURF Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Zambia Greenfield Solar PV IPP",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Cross Lanes Geothermal Lithium Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "SwissChemGas VLAC Newbuild Pair",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Ve-Na di Navigazione 9,200 dwt General Cargo Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Port of Luanda Quay Wall Upgrade",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Design, construction and commissioning of a wood-chip firing/heating plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Rental of longwall shearer for JSW S.A. KWK 'Knurów-Szczygłowice' Ruch 'Szczygłowice'",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "City of Dornstetten local heating network construction – heat pump lot",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: International Power Transmission EPC Order (photo)",
-        "infra-2: AirTrunk Anakapalli Data Centre Campuses (photo)"
-      ]
-    },
-    {
       "date": "2026-11-18",
       "search": "brave",
       "checked": 6,
@@ -4891,6 +4759,175 @@
         "infra-2: Riyadh Metro Line 7 (photo)",
         "infra-3: Green Bay mine restart (photo)",
         "infra-4: Rhyolite Ridge lithium-boron project (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "award",
+      "search": "brave",
+      "checked": 9,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "FLNG Hilli Episeyo",
+          "result": "deep card (value found in source; owner found; research brief: 5 companies found in 3 source pages)"
+        },
+        {
+          "rank": 2,
+          "project": "Richland Parish Gas-Fired Plants for Hyperion Data Center",
+          "result": "photo: stock photo (gas turbine power station)"
+        },
+        {
+          "rank": 3,
+          "project": "Rotterdam Renewable Fuels Refinery Expansion",
+          "result": "photo: official photo (owner: Neste, neste.com)"
+        },
+        {
+          "rank": 4,
+          "project": "Weza Power Burundi Electricity Distribution Grid",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Parts of electricity distribution or control apparatus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Stack Data Center Campus Substation, Loudoun County",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "MEL3 Data Centre Renewable Power Supply",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Melbourne Data Centre-Linked Renewables and Battery Deal",
+          "result": "photo: news photo (Renew Economy, reneweconomy.com.au)"
+        },
+        {
+          "rank": 9,
+          "project": "Bridge DC and Itochu Japan Data Center Development",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "Moss Gold Project",
+          "result": "photo: Commons photo (Gold Mine (Brisbane) - Moss Consumption, CC BY 2.0)"
+        },
+        {
+          "rank": 11,
+          "project": "Spirit Energy East Irish Sea Fields Services",
+          "result": "no deep card: value found in source; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 12,
+          "project": "Railway construction works – NPT, Repbäcken–Garsås contact line replacement, Siljansbanan",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Quay construction work – Maritime Service Harbour Noordelijk Flevoland",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Radiant Kaleidos Microreactor",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Dithmarschen Wind Projects Turbine Order",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Plant Design, Supply, Installation, Test and, Commissioning of New Shashemane II 230/132/33/15kV, Bale Robe 132/33/15kV, Bensa Daye 132/33kV, Durame 132/15kV Substations and addition of one 132/15kV, 31.5MVA transformer at Hallaba substation",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Zeda Arkhi Irrigation System Rehabilitation works",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Distribution transformers – MV/LV transformers for secondary substations, warehouse stock supply",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "High-voltage cables – GENUDBUD framework agreement",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Flower battery energy storage offtake in Germany",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Marker buoys – Assembly and repair of floating waterway markers",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Three southern Iraq oilfields development",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "South Bow–Bridger Crude Oil Pipeline",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Colorado Commercial Laser Fusion Power Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Warri and Port Harcourt refineries partnership",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Mortlake Energy Hub (Stage 1)",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 27,
+          "project": "Jinko ESS Australia utility-scale battery storage agreements",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "BASF Ludwigshafen Electric Steam Boiler",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "TensorWave 457 MW OpenAI Capacity Agreement",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Woodside-chartered LNG carrier built by Maran Gas",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Richland Parish Gas-Fired Plants for Hyperion Data Center (photo)",
+        "infra-2: Rotterdam Renewable Fuels Refinery Expansion (photo)",
+        "infra-3: Melbourne Data Centre-Linked Renewables and Battery Deal (photo)",
+        "infra-4: Moss Gold Project (photo)",
+        "main-deep: FLNG Hilli Episeyo (deep card + photo)"
       ]
     }
   ]

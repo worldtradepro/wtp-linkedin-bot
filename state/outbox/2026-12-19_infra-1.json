@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-19:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-19T07:00:00.000Z",
+ "text": "🇺🇸 🏗️ Entergy Louisiana: Richland Parish Gas-Fired Plants for Hyperion Data Center in United States (5.2 GW combined)\n\nLouisiana regulators approved seven gas plants totaling 5.2 GW for Meta's Hyperion data center in Richland Parish. Estimated at $15 billion, the plants will be fully covered by Meta, according to Entergy.\n\nProject snapshot\n📍 United States · Power & Transmission\n🏢 Owner: Entergy Louisiana\n⚡ Capacity: 5.2 GW combined\n💰 Value: USD 15 billion\n🔧 Stage: Development, before tender\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: DatacenterDynamics\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Energie-portal.sk / Unsplash\n\n#Infrastructure #PowerTransmission #UnitedStates",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-19/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-18T09:34:25.918Z",
+ "postId": null
+}
