@@ -1,5 +1,37 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-18 20:33 UTC - write, model claude-haiku-5-5, rows 35
+{'page unreadable': 7, 'full': 25, 'differ': 28, 'project_only': 2, 'limited': 1}
+
+- Military Engineer Services Chennai Solar O&M (26167) | server None / haiku full | differs: 
+- PowerTel Manesar Data Centre (26166) | server None / haiku project_only | differs: owner [Power Grid Corporation of India (via PowerTel) | Power Grid Corporation of India], capacity [250 racks (expandable to 1,000 racks) | 14 MW (250 racks, expandable to 1,000 racks)], value [INR 4.4 billion | INR 4400 million]
+- Saemangeum AI Data Centre (26158) | server None / haiku full | differs: owner [Hyundai Group | Hyundai Motor Group]
+- Oman Three-Site Data Centre Programme (26157) | server None / haiku full | differs: owner [ | Humagrid AI Infrastructure (parent House of K)], capacity [3 x 300MW | 3 x 300 MW initial, scalable]
+- Core Scientific Texas AI Data Center Campus (26155) | server None / haiku full | differs: capacity [431 MW | 110 MW IT leased to AMD; 431 MW electrical load approved]
+- Anax Power and GRC Modular Data Centres (26154) | server None / haiku full | differs: capacity [ | 3 x 2 MW minimum], event_type [Other | Offtake/Supply agreement], contractors [['GRC'] | ['Green Revolution Cooling (GRC)']]
+- Amazon Mississippi Data Centre Campus (26153) | server None / haiku limited | differs: owner [Amazon | ], capacity [up to 1GW | ], event_type [Award | ], contractors [['CDM Smith'] | []]
+- Memmingen Three Data Centre Campus (26151) | server None / haiku full | differs: owner [ | Metzeler Schaum]
+- Khazna UAE Data Centre Build-Out (26148) | server None / haiku full | differs: owner [Khazna | Khazna Data Centers], capacity [ | 30MW Abu Dhabi site (expansion to 50MW); 100MW Ajman site]
+- ANCAP Uruguay Offshore Exploration (26146) | server None / haiku project_only | differs: 
+- Four 5,000-Tonne Offshore Platform Support Vessels (26144) | server None / haiku full | differs: owner [China Railway Science and Industry Group | Tianjin Xingzhou International Shipping], capacity [5,000-tonne-class (four vessels) | Four 5,000-tonne-class multipurpose offshore platform support and engineering vessels], contractors [['Tianjin Xingzhou International Shipping'] | ['China Railway Science and Industry Group']]
+- Island Evolution hybrid construction vessel (26143) | server None / haiku full | differs: capacity [ | 120-metre length, 25-metre width, 120 persons accommodation]
+- Skandi Installer Subsea Construction Support Contract (26142) | server None / haiku full | differs: owner [ | DOF], capacity [137.6 m vessel | ], contractors [['DOF'] | ['DOF Atlantic']]
+- Van Dyke Copper Project (26140) | server None / haiku full | differs: capacity [ | Peak annual output about 85 million lb copper]
+- PLS Pilgangoora P2000 Expansion (26136) | server None / haiku full | differs: capacity [ | Spodumene concentrate about 2 Mt per annum], value [ | EUR 50 million], contractors [['Metso'] | ['Metso', 'TOMRA Mining']]
+- Centinela Copper Mine Expansion (26135) | server None / haiku full | differs: capacity [ | 95,000 t/day ore processing; +144,000 t copper a year]
+- Northern Morocco Wind IPP (26130) | server None / haiku full | differs: 
+- LNG Medgas Terminal (26129) | server None / haiku full | differs: 
+- Avenir LNG Bunker Vessels (26128) | server None / haiku full | differs: owner [Avenir LNG (jointly owned by Stolt-Nielsen and NYK) | Avenir LNG], capacity [12,500 cu m (each) | 2 x 12,500 cu m], contractors [['Nantong CIMC Sinopacific Offshore & Engineering'] | ['Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE)']]
+- Avenir LNG Bunkering and Supply Vessel Newbuilds (26127) | server None / haiku full | differs: capacity [12,500 cbm | 2 x 12,500 cbm], contractors [['Nantong CIMC Sinopacific Offshore & Engineering', 'Axpo'] | ['Nantong CIMC Sinopacific Offshore & Engineering']]
+- Bullabulling Gold Project Hybrid Power Station (26106) | server None / haiku full | differs: 
+- Morgan Offshore Wind Site (26101) | server None / haiku full | differs: 
+- Fotla Subsea Tieback (26099) | server None / haiku full | differs: owner [Ithaca Energy | Ithaca Energy (partner Harbour Energy)], value [USD 50-150 million | ]
+- Malaysian Gas Fields Development (Babadon and four others) (26092) | server None / haiku full | differs: capacity [ | gross about 360m cu ft per day]
+- Wisting (26089) | server None / haiku full | differs: owner [Equinor Energy AS, Aker BP ASA, Petoro AS, INPEX Idemitsu Norge AS | ], event_type [Other | Study/FEED]
+- Garden State Energy Storage Program Tranche 2 (26088) | server None / haiku full | differs: capacity [over 1 GW (aggregate) | 810 MW]
+- Entergy Louisiana Hyperion Power Expansion (26085) | server None / haiku full | differs: capacity [ | 5,278 MW]
+- DTE Energy Milan Township Gas Power Plant (26084) | server None / haiku full | differs: 
+
 ## 2026-12-18 15:02 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
