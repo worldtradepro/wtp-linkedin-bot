@@ -479,6 +479,12 @@
       "mode": "schedule",
       "at": "2026-12-17T10:01:05.766Z",
       "dueAt": "2026-12-18T13:00:00.000Z"
+    },
+    "cd_cement_kiln_turning": {
+      "postId": "6b250172d38ef6b5392f180a",
+      "mode": "schedule",
+      "at": "2026-12-18T09:48:34.747Z",
+      "dueAt": "2026-12-19T13:00:00.000Z"
     }
   }
 }
