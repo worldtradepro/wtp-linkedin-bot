@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-19-makers",
+ "account": "main",
+ "dueAt": "2026-12-19T09:00:00.000Z",
+ "text": "Who makes power cables? China leads our supplier list with 1,027 makers.\n\nPower cables: 3,488 companies in 81 countries on our list. The five countries with the most makers:\n\n🥇 China: 1,027 makers, 1,236 companies in all\n🥈 United States: 179 makers, 196 companies in all\n🥉 India: 174 makers, 179 companies in all\n4. Germany: 52 makers, 137 companies in all\n5. Italy: 43 makers, 63 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy power cables from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@da03e89dfefe252cbffd99cd431fd73e3356ed7f/globe/2026-12-19-makers/who-makes-power-cables-008.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-18T06:33:09.116Z",
+ "postId": null
+}
