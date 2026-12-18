@@ -707,6 +707,30 @@
       "id": "infra-4",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gold_Mine_%28Brisbane%29_-_Moss_Consumption.jpg/1920px-Gold_Mine_%28Brisbane%29_-_Moss_Consumption.jpg",
       "hash": "0a618d75b2b2f4e5d518c8411eeafadf2100c437"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-1",
+      "url": "https://www.stackinfra.com/wp-content/uploads/2025/04/stack-image-share-social.jpg",
+      "hash": "f7dd2df68ed94020fb739ce0294abb348608f97d"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-2",
+      "url": "https://www.spirit-energy.com/media/cesebako/dppa-platform.png",
+      "hash": "963c5f7f3504b77648a05331792c0e150684ff36"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1628748429392-71a682cb4252",
+      "hash": "74c18e3a4ce455ae43b34ef4797ff3b37c5f9b3f"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1604976766957-3a75c3d9b8c4",
+      "hash": "d85738b1c8ee48b30ee5377f6d5f4627a1c19c2a"
     }
   ]
 }
