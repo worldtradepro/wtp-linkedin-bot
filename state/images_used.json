@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-18",
-      "id": "infra-1",
-      "url": "https://img.offshore-mag.com/files/base/ebm/os/image/2026/11/6afbd01f18fb9e1abaddd3bb-jackdawhighres3scaled.png",
-      "hash": "d59804c89baa32f42210228711da2733719ec009"
-    },
-    {
-      "date": "2026-11-18",
-      "id": "infra-2",
-      "url": "https://www.offshore-energy.biz/api/media/file/_2Fapi_2Fmedia_2Ffile_2Fwp-import-1784739181456-1024x796.png",
-      "hash": "e47948830a27a39ca0faf7f8aa3f748fbe3afbc1"
-    },
-    {
       "date": "2026-11-20",
       "id": "infra-2",
       "url": "https://www.africa-energy.com/storage/93810/PresidentChapo.jpg",
@@ -755,6 +743,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1705313378520-6fab7473c293",
       "hash": "ad752c504a5659132bd1571c01e3bbc19ff410d3"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1515344905723-babc01aac23d",
+      "hash": "246d6f47ac70d82336ff75bc295f702c112112ba"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1600363503477-a8d1d6d57dfc",
+      "hash": "c93a54e6aa6d18a7e68ddea56ee800fd62427b48"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1787393717327-85b230489f83",
+      "hash": "c5fd1ce99e249cbd0385fefaa20077a31a76787c"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1792018324918-a59f5afb0340",
+      "hash": "c46ab3e61d3d85759becff0dc3f361f65d8b51e6"
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-20:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-20T07:00:00.000Z",
+ "text": "🇬🇧 🏗️ Ørsted's Morgan Offshore Wind Site in United Kingdom targets up to 1.5GW\n\nProject snapshot\n📍 United Kingdom · Wind\n🏢 Owner: Ørsted\n⚡ Capacity: up to 1.5GW\n🔧 Stage: Awarded\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: Splash247\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Zbynek Burival / Unsplash\n\n#Wind #Infrastructure #UnitedKingdom",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-20/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-19T09:11:12.134Z",
+ "postId": null
+}
