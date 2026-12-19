@@ -1,5 +1,12 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-19 19:48 UTC - write, model claude-haiku-5-5, rows 4
+{'page unreadable': 1, 'full': 3, 'differ': 3}
+
+- Egypt 14.4 GW Gas-Fired Megaproject Turbine O&M (26347) | server None / haiku full | differs: owner [ | Egyptian Electricity Holding Co.], value [ | EUR 2.7 billion]
+- Grassy Mountain Gold Project (26343) | server None / haiku full | differs: value [ | USD 190 million]
+- Wisting Field Development (26327) | server None / haiku full | differs: owner [Equinor | Equinor Energy AS]
+
 ## 2026-12-19 14:10 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
