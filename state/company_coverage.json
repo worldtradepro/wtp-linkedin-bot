@@ -172,13 +172,15 @@
   "note": "The company news page, Chinese and English trade press, and owner or press reports worked. No SZSE filing was found, and several items have no disclosed value or exact signing date. The Greater PAJ ow"
  },
  "COSCO Shipping Heavy Industry": {
-  "added": 0,
-  "checked": "2026-11-21",
+  "added": 2,
+  "checked": "2026-12-19",
   "dropped": 0,
-  "found": 0,
-  "had": 4,
-  "kinds": {},
-  "note": "Searches in English and Chinese returned nothing dated within 2025-11-21 to 2026-11-21 that names COSCO Shipping Heavy Industry as a contractor. The hits were either older (FPSO conversions up to 2024"
+  "found": 2,
+  "had": 6,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Trade press (Baird Maritime, Offshore Energy and other outlets repeating the Anemoi release) worked. Searches in Chinese found no CHI-specific orders. The eight-ship heavy-lift order is already in you"
  },
  "Chart Industries": {
   "added": 0,
@@ -190,36 +192,38 @@
   "note": "Searches found no dated in-window (2025-11-29 to 2026-11-29) Chart project not already listed. The Port Arthur LNG Phase 2 award is dated 2025-10-06, which is outside the window. The Plaquemines items"
  },
  "China Communications Construction (CCCC)": {
-  "added": 0,
-  "checked": "2026-11-21",
-  "dropped": 4,
-  "found": 4,
+  "added": 2,
+  "checked": "2026-12-19",
+  "dropped": 1,
+  "found": 3,
   "had": 12,
-  "kinds": {},
-  "note": "Chinese-language press (Eastmoney, Sina, CNFIN) worked. Kuwait Mubarak Port was already on your list. The SSE filings were not opened directly. The South Kalimantan coal terminal (Aug 2026) is only a "
+  "kinds": {
+   "owner": 1,
+   "press": 1
+  },
+  "note": "Trade press, owner press releases and Chinese financial media worked. The company's SSE filings and news page were not opened. Search returned few CCCC-specific 2026 results, so the list is probably i"
  },
  "China Energy Engineering (CEEC)": {
-  "added": 3,
-  "checked": "2026-11-21",
+  "added": 2,
+  "checked": "2026-12-19",
   "dropped": 0,
-  "found": 3,
-  "had": 6,
+  "found": 2,
+  "had": 12,
   "kinds": {
-   "press": 3
+   "press": 2
   },
-  "note": "Trade press (PV Tech, Enerdata, Oman Observer, Renewable Watch) worked. The SSE filing pages and the Chinese aggregator lists gave no dates or owners, and the 10jqka August page redirected to WeChat, "
+  "note": "Search results and fetched pages gave dated items from trade press (PV Tech, SEETAOE, CNFIN) and SSE-filing reprints (10jqka). Several well-known CEEC awards (Haden, Saudi 5 GW, Azerbaijan, Ibri III) "
  },
  "China National Chemical Engineering (CNCEC)": {
-  "added": 5,
-  "checked": "2026-11-21",
-  "dropped": 0,
-  "found": 5,
-  "had": 60,
+  "added": 1,
+  "checked": "2026-12-19",
+  "dropped": 1,
+  "found": 2,
+  "had": 36,
   "kinds": {
-   "company": 1,
-   "press": 4
+   "press": 1
   },
-  "note": "Trade press and subsidiary news pages worked. A search also showed an Egypt equipment manufacturing base land purchase in Jan 2026, which I did not open or verify. No values were disclosed. I did not "
+  "note": "Search snippets only. MEED and Seetao worked, and the Seetao page's date and contractor details come from a search summary, not the page itself. The Egypt Abu Tartour phosphoric acid project was left "
  },
  "China Petroleum Engineering (CPECC)": {
   "added": 2,
@@ -233,26 +237,26 @@
   "note": "Standard web search and MEED articles worked, though the ADNOC one is paywalled, so its value is not stated. This may overlap the Bab project in your list; I did not check that. I did not open SSE fil"
  },
  "China State Construction (CSCEC)": {
-  "added": 2,
-  "checked": "2026-11-21",
-  "dropped": 1,
+  "added": 3,
+  "checked": "2026-12-19",
+  "dropped": 0,
   "found": 3,
-  "had": 0,
+  "had": 3,
   "kinds": {
-   "filing": 2
+   "press": 3
   },
-  "note": "Chinese-language searches of SSE announcement reprints worked best. The cnstock page refused the connection. Only the Kuwait deal names an owner and an equipment-relevant asset. The Dubai Holding and "
+  "note": "Only MEED trade press was read in full. No SSE filings or CSCEC news pages were opened. Chinese-language search gave only secondary summaries, which I did not use. I left out the Kazakhstan Alatau Cit"
  },
  "Chiyoda": {
   "added": 1,
-  "checked": "2026-11-21",
-  "dropped": 2,
-  "found": 3,
-  "had": 2,
+  "checked": "2026-12-19",
+  "dropped": 1,
+  "found": 2,
+  "had": 4,
   "kinds": {
    "company": 1
   },
-  "note": "Chiyoda's news page and trade press worked; TDnet PDFs and Nikkei were only seen in snippets. Items are limited to what I read. Shell framework (2026-06-29) and Sage Geosystems study (2026-08-26) were"
+  "note": "Chiyoda's English news page (chiyodacorp.com), LNG Industry and Chemical Engineering worked. The TDnet PDF returned 403, so I skipped it. The Saibu Gas Hibiki LNG EPC (Aug 2025) and Taiyo Oil SAF FEED"
  },
  "Consolidated Contractors Company (CCC)": {
   "added": 0,
@@ -295,27 +299,24 @@
   "note": "Web searches found no dated Dodsal project or contract news inside 2025-11-29 to 2026-11-29. The Dodsal MEED articles that surfaced were from 2012 (Gasco pipeline) and 2014 (Sonatrach), so they are ou"
  },
  "Dongfang Electric": {
-  "added": 2,
-  "checked": "2026-11-21",
-  "dropped": 2,
-  "found": 4,
-  "had": 2,
-  "kinds": {
-   "owner": 1,
-   "press": 1
-  },
-  "note": "Search and trade press worked. The Kubuqi, Golmud, Bileca and Eco DC items were read directly or via search. The Bileca page does not name the owner. Other leads (Serbia Vitero 300 MW wind, Quanhui pe"
+  "added": 0,
+  "checked": "2026-12-19",
+  "dropped": 3,
+  "found": 3,
+  "had": 4,
+  "kinds": {},
+  "note": "Chinese-language and trade press (Sina, Seetao) worked. Search snippets mentioned a Serbia wind order, a Bosnia storage order and an Uzbekistan storage order, but I found no dated source for them, so "
  },
  "Doosan Enerbility": {
   "added": 2,
-  "checked": "2026-11-21",
-  "dropped": 3,
-  "found": 5,
-  "had": 4,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 2,
+  "had": 10,
   "kinds": {
    "press": 2
   },
-  "note": "Korean and English trade press worked, and WebFetch read the Asia Economy, Smart Today and Newsis pages. I did not open the DART filings or the company news page directly, and the values are mostly un"
+  "note": "Web search covered English and Korean press. Most Doosan wins found were already on the exclusion list. I did not open DART or the company news page directly. I left out a March 2026 North American st"
  },
  "El Seif Engineering": {
   "added": 0,
@@ -402,15 +403,15 @@
   "note": "GE Vernova's press pages and web search worked. I didn't find a tender portal or filing item beyond the earnings 8-Ks, which give no project-level detail. The Upper Sileru item comes from a search sum"
  },
  "GS Engineering & Construction": {
-  "added": 2,
-  "checked": "2026-11-16",
+  "added": 1,
+  "checked": "2026-12-19",
   "dropped": 0,
-  "found": 2,
+  "found": 1,
   "had": 0,
   "kinds": {
-   "press": 2
+   "press": 1
   },
-  "note": "Press search worked. The DART filing mirror (chickstockfi, KRW 597.6bn amended supply contract dated 2026-11-11) returned 403, so it was skipped and its subject is unknown. Korean reports mention expe"
+  "note": "Korean-language search found one in-scope item, which is the Yeosu CHP preferred-bidder news. The press reports it from a DART filing, but I did not open DART itself. The other 2026 domestic awards fo"
  },
  "GTT": {
   "added": 2,
@@ -446,23 +447,23 @@
  },
  "Hanwha Ocean": {
   "added": 0,
-  "checked": "2026-11-21",
-  "dropped": 2,
-  "found": 2,
-  "had": 20,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 0,
+  "had": 36,
   "kinds": {},
-  "note": "Korean and English trade press quoting DART filings worked. Owners are unnamed in the filings, so the country is unknown. I did not open DART or the company site directly. I left out the Oceania VLGC "
+  "note": "DART-based Korean trade press (Topstar News, DigitalToday) lists several 2026 Hanwha Ocean orders: 2 LNGC from an Oceania owner (738.3bn won, 2026-01-21), 2 LNGC from an African owner (756.3bn won, 20"
  },
  "Harbin Electric": {
   "added": 1,
-  "checked": "2026-11-21",
+  "checked": "2026-12-19",
   "dropped": 0,
   "found": 1,
-  "had": 2,
+  "had": 3,
   "kinds": {
-   "press": 1
+   "filing": 1
   },
-  "note": "Only one aggregator article (itiger, 2025-11-21) gave a dated, usable contract. Other leads were left out: Phu Tan I in Vietnam has no named owner, the Tarbela and Cambodia pumped-storage items fall o"
+  "note": "Only Chinese-language search and the CNINFO filing gave a dated, specific contract. English searches returned older items or items with no date. The pump contract is signed by a Harbin Electric subsid"
  },
  "Hassan Allam": {
   "added": 2,
@@ -530,7 +531,7 @@
   "note": "JGC's own news pages (JP/EN) and trade press worked. The TDnet filing was not opened directly. Only one new item turned up. Other 2026 awards are already on your list, and the 2025 Masela FEED and ENE"
  },
  "Jan De Nul": {
-  "note": "failed: model answer unusable: erify the Landeyjahöfn, London Gateway or Peru port items, so they are not included.\\\"}\",\"ttft_ms\":1144,\"type\":\"result\",\"duration_ms\":263"
+  "note": "failed: model answer unusable: ere left out. The TenneT cable award page is dated 2023, so it is also left out.\\\"}\\n```\",\"ttft_ms\":927,\"type\":\"result\",\"duration_ms\":243"
  },
  "Jiangnan Shipyard": {
   "added": 4,
@@ -722,15 +723,13 @@
   "note": "Web search worked for trade press (SaudiGulf Projects, Dredging Today, Zawya, MEED). Direct page fetches returned 403 and 429, and I did not work around them. I did not find the ADX filings, EWEC's ow"
  },
  "National Petroleum Construction Company (NPCC)": {
-  "added": 1,
-  "checked": "2026-11-16",
+  "added": 0,
+  "checked": "2026-12-19",
   "dropped": 0,
-  "found": 1,
-  "had": 2,
-  "kinds": {
-   "press": 1
-  },
-  "note": "NMDC Energy's newsroom loaded but listed only results, with no new awards. The ADX filing was not opened. SaudiGulf Projects, Upstream and the offshore search results were blocked or paywalled. The AE"
+  "found": 0,
+  "had": 3,
+  "kinds": {},
+  "note": "Searches found no dated NPCC/NMDC Energy awards from the last 12 months beyond the three you already have: the Saudi Aramco offshore awards, the UAE offshore EPC and the EWEC award. The Ruwais LNG awa"
  },
  "Nesma & Partners": {
   "added": 2,
@@ -745,12 +744,12 @@
  },
  "Offshore Oil Engineering (COOEC)": {
   "added": 0,
-  "checked": "2026-11-16",
-  "dropped": 2,
-  "found": 2,
-  "had": 7,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 0,
+  "had": 5,
   "kinds": {},
-  "note": "I took both items from a search-engine summary of the SSE half-year report, because the PDF could not be read as text. Details are thin and should be checked. Qatar awards were already in your list. T"
+  "note": "I found no in-window items that aren't already on your list. The only other COOEC awards the searches turned up were the Saipem-led NFPS COMP5 deal, which you already have, and PTTEP Thailand (Oct 202"
  },
  "Orascom Construction": {
   "added": 1,
@@ -765,12 +764,12 @@
  },
  "Petrofac": {
   "added": 0,
-  "checked": "2026-11-16",
+  "checked": "2026-12-19",
   "dropped": 0,
   "found": 0,
-  "had": 0,
+  "had": 1,
   "kinds": {},
-  "note": "Searches found no new dated Petrofac contract awards in the window. Petrofac entered administration in Oct 2025 and its UAE unit was sold in mid-2026. One MEED-derived item (29 Jun 2026, a $1.8bn Alge"
+  "note": "Web searches found no dated, in-window (2025-12-19 to 2026-12-19) Petrofac award that isn't already listed. Petrofac Ltd went into administration in Oct 2025, and Petrofac Emirates was sold in May 202"
  },
  "Petrojet": {
   "added": 2,
@@ -784,10 +783,26 @@
   "note": "Zawya, Ahram, MEED, Egypt Oil & Gas and Arabic press worked. I found no filings, since Petrojet is unlisted, and I did not open the company site. The Cronos subcontract rests on a single trade report."
  },
  "PowerChina": {
-  "note": "failed: model answer unusable: rial bids appeared only as snippets without a project page, so I left them out.\\\"}\\n```\",\"ttft_ms\":1157,\"type\":\"result\",\"duration_ms\":417"
+  "added": 1,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 1,
+  "had": 16,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Search found the Rabigh 2 award. The Zawya article gives no date, so I took the signing date from a Chinese media summary. Two pages (saudigulfprojects, energynews) were blocked and skipped. Amunet II"
  },
  "SBM Offshore": {
-  "note": "failed: model answer unusable:  read. The SBM PDF release was unreadable, so I used trade press for this item.\\\"}\\n```\",\"ttft_ms\":1095,\"type\":\"result\",\"duration_ms\":244"
+  "added": 1,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 1,
+  "had": 18,
+  "kinds": {
+   "company": 1
+  },
+  "note": "Euronext notices, SBM's newsroom, GlobeNewswire and trade press worked. Most results were already in the known list. The Mondo/Saxi Batuque extension (2025-12-17) and the Kaskida installation contract"
  },
  "Saipem": {
   "added": 5,
@@ -802,15 +817,15 @@
   "note": "Saipem's own press-release pages returned 403 on fetch, so I used their titles and snippets from search, plus trade press (OGJ, Offshore magazine, World Ports, PGJ) for scope. Items from the Feb, Apr "
  },
  "Samsung E&A": {
-  "added": 2,
-  "checked": "2026-11-16",
-  "dropped": 0,
-  "found": 2,
-  "had": 4,
+  "added": 1,
+  "checked": "2026-12-19",
+  "dropped": 2,
+  "found": 3,
+  "had": 9,
   "kinds": {
-   "press": 2
+   "press": 1
   },
-  "note": "Web search and press coverage of DART disclosures worked. The chickstockfi.com filing mirror returned 403 and was skipped. Several items were left out: Samsung Electronics Giheung and Hadong fab civil"
+  "note": "Trade press and Korean DART-based reports worked. Samsung E&A's large Feb 2026 chemical plant award (about $2.4B, 3.64tn won filing on 2026-12-03) is left out because the client, country and name are "
  },
  "Samsung Heavy Industries": {
   "added": 2,
@@ -1003,17 +1018,76 @@
   },
   "note": "Trade press (Baird Maritime, offshoreWIND.biz) worked. Company, filing and tender portals were not checked. Several 2026 awards were already in the list. I left out the Naïa Island Dubai award (Aug 20"
  },
+ "Vestas": {
+  "added": 5,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 5,
+  "had": 26,
+  "kinds": {
+   "company": 1,
+   "press": 4
+  },
+  "note": "Web search of Vestas announcements and trade press worked. I did not open Vestas's own pages, and the Brazil item cites only the Vestas order list. Searches for the US, India and other markets turned "
+ },
  "Wison New Energies": {
+  "added": 0,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 0,
+  "had": 7,
+  "kinds": {},
+  "note": "Web search found no new, dated Wison project in 2025-12-19 to 2026-12-19. Baleine Phase 3 FPSO and the ADNOC RGD award are already in your list. The Qair floating-wind partnership (about 2026-07-01) n"
+ },
+ "Wood": {
+  "added": 1,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 1,
+  "had": 18,
+  "kinds": {
+   "press": 1
+  },
+  "note": "Web search and trade press worked. Wood's own site and LSE pages were not opened. Several 2025-dated awards (Rio Grande LNG, West Qurna-1, Shell UK, Brunei, ADNOC Habshan) fall outside the window. The"
+ },
+ "Worley": {
+  "added": 6,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 6,
+  "had": 15,
+  "kinds": {
+   "company": 4,
+   "filing": 1,
+   "press": 1
+  },
+  "note": "Worley's own news pages and trade press worked. Two Worley pages returned HTTP 500, and the ASX site was not opened. Alaska LNG, Celanese methanol and Danish hydrogen pipeline items had no verified da"
+ },
+ "Wärtsilä": {
   "added": 2,
-  "checked": "2026-11-16",
+  "checked": "2026-12-19",
   "dropped": 0,
   "found": 2,
-  "had": 3,
+  "had": 24,
   "kinds": {
    "company": 1,
    "press": 1
   },
-  "note": "Web search and Wison Engineering's press release worked. The Wison Suriname FLNG item had no readable date, so I left it out. HKEX filings, Wison's own news page and tender portals were not checked di"
+  "note": "Wärtsilä's own news pages and POWER Magazine loaded. I left out the Jan 29 (429 MW) and Apr 16 (412 MW) US data-centre orders because the releases don't name the client. The CMA CGM 34DF engine order "
+ },
+ "Yinson": {
+  "note": "failed: model answer unusable: er, so I left it out. The Agogo charter start (Aug 2025) falls outside the window.\\\"}\",\"ttft_ms\":1269,\"type\":\"result\",\"duration_ms\":26303"
+ },
+ "Zachry": {
+  "added": 2,
+  "checked": "2026-12-19",
+  "dropped": 0,
+  "found": 2,
+  "had": 0,
+  "kinds": {
+   "press": 2
+  },
+  "note": "Web search covered trade press and Zachry's press releases. Zachry is private, so there are no filings. The Duke, NiSource and Lake Charles Methanol II awards are dated Aug–Nov 2025, before the window"
  },
  "thyssenkrupp Uhde": {
   "added": 4,
