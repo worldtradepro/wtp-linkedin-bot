@@ -147,10 +147,26 @@
    ],
    "group": "europe",
    "days": 7
+  },
+  "2026-12-20": {
+   "type": "rank",
+   "no": 7,
+   "file": "top3-africa-007.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@4584e848fbe471ac72f00474a7073483f80343e4/globe/2026-12-20/top3-africa-007.jpg",
+   "postId": "outbox:globe:2026-12-20",
+   "dueAt": "2026-12-20T09:00:00.000Z",
+   "picks": [
+    "Weza Power Burundi Grid",
+    "Brass Gas Processing Plant",
+    "Dangote Gas Turbine Order"
+   ],
+   "group": "africa",
+   "days": 7
   }
  },
- "rankNo": 6,
- "rankIndex": 6,
+ "rankNo": 7,
+ "rankIndex": 9,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -181,6 +197,11 @@
    "Netherton Hub Substations",
    "Wien Energie Wind Farms (16)",
    "Luas Red Line tram order"
+  ],
+  "africa": [
+   "Weza Power Burundi Grid",
+   "Brass Gas Processing Plant",
+   "Dangote Gas Turbine Order"
   ]
  },
  "rankTurns": {
@@ -189,6 +210,7 @@
   "mideast": 1,
   "oilgas": 1,
   "datacenter": 1,
-  "europe": 1
+  "europe": 1,
+  "africa": 1
  }
 }

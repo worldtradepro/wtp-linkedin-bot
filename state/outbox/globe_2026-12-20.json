@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-20",
+ "account": "main",
+ "dueAt": "2026-12-20T09:00:00.000Z",
+ "text": "$1.4bn. This week's biggest Africa deal on our project list.\n\nTop 3, week to 18 Dec:\n\n🥇 Weza Power has begun building a power grid in Burundi. The $1.4bn is the investment planned over the 25-year PPP. The first section is due to open in Q1 2027.\n🥈 Nigeria signed a $500m engineering, procurement and construction contract for the Brass gas plant in Bayelsa, which will process 500m cubic feet of gas a day and include a 140 km pipeline.\n🥉 India's BHEL signed a deal worth up to Rs 2,500 crore (about $280m) to supply 9 gas turbine generator packages to Dangote for fertiliser plants in Nigeria and Ethiopia.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#Africa #projects #infrastructure",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@4584e848fbe471ac72f00474a7073483f80343e4/globe/2026-12-20/top3-africa-007.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-19T05:48:35.320Z",
+ "postId": null
+}
