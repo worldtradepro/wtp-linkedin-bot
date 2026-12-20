@@ -1,5 +1,11 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-20 20:00 UTC - write, model claude-haiku-5-5, rows 3
+{'page unreadable': 1, 'full': 2, 'differ': 2}
+
+- Off-grid Gold Mine Hybrid Power Project (26408) | server None / haiku full | differs: owner [ | Minerals 260], contractors [[] | ['Zenith Energy']]
+- Oman White Hydrogen Exploration Concessions (26404) | server None / haiku full | differs: 
+
 ## 2026-12-20 14:34 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
