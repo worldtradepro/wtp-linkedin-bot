@@ -815,6 +815,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1787770048282-ac20bd9452f1",
       "hash": "fcf815f30b1b3270973ee5ffc2326ca7de0b74c8"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1750074905875-a837f1e9f92e",
+      "hash": "6797b4e1e96cdcd0f5c8a12918eb4a00bcd4c4b0"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1654461339456-66664ede67dd",
+      "hash": "cc734e5713d747f3c784e51ef5e0fe4121f104c8"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-3",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Avenir-orders-LNG-bunkering-duo-in-China.jpg",
+      "hash": "47c3dea2079c9d4a4ed0d3466899cefe828dbfa2"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-4",
+      "url": "https://images.marinelink.com/images/maritime/w800/island-evolution-175737.jpg",
+      "hash": "32b0905165257f67476871eda9dd1f5833256fc3"
     }
   ]
 }
