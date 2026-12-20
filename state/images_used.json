@@ -791,6 +791,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1691927458684-8b30380b9412",
       "hash": "a1c39b9ccbc9362ca247258fe5037578d87800dc"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-1",
+      "url": "https://cdn.equinor.com/images/h61q9gi9/global/d2f58d1449ce7397a46ed9be48f4d3ee08556abf-3840x2160.jpg",
+      "hash": "70b30a72f36f8d580085b33c682eab81f96308be"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-2",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/investor_news_may_2026.pdf-image-001_edited.jpg",
+      "hash": "43355434803970066e442ccd182d9fefd00de158"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1508791290064-c27cc1ef7a9a",
+      "hash": "3b5a7c7010e29283112cc559df6615e21442d0bd"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1787770048282-ac20bd9452f1",
+      "hash": "fcf815f30b1b3270973ee5ffc2326ca7de0b74c8"
     }
   ]
 }
