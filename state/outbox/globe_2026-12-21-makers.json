@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-21-makers",
+ "account": "main",
+ "dueAt": "2026-12-21T09:00:00.000Z",
+ "text": "What does South Korea make most? On our supplier list: marine equipment, with 505 makers.\n\nThe five equipment groups with the most makers in South Korea:\n\n🥇 Marine equipment: 505 makers\n🥈 Pressure vessels: 266 makers\n🥉 Explosion-proof equipment: 226 makers\n4. Industrial valves: 186 makers\n5. Boilers and turbines: 185 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from South Korea?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@d727daf9b671d962dc4bee2f6807d15a0d2015e8/globe/2026-12-21-makers/who-makes-south-korea-009.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-20T06:16:40.821Z",
+ "postId": null
+}

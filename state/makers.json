@@ -1,6 +1,6 @@
 {
- "index": 9,
- "no": 8,
+ "index": 10,
+ "no": 9,
  "runs": {
   "2026-12-06": {
    "type": "makers",
@@ -92,7 +92,17 @@
    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@da03e89dfefe252cbffd99cd431fd73e3356ed7f/globe/2026-12-19-makers/who-makes-power-cables-008.jpg",
    "postId": "outbox:globe:2026-12-19-makers",
    "dueAt": "2026-12-19T09:00:00.000Z"
+  },
+  "2026-12-21": {
+   "type": "makers",
+   "key": "South Korea",
+   "no": 9,
+   "file": "who-makes-south-korea-009.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@d727daf9b671d962dc4bee2f6807d15a0d2015e8/globe/2026-12-21-makers/who-makes-south-korea-009.jpg",
+   "postId": "outbox:globe:2026-12-21-makers",
+   "dueAt": "2026-12-21T09:00:00.000Z"
   }
  },
- "supplierNo": 8
+ "supplierNo": 9
 }
