@@ -767,6 +767,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1792018324918-a59f5afb0340",
       "hash": "c46ab3e61d3d85759becff0dc3f361f65d8b51e6"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-1",
+      "url": "https://www.powermag.com/wp-content/uploads/2026/12/egypt-mega-omterra.jpg",
+      "hash": "8ff29fbed25c131e82432d056e4d94fea098f317"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-2",
+      "url": "https://img.offshore-mag.com/files/base/ebm/os/image/2026/12/6b24ab309b67dfeaa792a03e-phase_2_construction_overview_courtesy_northern_li.png",
+      "hash": "9df12c4324f3e504ea53522cb4ee71cbb0896a66"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-3",
+      "url": "https://www.northernminer.com/wp-content/uploads/2026/12/Grassy-Mountain-in-Soft-Afternoon-Light.jpg",
+      "hash": "9b975be44cc0372865c5be422ca0efbb0c40234b"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1691927458684-8b30380b9412",
+      "hash": "a1c39b9ccbc9362ca247258fe5037578d87800dc"
     }
   ]
 }

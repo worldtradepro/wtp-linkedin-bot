@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-21:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-21T07:00:00.000Z",
+ "text": "🇪🇬 🏗️ Egyptian Electricity Holding Co. turbine O&M for Egypt 14.4 GW gas-fired megaproject\n\nProject snapshot\n📍 Egypt · Power & Transmission\n🏢 Owner: Egyptian Electricity Holding Co.\n⚡ Capacity: 14.4 GW\n💰 Value: EUR 2.7 billion\n🛠️ Contractors: Omterra\n🔧 Stage: Awarded\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: POWER Magazine\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: POWER Magazine\n\n#Infrastructure #PowerTransmission #Egypt",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-21/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-20T09:21:11.812Z",
+ "postId": null
+}
