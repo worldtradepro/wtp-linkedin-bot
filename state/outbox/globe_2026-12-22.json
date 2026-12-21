@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-22",
+ "account": "main",
+ "dueAt": "2026-12-22T09:00:00.000Z",
+ "text": "$466m. This week's biggest clean energy deal on our project list.\n\nTop 3, week to 20 Dec:\n\n🥇 Yanara has closed A$729m (about $466m) of bank debt for Stage 1 of its Mortlake solar and battery project in Victoria. Stage 1 costs about A$1.1bn ($704m).\n🥈 EIB Global signed a $200m loan with Enel Chile. It funds battery storage (400 MW in total) and grid upgrades in the Santiago region.\n🥉 ACWA Power signed a 25-year deal with PLN to sell power from a 100 MW floating solar plant in Central Java. The plant's cost is put at $116m.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#renewables #solar #wind",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@115d041c2d51bb67b4f04dd3ff87f3a14e8f47b2/globe/2026-12-22/top3-clean-008.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-21T06:38:28.218Z",
+ "postId": null
+}

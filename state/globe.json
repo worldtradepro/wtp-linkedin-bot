@@ -163,10 +163,26 @@
    ],
    "group": "africa",
    "days": 7
+  },
+  "2026-12-22": {
+   "type": "rank",
+   "no": 8,
+   "file": "top3-clean-008.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@115d041c2d51bb67b4f04dd3ff87f3a14e8f47b2/globe/2026-12-22/top3-clean-008.jpg",
+   "postId": "outbox:globe:2026-12-22",
+   "dueAt": "2026-12-22T09:00:00.000Z",
+   "picks": [
+    "Mortlake Energy Hub (Stage 1)",
+    "Enel Chile Battery Storage Loan",
+    "Kedungombo Floating Solar"
+   ],
+   "group": "clean",
+   "days": 7
   }
  },
- "rankNo": 7,
- "rankIndex": 9,
+ "rankNo": 8,
+ "rankIndex": 10,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -202,6 +218,11 @@
    "Weza Power Burundi Grid",
    "Brass Gas Processing Plant",
    "Dangote Gas Turbine Order"
+  ],
+  "clean": [
+   "Mortlake Energy Hub (Stage 1)",
+   "Enel Chile Battery Storage Loan",
+   "Kedungombo Floating Solar"
   ]
  },
  "rankTurns": {
@@ -211,6 +232,7 @@
   "oilgas": 1,
   "datacenter": 1,
   "europe": 1,
-  "africa": 1
+  "africa": 1,
+  "clean": 1
  }
 }
