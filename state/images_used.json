@@ -845,6 +845,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1758797849151-1725021be42a",
       "hash": "c0f38225d45ec378fca81a603c895101e31b0a5d"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1750074905392-9426b6aafa17",
+      "hash": "518eb76cc3a4c025ee7369c4794baae4d441a1b1"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1782281851517-901af84b6e3e",
+      "hash": "a257b555af2362b30f609cd798c507cec09a28eb"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1750074905408-db3b0f29202a",
+      "hash": "51521ee6db61b435a259f673219f6119afd9eea4"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-4",
+      "url": "https://images.rigzone.com/images/news/articles/Iraq-Inks-Preliminary-Terms-for-Major-Fields-with-Chevron-ExxonMobil-185335-1200x628.png",
+      "hash": "402dac7fa610957956b9a513ba0eae8f42e654c4"
     }
   ]
 }
