@@ -1,5 +1,34 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-21 23:03 UTC - write, model claude-haiku-5-5, rows 32
+{'page unreadable': 7, 'full': 22, 'differ': 25, 'project_only': 3}
+
+- Thar Coal-to-Fertilizer Project (26654) | server None / haiku full | differs: owner [ | Fauji Fertiliser Company (FFC)], capacity [ | 717,000 tonnes of urea per year], contractors [[] | ['Hualu Engineering & Technology Co.']]
+- Reko Diq Copper-Gold Project (26653) | server None / haiku full | differs: owner [Barrick Mining | Barrick Mining (50%); three Pakistani federal state-owned enterprises (25%); Balochistan Government (25%)]
+- KN Energies Klaipėda CO2 Terminal (26649) | server None / haiku full | differs: capacity [ | 1.35 million tons of CO2 per year (initial phase)]
+- Aduro Netherlands Waste-Plastics Recycling Plant (26648) | server None / haiku full | differs: 
+- BRPL/BYPL Seasonal Solar + BESS Procurement (26640) | server None / haiku full | differs: 
+- CPWD Rooftop Solar Systems, New Delhi Government Complexes (26639) | server None / haiku full | differs: 
+- Skipper T&D Orders including Three Indian Transmission Lines (26638) | server None / haiku project_only | differs: contractors [['Skipper'] | ['Skipper Limited']]
+- Uttar Pradesh 600 MW Solar with Battery Storage (26637) | server None / haiku project_only | differs: capacity [600 MW | 600 MW solar PV with 275 MW/550 MWh BESS], contractors [['Sterling and Wilson'] | ['Sterling and Wilson Renewable Energy Limited']]
+- Hainan Zhonglin Shipping Ultramax Bulk Carrier Newbuild Pair (26625) | server None / haiku full | differs: capacity [64,500 dwt | 2 x 64,500 dwt]
+- Meteoric Resources Rare Earths Project (Brazil) (26622) | server None / haiku full | differs: 
+- Mt Bundy Gold Project Comminution Equipment Order (26617) | server None / haiku full | differs: contractors [['Metso'] | ['Metso', 'Delonix Solutions']]
+- Liberia multi-hundred-megawatt generation tender (26615) | server None / haiku full | differs: 
+- Equinor 10-year gas supply to France (Eni) (26614) | server None / haiku full | differs: capacity [ | about 18 TWh (1.6 bcm) of gas per year], contractors [['Equinor'] | ['Equinor ASA']]
+- Langh Ship LNG dual-fuel dry cargo vessel newbuilds (26612) | server None / haiku full | differs: 
+- Rio Grande LNG Trains 4 and 5 (26611) | server None / haiku full | differs: event_type [Equipment/vessel order | Award]
+- ONGC Offshore Vessel Procurement Programme (26607) | server None / haiku project_only | differs: capacity [ | 25 offshore vessels]
+- SOCAR Sumgayit Integrated Refinery-Petrochemical Project (26604) | server None / haiku full | differs: capacity [ | Comparable to existing Heydar Aliyev refinery (no figure given)]
+- Alexandroupolis LNG cargo supply to Bulgargaz (26599) | server None / haiku full | differs: owner [ | Bulgargaz], capacity [ | two LNG cargoes], contractors [[] | ['Equinor']]
+- Dioriga Gas FSRU LNG import project (26598) | server None / haiku full | differs: 
+- Lambda Red Clay Data Center Campus (26588) | server None / haiku full | differs: value [USD 33 billion | USD 33.1 billion]
+- FERC-authorized US gas pipeline projects (three) (26586) | server None / haiku full | differs: owner [ | Energy Transfer LP (Transwestern Pipeline Co.); Columbia; Enbridge Inc.], capacity [ | Green Chile: up to 400,000 Dth/d; 24-in. lateral, 17.77 miles]
+- Metis Energy Northern NSW Solar and Battery Project (26576) | server None / haiku full | differs: owner [Metis Energy | Metis Energy (via subsidiary Athena Energy)], capacity [200 MW | 200 MW solar; battery up to 150 MW with two hours of storage]
+- Australian Pumped Hydro Project (Federal Top-Up) (26575) | server None / haiku full | differs: value [100 million | AUD 100 million], financiers [['Australian federal government'] | ['Northern Australia Infrastructure Facility (NAIF)']]
+- Energos FSRU conversion (26566) | server None / haiku full | differs: contractors [['Nord Gas Solutions'] | ['Nord Gas Solutions (formerly Wartsila Gas Solutions)', 'Hanwha Power']]
+- Beaver Valley Xe-100 Nuclear SMR Project (26557) | server None / haiku full | differs: owner [Vistra; X-energy | Vistra], capacity [960 MW | 960 MW (12 Xe-100 units)], event_type [Offtake/Supply agreement | Study/FEED]
+
 ## 2026-12-21 17:55 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
