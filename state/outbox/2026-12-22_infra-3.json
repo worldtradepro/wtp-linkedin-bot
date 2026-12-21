@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-22:infra-3",
+ "account": "infra",
+ "dueAt": "2026-12-22T13:00:00.000Z",
+ "text": "🇩🇪 🏗️ Flower signs 96 MW battery energy storage offtake in Germany\n\nUniper agreed a seven-year virtual toll with battery developer Flower, covering 96 MW of storage capacity in Germany from April 2028.\n\nProject snapshot\n📍 Germany · Battery Storage\n🏢 Owner: Flower\n⚡ Capacity: 96 MW\n🔧 Stage: Awarded\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: Rigzone\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: rigzone\n\n#EnergyStorage #Infrastructure #BatteryStorage #Germany",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-22/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-21T10:31:50.390Z",
+ "postId": null
+}

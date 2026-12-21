@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-20",
-      "id": "infra-2",
-      "url": "https://www.africa-energy.com/storage/93810/PresidentChapo.jpg",
-      "hash": "6dc76961c9dc6e705d498fbb30edc8b08cd745cc"
-    },
-    {
-      "date": "2026-11-20",
-      "id": "infra-3",
-      "url": "https://corescientific.com/wp-content/uploads/2025/04/Muskogee-1024x576.jpg",
-      "hash": "3d72ea6f5ff5be8ef290b3a708c915cd535f12f8"
-    },
-    {
-      "date": "2026-11-20",
-      "id": "infra-4",
-      "url": "https://www.canadianminingjournal.com/wp-content/uploads/2024/07/First-Phosphate-chief-geo-Gilles-Laverdiere-677x437-1.jpeg",
-      "hash": "177dc744d047be581e9c62616a22b795b8042c9f"
-    },
-    {
       "date": "2026-11-21",
       "id": "infra-1",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/A_section_of_Standard_Railway_Gauge%2C_Ngoroi%2C_Kenya.jpg",
@@ -839,6 +821,30 @@
       "id": "infra-4",
       "url": "https://images.marinelink.com/images/maritime/w800/island-evolution-175737.jpg",
       "hash": "32b0905165257f67476871eda9dd1f5833256fc3"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-1",
+      "url": "https://reneweconomy.com.au/wp-content/uploads/2026/08/DJI_20250521141029_0055_D.jpg",
+      "hash": "c93d5f1ff4df2f6d719aa792d62ccb150f3e5c65"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-2",
+      "url": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797768948-1797768948-0oerdhlrhfgb.jpg",
+      "hash": "3eb6dfccf686cf067c5405729bc1cf07f342c3e6"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-3",
+      "url": "https://images.rigzone.com/images/news/articles/Uniper-Secures-7Year-Energy-Storage-Toll-with-Flower-185319-1200x628.png",
+      "hash": "31d8b2b44df5c48dfe54a6d4b7df29d013037123"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1758797849151-1725021be42a",
+      "hash": "c0f38225d45ec378fca81a603c895101e31b0a5d"
     }
   ]
 }
