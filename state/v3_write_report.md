@@ -1,5 +1,30 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-22 21:29 UTC - write, model claude-haiku-5-5, rows 23
+{'page unreadable': 2, 'full': 19, 'differ': 21, 'project_only': 1, 'limited': 1}
+
+- Molyhil Tungsten Project (26896) | server None / haiku full | differs: event_type [Offtake/Supply agreement | Other]
+- Butcherbird Expansion Project (26895) | server None / haiku full | differs: capacity [ | 1.1 million tonnes per annum of manganese concentrate (target)], financiers [['Northern Australia Infrastructure Facility'] | ['Northern Australia Infrastructure Facility (NAIF)']]
+- Sunday Creek Gold-Antimony Project (26894) | server None / haiku full | differs: value [USD 160 million | USD 175 million]
+- Satpura Floating Solar Project (26887) | server None / haiku full | differs: capacity [2 MW | ]
+- PM Surya Ghar Delhi Rooftop Solar (26886) | server None / haiku full | differs: 
+- Vizhinjam Ship-to-Ship LNG Bunkering Facility (26885) | server None / haiku full | differs: 
+- APTRANSCO 21-Unit Auto Transformer Order (26884) | server None / haiku project_only | differs: owner [APTRANSCO | Transmission Corporation of Andhra Pradesh Ltd (APTRANSCO)], capacity [3,360 MVA | 21 x 160 MVA, 220/132 kV auto transformers (3,360 MVA total)], event_type [Equipment/vessel order | Award], contractors [['Atlanta Electricals'] | ['Atlanta Electricals Ltd']]
+- Bahrah Oil Field Development (26883) | server None / haiku full | differs: owner [Kuwait Oil Company | Kuwait Oil Company (KOC)], capacity [145,000 bpd | Production target of about 145,000 barrels per day]
+- Nacala Grain Terminal (26874) | server None / haiku full | differs: owner [ | Private-sector investor (not named)]
+- Langh Ship multipurpose vessel newbuilds at Guangji shipyard (26871) | server None / haiku full | differs: capacity [7,800 dwt per vessel (3 vessels) | Three 7,800 dwt multipurpose vessels]
+- Central Group MR product tanker newbuilds at Guangzhou Shipyard International (26870) | server None / haiku full | differs: owner [Central Group | Central Group (Evangelos Pistiolis)], capacity [50,000 dwt per vessel (4 vessels) | Four 50,000 dwt MR product tankers], contractors [['Guangzhou Shipyard International (GSI)', 'China Shipbuilding Trading Co. (CSSC)'] | ['Guangzhou Shipyard International (GSI)', 'CSSC Ganghang (Guangdong) Shipbuilding', 'China Shipbuilding Trading Co.']]
+- Hubei Electric Bulker Newbuild Deal (26869) | server None / haiku full | differs: capacity [3,000-tonne | Up to 20 battery-swappable 3,000-tonne inland bulkers (2 firm, 4 options, 14 under LOI)], contractors [['Hubei Guangji Green Energy Shipbuilding'] | ['Hubei Guangji Green Energy Shipbuilding', 'Wuhan Weimai New Energy Power']]
+- Mali Utility-Scale Power Plant (26865) | server None / haiku limited | differs: event_type [Financing | ]
+- Buciumi Battery Energy Storage System (26863) | server None / haiku full | differs: value [ | EUR 52 million], contractors [[] | ['Enspired', 'Alive Capital']]
+- Tangkulo Gas Development (26862) | server None / haiku full | differs: capacity [ | 80-100 MMcfd gas and 2,000 bpd condensate (estimated well capacity)]
+- Revithoussa LNG Terminal Regasification Capacity (26859) | server None / haiku full | differs: event_type [Offtake/Supply agreement | Other]
+- TAQA Bratani UK North Sea decommissioning campaign (26853) | server None / haiku full | differs: contractors [['DOF (UK subsea arm)'] | ['DOF']]
+- Wadi Dayqah Pumped Hydropower Storage (26844) | server None / haiku full | differs: capacity [ | about 2,000 MW; about 18,000 MWh storage], value [ | OMR 1.36 billion]
+- VNI West Transmission Line (26835) | server None / haiku full | differs: 
+- Rio Grande LNG Terminal (26825) | server None / haiku full | differs: 
+- Donaustadt Deep Geothermal Plant (deeeep II) (26812) | server None / haiku full | differs: capacity [up to 70 megawatts | up to 70 MW thermal]
+
 ## 2026-12-22 15:53 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
