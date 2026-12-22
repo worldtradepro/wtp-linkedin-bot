@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-23:infra-3",
+ "account": "infra",
+ "dueAt": "2026-12-23T13:00:00.000Z",
+ "text": "🇱🇷 🏗️ Government of Liberia seeks bids for multi-hundred-megawatt generation\n\nLiberia's government is preparing a tender open to private investors for multi-hundred-megawatt power generation.\n\nProject snapshot\n📍 Liberia · Power & Transmission\n🏢 Owner: Government of Liberia\n⚡ Capacity: multi-hundred-megawatt\n🔧 Stage: In tender\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: Africa Energy Intelligence\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: African Energy\n\n#Infrastructure #PowerTransmission #Liberia",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-23/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-22T10:09:26.275Z",
+ "postId": null
+}

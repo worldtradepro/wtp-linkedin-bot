@@ -1,171 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-21",
-      "search": "brave",
-      "checked": 7,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Hindustan Zinc Metal Production Expansion",
-          "result": "news e-mj.com: picture rejected (shape / text / not a photo)"
-        },
-        {
-          "rank": 2,
-          "project": "Muir Mhòr Floating Wind Farm",
-          "result": "news splash247.com: picture rejected (shape / text / not a photo)"
-        },
-        {
-          "rank": 3,
-          "project": "Jacktel Takeover Bid",
-          "result": "news splash247.com: no lead picture"
-        },
-        {
-          "rank": 4,
-          "project": "Uganda Standard Gauge Railway",
-          "result": "photo: Commons photo (A section of Standard Railway Gauge, Ngoroi, Kenya, CC BY-SA 4.0)"
-        },
-        {
-          "rank": 5,
-          "project": "Finnish Green Hydrogen E-Methane Plant",
-          "result": "photo: news photo (Hydrogen Europe, hydrogeneurope.eu)"
-        },
-        {
-          "rank": 6,
-          "project": "Dodecanese Islands Mainland Interconnector",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 7,
-          "project": "Advantage VLCC Newbuild Pair",
-          "result": "news splash247.com: no lead picture"
-        },
-        {
-          "rank": 8,
-          "project": "Venture Global – China Gas LNG Supply Expansion",
-          "result": "photo: news photo (offshore-energy, offshore-energy.biz)"
-        },
-        {
-          "rank": 9,
-          "project": "Woodside–Trafigura LNG Supply Agreement",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Track renewal to lift speed restrictions on line 316, Reghin – Târgu Mureș – Luduș, km 249+100–323+400",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Extension of Quay 9 and infill of Quay 8 to create a new multipurpose esplanade at the Port of Málaga",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "ERTMS Level 2 (ETCS/GSM-R or FRMCS) on Ruse–Kaspichan rail section: design, supply, construction, commissioning",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Design, Supply and Installation of Transformers and Equipments for Substation in Southern Region (Saphaothong, Banna and Pakbo)",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Spennymoor 400kV",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "ONGC Pipeline Replacement Project X (PRP-X)",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "NTPC Battery Storage Project Transformer Order",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Construction of Service Reservoirs, Solar Power Plants and Upgrading of Pumping Stations in Blantyre",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Finishing and commissioning of the new Maradit Refrigerated Slaughterhouse (AFRIM)",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "District-heating 15 MW wood-chip boiler plant – supply and installation",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Tata Steel Kalinganagar H2Gen Hydrogen Unit",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Sea Lion Oil Development",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "H2Datacenter pilot (Datco Chile)",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Muntanga Uranium Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Wyoming Intertie",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "North-Eastern Nigeria Power Plant Restart",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Starbase Data Center and Gas Power Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Cape Station Geothermal Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Lekki Refinery Complex Expansion",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "DMRC ISTS Solar with BESS Power Procurement",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "thyssenkrupp nucera Portugal Cell Assembly Site",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Uganda Standard Gauge Railway (photo)",
-        "infra-2: Finnish Green Hydrogen E-Methane Plant (photo)",
-        "infra-3: Dodecanese Islands Mainland Interconnector (deep card)",
-        "infra-4: Venture Global – China Gas LNG Supply Expansion (photo)"
-      ]
-    },
-    {
       "date": "2026-11-22",
       "deepKind": "packages",
       "search": "brave",
@@ -5014,6 +4849,174 @@
         "infra-2: Evacuation of gas pipelines, flaring of residual gas and inerting of pipelines: MIDAL Reckrod-Wirtheim (photo)",
         "infra-3: Gas mains maintenance: ordinary and extraordinary works on methane and LPG networks, emergency support (photo)",
         "infra-4: Three southern Iraq oilfields development (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 7,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Energy storage system components for MEE ELKO project at ENEA Wytwarzanie, Świerże Górne",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "FERC-authorized US gas pipeline projects (three)",
+          "result": "photo: stock photo (natural gas plant)"
+        },
+        {
+          "rank": 3,
+          "project": "Beaver Valley Xe-100 Nuclear SMR Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Australian Pumped Hydro Project (Federal Top-Up)",
+          "result": "photo: official photo (financier: NAIF, naif.gov.au)"
+        },
+        {
+          "rank": 5,
+          "project": "Liberia multi-hundred-megawatt generation tender",
+          "result": "photo: news photo (African Energy, africa-energy.com)"
+        },
+        {
+          "rank": 6,
+          "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Mt Bundy Gold Project Comminution Equipment Order",
+          "result": "photo: stock photo (mining excavator)"
+        },
+        {
+          "rank": 8,
+          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "Construction of MV/LV overhead-underground power lines (TG) and planned renovation",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Metis Energy Northern NSW Solar and Battery Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Lambda Red Clay Data Center Campus",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Dioriga Gas FSRU LNG import project",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Meteoric Resources Rare Earths Project (Brazil)",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Aduro Netherlands Waste-Plastics Recycling Plant",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "KN Energies Klaipėda CO2 Terminal",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Thar Coal-to-Fertilizer Project",
+          "result": "no deep card: value found in source; owner found; only 1 priced projects to compare"
+        },
+        {
+          "rank": 17,
+          "project": "Offshore services – Notice regarding the call for applications under the competitive tendering procedure for the private construction and operation of installations for the production of electricity from renewable energy sources in lot I of the Princess E",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Energos FSRU conversion",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Alexandroupolis LNG cargo supply to Bulgargaz",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Rio Grande LNG Trains 4 and 5",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Langh Ship LNG dual-fuel dry cargo vessel newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Equinor 10-year gas supply to France (Eni)",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Hainan Zhonglin Shipping Ultramax Bulk Carrier Newbuild Pair",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "GEO Well: wireline and minicoil services for well intervention and integrity measurements",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Parts of electricity distribution or control apparatus",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Maintenance dredging, Elbe 2027 / 2029",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Weza Power Burundi Electricity Distribution Grid",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Bridge DC and Itochu Japan Data Center Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Design, supply and testing of cabinets for control-command equipment, HTB transmission substations",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Skandi Installer Subsea Construction Support Contract",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: FERC-authorized US gas pipeline projects (three) (photo)",
+        "infra-2: Australian Pumped Hydro Project (Federal Top-Up) (photo)",
+        "infra-3: Liberia multi-hundred-megawatt generation tender (photo)",
+        "infra-4: Mt Bundy Gold Project Comminution Equipment Order (photo)"
       ]
     }
   ]

@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-21",
-      "id": "infra-1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/A_section_of_Standard_Railway_Gauge%2C_Ngoroi%2C_Kenya.jpg",
-      "hash": "715e18d3ba22d75a255605429e2898eca61fe05a"
-    },
-    {
-      "date": "2026-11-21",
-      "id": "infra-2",
-      "url": "https://hydrogeneurope.eu/wp-content/uploads/2026/11/ren-gas-small.jpg",
-      "hash": "0c70154e7a2b8d5e40d5f925653a30b4423a5105"
-    },
-    {
-      "date": "2026-11-21",
-      "id": "infra-4",
-      "url": "https://www.offshore-energy.biz/api/media/file/_2Fapi_2Fmedia_2Ffile_2Fwp-import-1784730228845-1024x746-1024x746.png",
-      "hash": "4a88ca542963429fbb6bc76137e5085a30b7e37c"
-    },
-    {
       "date": "2026-11-22",
       "id": "infra-1",
       "url": "https://images.unsplash.com/photo-1565085360602-de694f1d7650",
@@ -869,6 +851,30 @@
       "id": "infra-4",
       "url": "https://images.rigzone.com/images/news/articles/Iraq-Inks-Preliminary-Terms-for-Major-Fields-with-Chevron-ExxonMobil-185335-1200x628.png",
       "hash": "402dac7fa610957956b9a513ba0eae8f42e654c4"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1750074905922-9634c396959a",
+      "hash": "78726ab0be57d0b20c964fa11910b98eb650a1a6"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-2",
+      "url": "https://cdn.naif.gov.au/media/wgwn0lsu/dji_0444-web.jpg",
+      "hash": "9914fab7f76d890d751924a4b98bc7d13f183c6c"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-3",
+      "url": "https://www.africa-energy.com/storage/95292/Mt-Coffee-After-800x468.png",
+      "hash": "bc0a1819295361edb8dc8f0aa5dce0be022b6b11"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1659291457280-fd45ae5a948d",
+      "hash": "2bbaa3e6ae25d469ff017ba008b907a58a5d7b9f"
     }
   ]
 }
