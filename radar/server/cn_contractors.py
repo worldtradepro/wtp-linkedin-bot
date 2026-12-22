@@ -74,7 +74,7 @@ COMPANIES = [
     ("603698", "9900023661", "Changzheng Engineering (CALT)"),
 ]
 
-KEEP = re.compile(r"经营情况|经营数据|重大合同|重大项目|中标|签订|签署|总承包|EPC|新签")
+KEEP = re.compile(r"经营情况|经营数据|重大合同|重大项目|中标|签订|签署|签约|总承包|EPC|新签")
 DROP = re.compile(r"担保|回购|董事会|监事会|利润分配|业绩说明|激励|权益分派|股东|债券|票据|募集|关联交易|会计|审计|内部控制|章程|"
                   r"独立董事|法律意见|评估报告|ESG|社会责任|摘要|框架协议|战略合作")
 MAX_TEXT = 14000
@@ -254,7 +254,7 @@ def _cny_rate() -> float:
         return 7.1
 
 
-def collect(date_str: str, data_dir: str, lookback_days: int = 4, dry_run: bool = False) -> list:
+def collect(date_str: str, data_dir: str, lookback_days: int = 7, dry_run: bool = False) -> list:
     """Rows for announcements first seen on date_str (re-runs on the same day give the same rows)."""
     seen_path, cache_path = os.path.join(data_dir, "cn_seen.json"), os.path.join(data_dir, "cn_cache.json")
     seen, cache = ({} if dry_run else _load(seen_path, {})), _load(cache_path, {})
