@@ -875,6 +875,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1659291457280-fd45ae5a948d",
       "hash": "2bbaa3e6ae25d469ff017ba008b907a58a5d7b9f"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-1",
+      "url": "https://www.pv-magazine-australia.com/wp-content/uploads/2025/05/Wellington-4-scaled-1.jpg",
+      "hash": "7fddb304b5648192ea974a3f44d14311b58ec78e"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1784911543605-a4090507bed0",
+      "hash": "acb61659121b11df2a632ff8d7aa2626439c5b68"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-3",
+      "url": "https://www.northernminer.com/wp-content/uploads/2026/12/caldeira.png",
+      "hash": "23d7c61a7809626b89d8095bfa604a80f75b897b"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "infra-4",
+      "url": "https://www.chemengonline.com/wp-content/uploads/2026/12/coperion-aduro.jpeg",
+      "hash": "42e43d7eefbb54ebcd8364438bb38d6feaf3cf3b"
     }
   ]
 }

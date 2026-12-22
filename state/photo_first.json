@@ -4857,7 +4857,7 @@
       "deepKind": "",
       "mainLayout": "",
       "search": "brave",
-      "checked": 7,
+      "checked": 10,
       "photos": 4,
       "deep": 0,
       "candidates": [
@@ -4868,155 +4868,155 @@
         },
         {
           "rank": 2,
-          "project": "FERC-authorized US gas pipeline projects (three)",
-          "result": "photo: stock photo (natural gas plant)"
-        },
-        {
-          "rank": 3,
           "project": "Beaver Valley Xe-100 Nuclear SMR Project",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 4,
-          "project": "Australian Pumped Hydro Project (Federal Top-Up)",
-          "result": "photo: official photo (financier: NAIF, naif.gov.au)"
-        },
-        {
-          "rank": 5,
-          "project": "Liberia multi-hundred-megawatt generation tender",
-          "result": "photo: news photo (African Energy, africa-energy.com)"
-        },
-        {
-          "rank": 6,
+          "rank": 3,
           "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
+          "rank": 4,
+          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Construction of MV/LV overhead-underground power lines (TG) and planned renovation",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Metis Energy Northern NSW Solar and Battery Project",
+          "result": "photo: news photo (pv magazine Australia, pv-magazine-australia.com)"
+        },
+        {
           "rank": 7,
-          "project": "Mt Bundy Gold Project Comminution Equipment Order",
-          "result": "photo: stock photo (mining excavator)"
+          "project": "Lambda Red Clay Data Center Campus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 8,
-          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
-          "result": "not checked"
+          "project": "Dioriga Gas FSRU LNG import project",
+          "result": "photo: stock photo (lng tanker)"
         },
         {
           "rank": 9,
-          "project": "Construction of MV/LV overhead-underground power lines (TG) and planned renovation",
-          "result": "not checked"
+          "project": "Meteoric Resources Rare Earths Project (Brazil)",
+          "result": "photo: news photo (The Northern Miner, northernminer.com)"
         },
         {
           "rank": 10,
-          "project": "Metis Energy Northern NSW Solar and Battery Project",
-          "result": "not checked"
+          "project": "Aduro Netherlands Waste-Plastics Recycling Plant",
+          "result": "photo: news photo (Chemical Engineering, chemengonline.com)"
         },
         {
           "rank": 11,
-          "project": "Lambda Red Clay Data Center Campus",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Dioriga Gas FSRU LNG import project",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Meteoric Resources Rare Earths Project (Brazil)",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Aduro Netherlands Waste-Plastics Recycling Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
           "project": "KN Energies Klaipėda CO2 Terminal",
           "result": "not checked"
         },
         {
-          "rank": 16,
+          "rank": 12,
           "project": "Thar Coal-to-Fertilizer Project",
           "result": "no deep card: value found in source; owner found; only 1 priced projects to compare"
         },
         {
-          "rank": 17,
+          "rank": 13,
           "project": "Offshore services – Notice regarding the call for applications under the competitive tendering procedure for the private construction and operation of installations for the production of electricity from renewable energy sources in lot I of the Princess E",
           "result": "not checked"
         },
         {
-          "rank": 18,
+          "rank": 14,
           "project": "Energos FSRU conversion",
           "result": "not checked"
         },
         {
-          "rank": 19,
+          "rank": 15,
           "project": "Alexandroupolis LNG cargo supply to Bulgargaz",
           "result": "not checked"
         },
         {
-          "rank": 20,
+          "rank": 16,
           "project": "Rio Grande LNG Trains 4 and 5",
           "result": "not checked"
         },
         {
-          "rank": 21,
+          "rank": 17,
           "project": "Langh Ship LNG dual-fuel dry cargo vessel newbuilds",
           "result": "not checked"
         },
         {
-          "rank": 22,
+          "rank": 18,
           "project": "Equinor 10-year gas supply to France (Eni)",
           "result": "not checked"
         },
         {
-          "rank": 23,
+          "rank": 19,
           "project": "Hainan Zhonglin Shipping Ultramax Bulk Carrier Newbuild Pair",
           "result": "not checked"
         },
         {
-          "rank": 24,
+          "rank": 20,
+          "project": "Reko Diq Copper-Gold Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
           "project": "GEO Well: wireline and minicoil services for well intervention and integrity measurements",
           "result": "not checked"
         },
         {
-          "rank": 25,
+          "rank": 22,
           "project": "Parts of electricity distribution or control apparatus",
           "result": "not checked"
         },
         {
-          "rank": 26,
+          "rank": 23,
           "project": "Maintenance dredging, Elbe 2027 / 2029",
           "result": "not checked"
         },
         {
-          "rank": 27,
+          "rank": 24,
           "project": "Weza Power Burundi Electricity Distribution Grid",
           "result": "not checked"
         },
         {
-          "rank": 28,
+          "rank": 25,
           "project": "Bridge DC and Itochu Japan Data Center Development",
           "result": "not checked"
         },
         {
-          "rank": 29,
+          "rank": 26,
           "project": "Design, supply and testing of cabinets for control-command equipment, HTB transmission substations",
           "result": "not checked"
         },
         {
-          "rank": 30,
+          "rank": 27,
           "project": "Skandi Installer Subsea Construction Support Contract",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Radiant Kaleidos Microreactor",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Plant Design, Supply, Installation, Test and, Commissioning of New Shashemane II 230/132/33/15kV, Bale Robe 132/33/15kV, Bensa Daye 132/33kV, Durame 132/15kV Substations and addition of one 132/15kV, 31.5MVA transformer at Hallaba substation",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "High-voltage cables – GENUDBUD framework agreement",
           "result": "not checked"
         }
       ],
       "kept": [
-        "infra-1: FERC-authorized US gas pipeline projects (three) (photo)",
-        "infra-2: Australian Pumped Hydro Project (Federal Top-Up) (photo)",
-        "infra-3: Liberia multi-hundred-megawatt generation tender (photo)",
-        "infra-4: Mt Bundy Gold Project Comminution Equipment Order (photo)"
+        "infra-1: Metis Energy Northern NSW Solar and Battery Project (photo)",
+        "infra-2: Dioriga Gas FSRU LNG import project (photo)",
+        "infra-3: Meteoric Resources Rare Earths Project (Brazil) (photo)",
+        "infra-4: Aduro Netherlands Waste-Plastics Recycling Plant (photo)"
       ]
     }
   ]
