@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-23-makers",
+ "account": "main",
+ "dueAt": "2026-12-23T09:00:00.000Z",
+ "text": "Who makes solar panels? China leads our supplier list with 2,261 makers.\n\nSolar modules and inverters: 9,162 companies in 104 countries on our list. The five countries with the most makers:\n\n🥇 China: 2,261 makers, 2,391 companies in all\n🥈 India: 779 makers, 1,152 companies in all\n🥉 United States: 452 makers, 725 companies in all\n4. Germany: 263 makers, 526 companies in all\n5. Italy: 171 makers, 237 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy solar panels from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@7a7c9169d2ee4bcf8c146e7e2e2e7ff931f58bdd/globe/2026-12-23-makers/who-makes-solar-panels-010.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-22T07:31:27.974Z",
+ "postId": null
+}
