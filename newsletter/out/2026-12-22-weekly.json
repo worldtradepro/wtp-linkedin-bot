@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "edition": "weekly",
+  "skip": false,
+  "subject": "US$692m award: Parts of electricity distribution or control…",
+  "preview": "315 new projects in 91 countries · 37 tenders · 179 awards · 188 trade-flow signals, 25 critical",
+  "counts": {
+    "epc": 315,
+    "tenders": 37,
+    "awards": 179,
+    "flow": 188,
+    "critical": 25,
+    "calls": 9,
+    "calendar": 0,
+    "notes": true,
+    "sectors": [
+      "energy:133",
+      "power:94",
+      "metals:22",
+      "agri:5",
+      "chem:5",
+      "infra:9",
+      "shipping:45",
+      "recycling:2"
+    ]
+  }
+}

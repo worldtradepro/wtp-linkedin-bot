@@ -104,5 +104,12 @@
     "failed": 0,
     "at": "2026-12-15T19:37:31.325Z",
     "subject": "US$9.1bn award: Sigalda Extension HEP Generating Unit"
+  },
+  "2026-12-22-weekly": {
+    "done": true,
+    "sent": 51,
+    "failed": 0,
+    "at": "2026-12-22T06:47:20.896Z",
+    "subject": "US$692m award: Parts of electricity distribution or control…"
   }
 }
