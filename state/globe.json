@@ -179,10 +179,26 @@
    ],
    "group": "clean",
    "days": 7
+  },
+  "2026-12-24": {
+   "type": "rank",
+   "no": 9,
+   "file": "top3-mining-009.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bb27371dd07e72d4dade728b52ce5228a6d254e2/globe/2026-12-24/top3-mining-009.jpg",
+   "postId": "outbox:globe:2026-12-24",
+   "dueAt": "2026-12-24T09:00:00.000Z",
+   "picks": [
+    "Nolans Rare Earths Project",
+    "POSCO Future M anode supply deal",
+    "Sunday Creek Gold-Antimony"
+   ],
+   "group": "mining",
+   "days": 7
   }
  },
- "rankNo": 8,
- "rankIndex": 10,
+ "rankNo": 9,
+ "rankIndex": 11,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -223,6 +239,11 @@
    "Mortlake Energy Hub (Stage 1)",
    "Enel Chile Battery Storage Loan",
    "Kedungombo Floating Solar"
+  ],
+  "mining": [
+   "Nolans Rare Earths Project",
+   "POSCO Future M anode supply deal",
+   "Sunday Creek Gold-Antimony"
   ]
  },
  "rankTurns": {
@@ -233,6 +254,7 @@
   "datacenter": 1,
   "europe": 1,
   "africa": 1,
-  "clean": 1
+  "clean": 1,
+  "mining": 1
  }
 }

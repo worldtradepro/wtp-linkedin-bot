@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-24",
+ "account": "main",
+ "dueAt": "2026-12-24T09:00:00.000Z",
+ "text": "$1.1bn. This week's biggest mining deal on our project list.\n\nTop 3, week to 22 Dec:\n\n🥇 Arafura gave the site earthworks contract for its Nolans rare earths project to Q Birt. The project costs about $1.1bn (A$1.6bn) in total. The contract's own value was not shared.\n🥈 POSCO Future M signed a long-term supply deal for anode material (used in batteries) worth about $285m (420bn won) with a global battery maker; the buyer's name is not public.\n🥉 Southern Cross Gold has raised US$160m in share placements for its Sunday Creek project in Victoria. A further US$15m is due in early January 2027, for a total of US$175m.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#mining #metals #projects",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bb27371dd07e72d4dade728b52ce5228a6d254e2/globe/2026-12-24/top3-mining-009.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-23T06:35:19.486Z",
+ "postId": null
+}
