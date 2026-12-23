@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-22",
-      "id": "infra-1",
-      "url": "https://images.unsplash.com/photo-1565085360602-de694f1d7650",
-      "hash": "1aeb514fd7c3e7afd48576a7b7dcf18b6c3466e4"
-    },
-    {
-      "date": "2026-11-22",
-      "id": "infra-2",
-      "url": "https://constructionreviewonline.com/wp-content/uploads/2026/11/Hallsville-Gas-Power-Plant3.jpg",
-      "hash": "2b19f59805e3c111b1197705477fcf7516637f54"
-    },
-    {
-      "date": "2026-11-22",
-      "id": "infra-3",
-      "url": "https://images.unsplash.com/photo-1763824391183-931ce7101902",
-      "hash": "5be86c79d4a4bffd03c8649643b490267ce10ae4"
-    },
-    {
       "date": "2026-11-23",
       "id": "infra-1",
       "url": "https://img.ogj.com/files/base/ebm/ogj/image/2026/11/6b008638961d6e8b66422427-exxonmobil_angola_image_11202026.png",
@@ -899,6 +881,30 @@
       "id": "infra-4",
       "url": "https://www.chemengonline.com/wp-content/uploads/2026/12/coperion-aduro.jpeg",
       "hash": "42e43d7eefbb54ebcd8364438bb38d6feaf3cf3b"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "infra-1",
+      "url": "https://www.omv.com/images/2RWNTof3L1KqCizmtno1KH6In3DUw6H9F19Hz4s8bMc/c:6169:3238.725:fp:0.500:0.500/resize:fill-down:1200:630/quality:75/plain/local:///2026/12/9e789b4a-4867-00f8-449e-cb7dfaa59c29/Geothermie-Bohrstart-DSC07589-full.JPG@webp",
+      "hash": "86d55944a2a93d0be3cc8cc4fd083d780d39ebbd"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1748381837670-384f5523fe2b",
+      "hash": "ec8bd75c6fbf8ac59564909ddf10e822fa23f89d"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1661855126205-212f3db407f4",
+      "hash": "f56b917b0f970e5bd8e6727f2c9b56bbf881edc4"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1645736315000-6f788915923b",
+      "hash": "227336f346cc724ba6b614d9281779a68219bf18"
     }
   ]
 }

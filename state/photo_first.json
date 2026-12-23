@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-22",
-      "deepKind": "packages",
-      "search": "brave",
-      "checked": 8,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Muir Mhòr Floating Wind Farm",
-          "result": "photo: stock photo (wind turbines)"
-        },
-        {
-          "rank": 2,
-          "project": "Jacktel Takeover Bid",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 3,
-          "project": "Advantage VLCC Newbuild Pair",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 4,
-          "project": "US Electric Cooperative Fuel Cell Installation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 5,
-          "project": "Design, Supply and Installation of Transformers and Equipments for Substation in Southern Region (Saphaothong, Banna and Pakbo)",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 6,
-          "project": "Spennymoor 400kV",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "Hallsville Gas Power Plant",
-          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
-        },
-        {
-          "rank": 8,
-          "project": "Tata Steel Kalinganagar H2Gen Hydrogen Unit",
-          "result": "photo: stock photo (open pit mine)"
-        },
-        {
-          "rank": 9,
-          "project": "Sea Lion Oil Development",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "H2Datacenter pilot (Datco Chile)",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 11,
-          "project": "Muntanga Uranium Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Wyoming Intertie",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Block 15 Lifespan Extension",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Kurmuk Gold Mine",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "WBSEDCL 1,750 MW Renewable Power Supply Contract",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "VOC Port Container Terminal Outer Harbour Works",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "MM-EPIC2 subsea pipeline, power cables and umbilicals project, Qatar",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Lekki Refinery Complex Expansion",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "DMRC ISTS Solar with BESS Power Procurement",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "thyssenkrupp nucera Portugal Cell Assembly Site",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Olam Agri Integrated Feed Mill, Ogwashi-Uku",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "LNG Canada Phase 2 Storage Tank",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Ichthys LNG Phase 2c Part 1",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Kucing Liar Underground Mine Complex",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Carnival Dual-Fuel Cruise Ship Newbuilds",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Los Santos Tungsten Tailings Retreatment",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Retelit Data Centers Sale",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Aqaba-Amman Water Desalination Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Koverhar Harbour Deepening",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Powered mine roof support control hydraulics – Polska Grupa Górnicza S.A., lot 295-15",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Muir Mhòr Floating Wind Farm (photo)",
-        "infra-2: Hallsville Gas Power Plant (photo)",
-        "infra-3: Tata Steel Kalinganagar H2Gen Hydrogen Unit (photo)",
-        "infra-4: H2Datacenter pilot (Datco Chile) (deep card + photo)"
-      ]
-    },
-    {
       "date": "2026-11-23",
       "deepKind": "pipeline",
       "search": "brave",
@@ -5017,6 +4851,174 @@
         "infra-2: Dioriga Gas FSRU LNG import project (photo)",
         "infra-3: Meteoric Resources Rare Earths Project (Brazil) (photo)",
         "infra-4: Aduro Netherlands Waste-Plastics Recycling Plant (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 7,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Energy storage system components for MEE ELKO project at ENEA Wytwarzanie, Świerże Górne",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Donaustadt Deep Geothermal Plant (deeeep II)",
+          "result": "photo: news photo (Omv Com, omv.com)"
+        },
+        {
+          "rank": 3,
+          "project": "Beaver Valley Xe-100 Nuclear SMR Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Nacala Grain Terminal",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 5,
+          "project": "Railway basic maintenance Storlien-Moradal-Långsele",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 6,
+          "project": "Batteries – Implementation of Battery Energy Storage System at Čierny Váh – 140 MW/560 MWh",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Purchase, storage, handling and logistics of materials and equipment",
+          "result": "photo: stock photo (logistics warehouse)"
+        },
+        {
+          "rank": 8,
+          "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Biomass heating plant Vřesová",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Water and sewer network maintenance and connections, five lots, incl. meter replacement, GPS survey",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Supply of KIF/KÖF overhead line steel structures",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Tram network modernisation on Aleksandrowska and Limanowskiego streets, Łódź Żabieniec multimodal hub",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Construction of MV/LV overhead-underground power lines (TG) and planned renovation",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Sunday Creek Gold-Antimony Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Molyhil Tungsten Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Lambda Red Clay Data Center Campus",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "KN Energies Klaipėda CO2 Terminal",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Thar Coal-to-Fertilizer Project",
+          "result": "no deep card: value found in source; owner found; only 1 priced projects to compare"
+        },
+        {
+          "rank": 21,
+          "project": "Offshore services – Notice regarding the call for applications under the competitive tendering procedure for the private construction and operation of installations for the production of electricity from renewable energy sources in lot I of the Princess E",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Wadi Dayqah Pumped Hydropower Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "TAQA Bratani UK North Sea decommissioning campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Revithoussa LNG Terminal Regasification Capacity",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Hubei Electric Bulker Newbuild Deal",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Central Group MR product tanker newbuilds at Guangzhou Shipyard International",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Langh Ship multipurpose vessel newbuilds at Guangji shipyard",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Bahrah Oil Field Development",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "District heating supply Bad Birnbach",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Gaston Lalitte quay development in Dieppe",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Donaustadt Deep Geothermal Plant (deeeep II) (photo)",
+        "infra-2: Nacala Grain Terminal (photo)",
+        "infra-3: Railway basic maintenance Storlien-Moradal-Långsele (photo)",
+        "infra-4: Purchase, storage, handling and logistics of materials and equipment (photo)"
       ]
     }
   ]
