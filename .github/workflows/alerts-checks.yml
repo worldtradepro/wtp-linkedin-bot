@@ -1,0 +1,112 @@
+name: alerts-checks
+
+# Project Alerts, before the journal and the board are sent or shown (three jobs, one after the other):
+#   new_project_check.py    is a "new" project really new?                     snippet "WTP New-project check"
+#   access_check.py         can a supplier still get in?                       snippet "WTP Member board"
+#   company_watch_daily.py  the companies members watch, searched by name      snippet "WTP Personalised journal"
+# PREPARED, NOT SWITCHED ON. To switch on: 1. the three snippets are live, 2. one manual run was looked at, 3. take the # off the
+# schedule below, 4. set the repository variable ALERTS_CHECKS_ON to true. To switch off: set ALERTS_CHECKS_ON to false.
+# The queues live on the site, so a second run on the same day finds little or nothing to do. The members' mail goes out at 09:30 UTC
+# and again (same-day news only) at 16:30 UTC. GitHub often starts schedules hours late, hence three starts a day.
+# Public repository: the scripts print counts only here and nothing is committed.
+on:
+#  schedule:
+#    - cron: '35 1 * * *'
+#    - cron: '35 5 * * *'
+#    - cron: '20 13 * * *'   # after the radar pipeline (09:07) and the project builder (11:40)
+  workflow_dispatch:
+    inputs:
+      attempt:
+        description: 'Set by the retry job (1-5); leave as it is'
+        required: false
+        default: '1'
+      limit:
+        description: 'Most projects per check'
+        required: false
+        default: '30'
+      write_companies:
+        description: 'File what the company search finds (true) or dry run (false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alerts-checks
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.ALERTS_CHECKS_ON == 'true' }}
+    outputs:
+      blocked: ${{ steps.probe.outputs.blocked }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      WTP_BOT_SECRET: ${{ secrets.WTP_BOT_SECRET }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      WTP_CF_BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+      NC_MODEL: ${{ vars.NC_MODEL || 'claude-sonnet-5-5' }}
+      CW_MODEL: ${{ vars.CW_MODEL || 'claude-sonnet-5-5' }}
+      LIMIT: ${{ github.event.inputs.limit || vars.ALERTS_CHECKS_LIMIT || '30' }}
+    steps:
+      # 2026-11-28 (owner): the host firewall (Imunify360) refuses some GitHub runner addresses for the whole run. Ask the site
+      # one public question first; when this runner is refused, stop here and let the retry job start a new runner at once.
+      - name: Is this runner let through by the site?
+        id: probe
+        env:
+          BYPASS: ${{ secrets.WTP_CF_BYPASS }}
+        run: |
+          for i in 1 2 3; do
+            body=$(curl -s -m 30 -A 'wtp-linkedin-bot/1.0 (+https://worldtradepro.com)' ${BYPASS:+-H "x-wtp-bot: $BYPASS"} https://worldtradepro.com/wp-json/wtp/v1/ || true)
+            case "$body" in *'"namespace"'*) echo "site answers this runner"; exit 0;; esac
+            sleep 10
+          done
+          echo "blocked=true" >> "$GITHUB_OUTPUT"
+          echo "::error::The site refuses this runner (host firewall). The retry job starts a new runner."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r radar/requirements.txt
+      - run: npm install -g @anthropic-ai/claude-code@latest && claude --version
+      - name: Is a new project really new?
+        run: python -X utf8 radar/new_project_check.py --limit "$LIMIT"
+      - name: Companies members watch
+        if: ${{ !cancelled() && steps.probe.outputs.blocked != 'true' }}
+        run: |
+          W=""
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.write_companies }}" = "true" ]; then W="--write"; fi
+          python -X utf8 radar/company_watch_daily.py $W
+      - name: Can a supplier still get in?
+        if: ${{ !cancelled() && steps.probe.outputs.blocked != 'true' }}
+        run: python -X utf8 radar/access_check.py --limit "$LIMIT"
+
+  # refused by the host firewall: a new runner at once, up to 5 in a row (as in the other workflows). Nothing else is retried here:
+  # whatever failed stays in the queue for the next start.
+  retry:
+    needs: run
+    if: ${{ failure() && needs.run.outputs.blocked == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ATTEMPT: ${{ github.event.inputs.attempt || '1' }}
+          EVENT: ${{ github.event_name }}
+          IN_LIMIT: ${{ github.event.inputs.limit || '30' }}
+          IN_WRITE: ${{ github.event.inputs.write_companies || 'false' }}
+        run: |
+          case "$ATTEMPT" in
+            1|2|3|4) NEXT=$((ATTEMPT+1)); sleep 20 ;;
+            *) echo "::error::The site refused $ATTEMPT runners in a row; giving up."; exit 1 ;;
+          esac
+          W="$IN_WRITE"; [ "$EVENT" = "schedule" ] && W=true
+          gh workflow run alerts-checks.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f attempt=$NEXT -f limit="$IN_LIMIT" -f write_companies="$W"
