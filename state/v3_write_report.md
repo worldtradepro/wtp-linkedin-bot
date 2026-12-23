@@ -1,5 +1,23 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-23 21:20 UTC - write, model claude-haiku-5-5, rows 19
+{'page unreadable': 5, 'full': 13, 'differ': 14, 'project_only': 1}
+
+- Nacala Grain Terminal (27130) | server None / haiku full | differs: 
+- Normand Subsea Construction Support Vessel Charter (27127) | server None / haiku full | differs: contractors [['Subsea7'] | ['Subsea 7']]
+- Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild (27126) | server None / haiku full | differs: value [CNY 167.3 million | RMB 167.3 million], event_type [Equipment/vessel order | Award]
+- Project Spectrum (Comanche Peak) Data Center Campus (27124) | server None / haiku full | differs: contractors [[] | ['Vistra']]
+- BW Aqaba FSU Charter with NEPCO (27119) | server None / haiku full | differs: contractors [['NEPCO'] | []]
+- Paradip Port Dredging Contract (27110) | server None / haiku project_only | differs: capacity [12.42 million cubic metres | 12.42 million cubic metres over three years], value [INR 4.43 billion | INR 4433.6 million], contractors [['Knowledge Marine'] | ['Knowledge Marine & Engineering Works Limited']]
+- APTRANSCO Transformer Supply Letters of Intent (27108) | server None / haiku full | differs: value [ | INR 5.93 billion], event_type [Equipment/vessel order | Award]
+- BESCOM Substation Solarization Program (27107) | server None / haiku full | differs: owner [Bangalore Electricity Supply Company (BESCOM) | BESCOM]
+- NaBFID Solar and Battery Storage Financing (27106) | server None / haiku full | differs: capacity [2.4 GW solar, 2 GWh battery storage | 2.4 GW solar; 2 GWh battery storage], financiers [['Citi'] | ['Citigroup']]
+- Wadi Dayqah Pumped-Storage Hydro Project (27101) | server None / haiku full | differs: capacity [2,000MW | 2,000 MW generation; 18,000 MWh storage]
+- Zeta Solar and Battery Energy Storage Project (27088) | server None / haiku full | differs: capacity [70 MW / 300 MWh | 99 MW DC solar; 75 MW / 300 MWh battery storage]
+- Meta-Linked Enhanced Geothermal Project (27086) | server None / haiku full | differs: capacity [150MW | 150 MW], contractors [[] | ['Baker Hughes']]
+- US Gulf of Mexico Platform Subsea Installation Campaign (27084) | server None / haiku full | differs: owner [Unnamed oil major | ]
+- Nigeria First Floating LNG Project (27076) | server None / haiku full | differs: capacity [ | 1.5m tonnes LNG per year; 300,000 tonnes NGL per year; processes 200m standard cu ft gas per day], contractors [[] | ['JGC', 'Technip Energies']], financiers [[] | ['PetroChina International']]
+
 ## 2026-12-23 15:49 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
