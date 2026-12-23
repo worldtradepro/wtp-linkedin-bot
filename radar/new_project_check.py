@@ -22,6 +22,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAGE = os.path.join(HERE, '..', '_deploy', 'stage')
 PHP = 'C:/xampp/php/php.exe'
 MODEL = os.environ.get('NC_MODEL', 'claude-sonnet-5-5')
+if os.environ.get('CLAUDE_CODE_OAUTH_TOKEN'):   # the stored secret holds stray white space (as in project_research.py)
+    os.environ['CLAUDE_CODE_OAUTH_TOKEN'] = re.sub(r'\s+', '', os.environ['CLAUDE_CODE_OAUTH_TOKEN'])
 
 GENERIC = set('project projects plant unit units facility facilities phase new the and of for in at to a an with by contract award awarded tender epc '
               'expansion upgrade development construction lng gas oil power station solar wind farm park storage battery pipeline terminal refinery '
