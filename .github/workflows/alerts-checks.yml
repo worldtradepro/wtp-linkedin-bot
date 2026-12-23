@@ -14,6 +14,9 @@ on:
 #    - cron: '35 1 * * *'
 #    - cron: '35 5 * * *'
 #    - cron: '20 13 * * *'   # after the radar pipeline (09:07) and the project builder (11:40)
+  push:   # start one run by hand: change this file (company search stays a dry run)
+    paths: ['radar/alerts_checks_run_now.txt']
+    branches: [main]
   workflow_dispatch:
     inputs:
       attempt:
@@ -38,7 +41,7 @@ concurrency:
 
 jobs:
   run:
-    if: ${{ github.event_name == 'workflow_dispatch' || vars.ALERTS_CHECKS_ON == 'true' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || vars.ALERTS_CHECKS_ON == 'true' }}
     outputs:
       blocked: ${{ steps.probe.outputs.blocked }}
     runs-on: ubuntu-latest
