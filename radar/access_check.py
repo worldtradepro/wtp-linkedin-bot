@@ -117,6 +117,8 @@ def main():
             saved = stage('POST', 'ac-apply', {'results': [a]})['saved']
             print('checked' if QUIET else (pj['id'], pj['name'][:60], '->', saved, json.dumps(a, ensure_ascii=False)), flush=True)
     print(f'done, {bad} left in the queue after runner trouble')
+    if bad and bad == len(jobs):   # nothing was checked: the run must not look like a success
+        sys.exit(1)
 
 
 if __name__ == '__main__':

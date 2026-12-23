@@ -133,6 +133,15 @@ Reply with JSON only:
 """
 
 
+def trouble(text):
+    """the reason as one word: the log and the annotations are public, so never the text itself"""
+    t = str(text or '').lower()
+    for word, pat in (('usage limit', r'limit|quota|overloaded|429|529'), ('login', r'auth|token|login|credential|401|403'), ('model', r'model'), ('option', r'unknown option|invalid|usage:'), ('network', r'connect|network|fetch|timed? ?out')):
+        if re.search(pat, t):
+            return word
+    return 'other'
+
+
 def ask(prompt):
     """None = the runner failed (usage limit, time-out): nothing is stored, the project stays in the queue."""
     try:
@@ -141,10 +150,10 @@ def ask(prompt):
                              input=prompt, cwd=tempfile.mkdtemp(prefix='nc-'), capture_output=True, text=True, encoding='utf-8', timeout=1200)
         last = json.loads([ln for ln in out.stdout.splitlines() if ln.strip()][-1])
         if out.returncode or last.get('is_error'):
-            print('runner trouble:', last.get('subtype') if QUIET else str(last.get('subtype') or last.get('result'))[:150], file=sys.stderr)
+            print('::warning::runner trouble: %s, %s' % (last.get('subtype'), trouble(last.get('result'))) if QUIET else 'runner trouble: ' + str(last.get('result') or last.get('subtype'))[:150], flush=True)
             return None
     except Exception as e:
-        print('runner trouble:', type(e).__name__, '' if QUIET else str(e)[:120], file=sys.stderr)
+        print('::warning::runner trouble: %s, %s' % (type(e).__name__, trouble(getattr(locals().get('out'), 'stderr', '') or e)) if QUIET else 'runner trouble: %s %s' % (type(e).__name__, str(e)[:120]), flush=True)
         return None
     try:
         return json.loads(re.search(r'\{.*\}', last.get('result') or '', re.S).group(0))
@@ -196,6 +205,8 @@ def main():
             saved = stage('POST', 'nc-apply', {'results': [a]})['saved']
             print('checked' if QUIET else (pj['id'], pj['name'][:60], '->', saved, json.dumps(a, ensure_ascii=False)), flush=True)
     print(f'done, {bad} left in the queue after runner trouble')
+    if bad and bad == len(jobs):   # nothing was checked: the run must not look like a success
+        sys.exit(1)
 
 
 if __name__ == '__main__':
