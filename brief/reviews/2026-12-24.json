@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "slug": "buyer-briefing-2026-w52",
+ "model": "claude-opus-5-5 (Claude subscription)",
+ "blocked": false,
+ "why": "",
+ "before": {
+  "suppliers": 14,
+  "flows": 3,
+  "top": 3
+ },
+ "after": {
+  "suppliers": 13,
+  "flows": 3,
+  "top": 3
+ },
+ "removed": {
+  "suppliers": [
+   2
+  ],
+  "flows": [],
+  "top": [],
+  "question": false,
+  "guide": true
+ },
+ "notes": [
+  "Deal 2 removed: the material calls Baker Hughes only a 'lifecycle services provider'. That is a services and maintenance contract, not a purchase of equipment, construction or engineering work. Deal 1 also describes it as maintenance services.",
+  "Deal 3 kept: Baker Hughes is the prime contractor for Searah's Kutei Northern Hub development.",
+  "Deal 4 kept, but the material is messy: the P2000 project and the €50 million value appear on deal 24, which is labelled TOMRA. Deal 24's source URL says Metso won the key processing equipment orders for P2000, so the row's 'won' text is supported.",
+  "Deal 5 kept: comminution equipment with a tandem screening solution matches the source.",
+  "Deals 7 and 8 kept: GE Vernova gas turbine supply matches the project and role.",
+  "Deal 10 kept: the role is 'Supplier' on a three power plant package worth €3 billion. Deal 11 (Omterra) is a separate service deal and is not in the issue.",
+  "Deal 13 kept: Senoko EPC for US$1.4 billion. Its duplicates, deals 14 and 15, are correctly left out.",
+  "Deals 26, 6, 9, 19 and 53 kept: each matches its project, capacity and role.",
+  "Deal 40 kept: GSI is the builder of four MR tankers. The issue lists it once and leaves out the overlapping deals 38 and 39.",
+  "All 3 top items kept: the price figures match the BLS rows, and the deal mentions match supplier rows that remain.",
+  "Flows 7, 12 and 4 kept: each matches its source and is about shipping risk or export controls. The added carrier and supplier checks are general advice and add no new facts.",
+  "Question kept: 24.9% is in the prices table and is the highest yearly and monthly rise on the list. It accuses no supplier.",
+  "Guide dropped: the blurb promises an 'RFQ checklist', but the guide summary only mentions 'the RFQ' and shows no checklist."
+ ]
+}
