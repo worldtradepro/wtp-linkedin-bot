@@ -4,16 +4,15 @@ name: alerts-checks
 #   new_project_check.py    is a "new" project really new?                     snippet "WTP New-project check"
 #   access_check.py         can a supplier still get in?                       snippet "WTP Member board"
 #   company_watch_daily.py  the companies members watch, searched by name      snippet "WTP Personalised journal"
-# PREPARED, NOT SWITCHED ON. To switch on: 1. the three snippets are live, 2. one manual run was looked at, 3. take the # off the
-# schedule below, 4. set the repository variable ALERTS_CHECKS_ON to true. To switch off: set ALERTS_CHECKS_ON to false.
+# LIVE since 2026-12-24. To switch off: set the repository variable ALERTS_CHECKS_ON to false.
 # The queues live on the site, so a second run on the same day finds little or nothing to do. The members' mail goes out at 09:30 UTC
 # and again (same-day news only) at 16:30 UTC. GitHub often starts schedules hours late, hence three starts a day.
 # Public repository: the scripts print counts only here and nothing is committed.
 on:
-#  schedule:
-#    - cron: '35 1 * * *'
-#    - cron: '35 5 * * *'
-#    - cron: '20 13 * * *'   # after the radar pipeline (09:07) and the project builder (11:40)
+  schedule:
+    - cron: '35 1 * * *'
+    - cron: '35 5 * * *'
+    - cron: '20 13 * * *'   # after the radar pipeline (09:07) and the project builder (11:40)
   push:   # start one run by hand: change this file (company search stays a dry run)
     paths: ['radar/alerts_checks_run_now.txt']
     branches: [main]
@@ -41,7 +40,7 @@ concurrency:
 
 jobs:
   run:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || vars.ALERTS_CHECKS_ON == 'true' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || vars.ALERTS_CHECKS_ON != 'false' }}
     outputs:
       blocked: ${{ steps.probe.outputs.blocked }}
     runs-on: ubuntu-latest
