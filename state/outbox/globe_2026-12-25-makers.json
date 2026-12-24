@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-25-makers",
+ "account": "main",
+ "dueAt": "2026-12-25T09:00:00.000Z",
+ "text": "What does Japan make most? On our supplier list: marine equipment, with 358 makers.\n\nThe five equipment groups with the most makers in Japan:\n\n🥇 Marine equipment: 358 makers\n🥈 Cranes and conveyors: 331 makers\n🥉 Pumps and compressors: 183 makers\n4. Solar modules and inverters: 150 makers\n5. Pipe fittings: 127 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from Japan?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@fb60e8c86cdb2988d8e1cd69e30924750a557d26/globe/2026-12-25-makers/who-makes-japan-011.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-24T07:25:03.996Z",
+ "postId": null
+}
