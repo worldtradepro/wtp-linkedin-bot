@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-23",
-      "deepKind": "pipeline",
-      "search": "brave",
-      "checked": 6,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "US Electric Cooperative Fuel Cell Installation",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 2,
-          "project": "Block 15 Lifespan Extension",
-          "result": "photo: news photo (Oil & Gas Journal, ogj.com)"
-        },
-        {
-          "rank": 3,
-          "project": "Kurmuk Gold Mine",
-          "result": "photo: news photo (E & MJ, e-mj.com)"
-        },
-        {
-          "rank": 4,
-          "project": "WBSEDCL 1,750 MW Renewable Power Supply Contract",
-          "result": "not checked"
-        },
-        {
-          "rank": 5,
-          "project": "VOC Port Container Terminal Outer Harbour Works",
-          "result": "photo: news photo (ET Infra, infra.economictimes.indiatimes.com)"
-        },
-        {
-          "rank": 6,
-          "project": "MM-EPIC2 subsea pipeline, power cables and umbilicals project, Qatar",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "Hindustan Zinc Metal Production Expansion",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "Jacktel Takeover Bid",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "Woodside–Trafigura LNG Supply Agreement",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Neon Oil Field Phased Development",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "HPP Kosinj – main civil structures construction and equipment supply",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Advantage VLCC Newbuild Pair",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 13,
-          "project": "Track renewal to lift speed restrictions on line 316, Reghin – Târgu Mureș – Luduș, km 249+100–323+400",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Extension of Quay 9 and infill of Quay 8 to create a new multipurpose esplanade at the Port of Málaga",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "ERTMS Level 2 (ETCS/GSM-R or FRMCS) on Ruse–Kaspichan rail section: design, supply, construction, commissioning",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Khavda Cluster-01 BESS",
-          "result": "no deep card: value 26.91 billion NOT found in source; capacity found; owner found"
-        },
-        {
-          "rank": 17,
-          "project": "Fengmiao II Offshore Wind Substation",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Skandi Africa CSV Charter Extension",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "West Papua Ammonia-Urea Complex",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Railway signalling, lot S&T01: conventional and high-speed sections, ETCS – design, build, maintain",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Design, Supply and Installation of Transformers and Equipments for Substation in Southern Region (Saphaothong, Banna and Pakbo)",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Spennymoor 400kV",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "NTPC Battery Storage Project Transformer Order",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 24,
-          "project": "Construction of Service Reservoirs, Solar Power Plants and Upgrading of Pumping Stations in Blantyre",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Finishing and commissioning of the new Maradit Refrigerated Slaughterhouse (AFRIM)",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "District-heating 15 MW wood-chip boiler plant – supply and installation",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Procurement of Supply, Installation, Operation and Maintenance of Modular Stand-alone Solar PV Systems for 1262 Public Facilities in six(6) lots.",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "EPC- Restoration of 132 kV GIS Bageshwar Sub-station and its associated line under CERC,U-PREPARE.",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Works to rehabilitate 9 dams in 3 lots: Lot 1 - 4 in Assaba; Lot 2 - 3 in Brakna; Lot 3 - 2 in Gorgol",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Sea Lion Oil Development",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Block 15 Lifespan Extension (photo)",
-        "infra-2: Kurmuk Gold Mine (photo)",
-        "infra-3: VOC Port Container Terminal Outer Harbour Works (photo)",
-        "infra-4: NTPC Battery Storage Project Transformer Order (deep card + photo)"
-      ]
-    },
-    {
       "date": "2026-11-24",
       "deepKind": "ranking",
       "search": "brave",
@@ -5019,6 +4853,174 @@
         "infra-2: Nacala Grain Terminal (photo)",
         "infra-3: Railway basic maintenance Storlien-Moradal-Långsele (photo)",
         "infra-4: Purchase, storage, handling and logistics of materials and equipment (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 13,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Electricity distribution and control apparatus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Batteries – Implementation of Battery Energy Storage System at Čierny Váh – 140 MW/560 MWh",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Dam construction work – Flood defence project for the Batán and Zapardiel rivers, Vitoria-Gasteiz",
+          "result": "photo: stock photo (irrigation canal)"
+        },
+        {
+          "rank": 6,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 11,
+          "project": "Water and sewer network maintenance and connections, five lots, incl. meter replacement, GPS survey",
+          "result": "photo: stock photo (water treatment plant)"
+        },
+        {
+          "rank": 12,
+          "project": "Supply of KIF/KÖF overhead line steel structures",
+          "result": "photo: stock photo (mining excavator)"
+        },
+        {
+          "rank": 13,
+          "project": "Tram network modernisation on Aleksandrowska and Limanowskiego streets, Łódź Żabieniec multimodal hub",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 14,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Project Spectrum (Comanche Peak) Data Center Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 16,
+          "project": "Sunday Creek Gold-Antimony Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Molyhil Tungsten Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "US Gulf of Mexico Platform Subsea Installation Campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "BW Aqaba FSU Charter with NEPCO",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild",
+          "result": "no deep card: value found in source; owner found; too thin for the main page (3 rows, 0 brief companies; needs 4 rows or 2 companies)"
+        },
+        {
+          "rank": 21,
+          "project": "Normand Subsea Construction Support Vessel Charter",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Pier construction work – Port securing works, Argol to Hoedic",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Liaoning Zhuanghe nuclear power plant Phase I nuclear island and supporting BOP civil works",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Wadi Dayqah Pumped Hydropower Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "TAQA Bratani UK North Sea decommissioning campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Revithoussa LNG Terminal Regasification Capacity",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Hubei Electric Bulker Newbuild Deal",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Central Group MR product tanker newbuilds at Guangzhou Shipyard International",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Langh Ship multipurpose vessel newbuilds at Guangji shipyard",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Dam construction work – Flood defence project for the Batán and Zapardiel rivers, Vitoria-Gasteiz (photo)",
+        "infra-2: Water and sewer network maintenance and connections, five lots, incl. meter replacement, GPS survey (photo)",
+        "infra-3: Supply of KIF/KÖF overhead line steel structures (photo)",
+        "infra-4: Tram network modernisation on Aleksandrowska and Limanowskiego streets, Łódź Żabieniec multimodal hub (photo)"
       ]
     }
   ]
