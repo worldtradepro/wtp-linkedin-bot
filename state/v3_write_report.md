@@ -1,5 +1,22 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-24 21:18 UTC - write, model claude-haiku-5-5, rows 15
+{'page unreadable': 2, 'project_only': 1, 'differ': 13, 'full': 12}
+
+- Wilson ASA Dry Cargo Vessel Newbuilds (27359) | server None / haiku project_only | differs: capacity [9,000 DWT | 4 x 9,000 DWT], value [ | INR 7.5 billion], event_type [Equipment/vessel order | Award], contractors [['SDHI'] | ['Swan Defence and Heavy Industries Ltd (SDHI)', 'Conoship International Holding B.V.']]
+- Nacala Grain Terminal (27351) | server None / haiku full | differs: 
+- Seong Ho Third Stainless Steel Chemical Tanker Newbuild (27350) | server None / haiku full | differs: value [USD 24.9 million | USD 74.8 million]
+- Great Eastern MR Product Tanker Newbuild Pair (27349) | server None / haiku full | differs: capacity [50,000 dwt each | 2 x 50,000 dwt]
+- Kuda Tasi and Jahal Oilfields Development (27347) | server None / haiku full | differs: 
+- Muruntau Hydrometallurgical Plant No. 8 (Phase I) (27346) | server None / haiku full | differs: capacity [ | 20 Mt/y (Phase I)], value [ | USD 729.7 million]
+- Seven Borealis Vessel Sale and Leaseback (27345) | server None / haiku full | differs: 
+- Argentina LNG Expansion (Vaca Muerta) (27344) | server None / haiku full | differs: capacity [30 million cu m/d | 18 million tpy]
+- OPAL Gas Pipeline Stake Sale (27343) | server None / haiku full | differs: owner [Hy24 | Uniper]
+- Lake Charles LNG (27342) | server None / haiku full | differs: event_type [Acquisition/Sale | Other]
+- FER-X First Renewable Energy Auction (27337) | server None / haiku full | differs: 
+- Campos Basin Subsea Installation Campaign (27317) | server None / haiku full | differs: event_type [Other | Delivery/Commissioning]
+- Albacora P-88 FPSO (27314) | server None / haiku full | differs: capacity [ | 120,000 barrels of oil per day; 6m cu m gas per day; 1.24m barrels storage]
+
 ## 2026-12-24 15:42 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
