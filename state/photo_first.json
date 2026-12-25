@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-24",
-      "deepKind": "ranking",
-      "search": "brave",
-      "checked": 5,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Aker Solutions Oil & Gas Letter of Award",
-          "result": "photo: news photo (offshore-energy, offshore-energy.biz)"
-        },
-        {
-          "rank": 2,
-          "project": "Two VLCC Tanker Newbuild Order",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 3,
-          "project": "Gambia Renewable Power Plant",
-          "result": "photo: news photo (African Energy, africa-energy.com)"
-        },
-        {
-          "rank": 4,
-          "project": "Machilipatnam Greenfield Port Capital Dredging",
-          "result": "photo: news photo (dredgingtoday, dredgingtoday.com)"
-        },
-        {
-          "rank": 5,
-          "project": "Rajasthan 500 MW Standalone BESS Projects",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Natural gas distribution mains: rehabilitation, optimisation and new network construction works",
-          "result": "not checked"
-        },
-        {
-          "rank": 7,
-          "project": "Prince Rupert Gas Transmission (PRGT) Pipeline",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "Arabian Drilling KJO Offshore Vessel Contract",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 9,
-          "project": "Humber Refinery Gasoline-Quality Improvement Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Shipping Corporation of India Fleet Expansion Newbuild Tenders",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "M.V. Sarita Naree Long-Term Charter",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Gujarat 600 MWh Battery Storage Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Supply and Installation of Solar Systems to cover Electricity Consumption for Educational Facilities in West Bank.",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Reallabor Rheinland – Weisweiler R1 exploration borehole: drilling fluid service",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Hindustan Zinc Metal Production Expansion",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Jacktel Takeover Bid",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Woodside–Trafigura LNG Supply Agreement",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Track renewal to lift speed restrictions on line 316, Reghin – Târgu Mureș – Luduș, km 249+100–323+400",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Extension of Quay 9 and infill of Quay 8 to create a new multipurpose esplanade at the Port of Málaga",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "ERTMS Level 2 (ETCS/GSM-R or FRMCS) on Ruse–Kaspichan rail section: design, supply, construction, commissioning",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "US Electric Cooperative Fuel Cell Installation",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Design, Supply and Installation of Transformers and Equipments for Substation in Southern Region (Saphaothong, Banna and Pakbo)",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Spennymoor 400kV",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "ONGC Pipeline Replacement Project X (PRP-X)",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Construction of Service Reservoirs, Solar Power Plants and Upgrading of Pumping Stations in Blantyre",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Finishing and commissioning of the new Maradit Refrigerated Slaughterhouse (AFRIM)",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "District-heating 15 MW wood-chip boiler plant – supply and installation",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Sea Lion Oil Development",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Muntanga Uranium Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Wyoming Intertie",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Aker Solutions Oil & Gas Letter of Award (photo)",
-        "infra-2: Gambia Renewable Power Plant (photo)",
-        "infra-3: Machilipatnam Greenfield Port Capital Dredging (photo)",
-        "infra-4: Arabian Drilling KJO Offshore Vessel Contract (deep card + photo)"
-      ]
-    },
-    {
       "date": "2026-11-25",
       "deepKind": "packages",
       "search": "brave",
@@ -5021,6 +4855,175 @@
         "infra-2: Water and sewer network maintenance and connections, five lots, incl. meter replacement, GPS survey (photo)",
         "infra-3: Supply of KIF/KÖF overhead line steel structures (photo)",
         "infra-4: Tram network modernisation on Aleksandrowska and Limanowskiego streets, Łódź Żabieniec multimodal hub (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "award",
+      "search": "brave",
+      "checked": 11,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Seven Borealis Vessel Sale and Leaseback",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "PEN new materials industrialization test project set, Liaoyang Petrochemical Branch",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Argentina LNG Expansion (Vaca Muerta)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Railway signalling, telecom and ETCS design-build-maintain works, LC+LAV conventional and high-speed lines",
+          "result": "photo: stock photo (freight train)"
+        },
+        {
+          "rank": 5,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Electricity distribution and control apparatus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Seong Ho Third Stainless Steel Chemical Tanker Newbuild",
+          "result": "deep card (value found in source; owner found)"
+        },
+        {
+          "rank": 8,
+          "project": "Harbour construction works – Slovácko recreational harbour – construction contractor",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 9,
+          "project": "Wind turbines – supply and installation of 3–4 MW wind turbines, reach up to 150 m",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 10,
+          "project": "Emergency generator – trailers for standby generator sets (lot 1) and 60 kVA standby generator sets (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 11,
+          "project": "Zeta Solar and Battery Energy Storage Project",
+          "result": "photo: official photo (owner: Longroad Energy, longroadenergy.com)"
+        },
+        {
+          "rank": 12,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Lake Charles LNG",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Project Spectrum (Comanche Peak) Data Center Campus",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 20,
+          "project": "Campos Basin Subsea Installation Campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "OPAL Gas Pipeline Stake Sale",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Muruntau Hydrometallurgical Plant No. 8 (Phase I)",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 23,
+          "project": "Wilson ASA Dry Cargo Vessel Newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "BW Aqaba FSU Charter with NEPCO",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Normand Subsea Construction Support Vessel Charter",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Pier construction work – Port securing works, Argol to Hoedic",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Beaver Valley Xe-100 Nuclear SMR Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Railway signalling, telecom and ETCS design-build-maintain works, LC+LAV conventional and high-speed lines (photo)",
+        "infra-2: Harbour construction works – Slovácko recreational harbour – construction contractor (photo)",
+        "infra-3: Wind turbines – supply and installation of 3–4 MW wind turbines, reach up to 150 m (photo)",
+        "infra-4: Zeta Solar and Battery Energy Storage Project (photo)",
+        "main-deep: Seong Ho Third Stainless Steel Chemical Tanker Newbuild (deep card + photo)"
       ]
     }
   ]

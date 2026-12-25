@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-24",
-      "id": "infra-1",
-      "url": "https://www.offshore-energy.biz/api/media/file/_2Fapi_2Fmedia_2Ffile_2Foffshore_maintenance_modifications_Aker_2520Solutions-1600x900.png",
-      "hash": "5599f834ddfc2d59285a7f231e3136f395a03261"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "infra-2",
-      "url": "https://www.africa-energy.com/storage/94044/Soma-substation--Eiffage.jpg",
-      "hash": "bf46535db20b10311ba7ebb12ea928ea9191c07e"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "infra-3",
-      "url": "https://www.dredgingtoday.com/api/media/file/contract%20dredging%20nmdc-1.jpg",
-      "hash": "0b03ea2a23d12affe2f782a41529e10e4ac0d076"
-    },
-    {
       "date": "2026-11-25",
       "id": "infra-1",
       "url": "https://images.unsplash.com/photo-1784914180330-6d6324323a5d",
@@ -911,6 +893,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1612527670286-1912f78763f2",
       "hash": "25232bc20fb2922d8b806f0696566249827f855d"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1768813387248-9d46c8a515f1",
+      "hash": "36edc6095c7af5c0f0fa8dfc8a12cc903ef686a4"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1704826701507-79aae3dcc237",
+      "hash": "4888215954ab5188f95febf1460a535a7fbcd345"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd",
+      "hash": "715a191d7b9bbed179c2a3948eabac57fb5ec74e"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "infra-4",
+      "url": "https://www.longroadenergy.com/wp-content/uploads/2025/03/zeta-hero.webp",
+      "hash": "4e14e70ec1ff1bfc6ca347caaa1804b0d4cb732e"
     }
   ]
 }
