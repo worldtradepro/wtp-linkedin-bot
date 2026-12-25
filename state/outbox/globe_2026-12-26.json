@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-26",
+ "account": "main",
+ "dueAt": "2026-12-26T09:00:00.000Z",
+ "text": "$7.6bn. This week's biggest Americas deal on our project list.\n\nTop 3, week to 24 Dec:\n\n🥇 South Korea approved $7.6bn as the second payment for Project Star, a 6.5 GW gas plant in Texas, raising its funding to $10bn of the $22.3bn project cost.\n🥈 CoreWeave closed a $4.3bn investment-grade delayed draw term loan (the facility size) to fund AI infrastructure growth. It is rated A- by Fitch and matures in December 2032.\n🥉 New York's MTA awarded IHR Partners a $1.75bn design-build contract (contract value) to add modern train signals on the Sixth Avenue and 63rd Street lines, part of a $2.4bn project.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#Americas #projects #EPC",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@1a7e7f6654a6cc6d1c6db42d4f79db9715eec1f1/globe/2026-12-26/top3-americas-010.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-25T07:00:06.820Z",
+ "postId": null
+}

@@ -195,10 +195,26 @@
    ],
    "group": "mining",
    "days": 7
+  },
+  "2026-12-26": {
+   "type": "rank",
+   "no": 10,
+   "file": "top3-americas-010.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@1a7e7f6654a6cc6d1c6db42d4f79db9715eec1f1/globe/2026-12-26/top3-americas-010.jpg",
+   "postId": "outbox:globe:2026-12-26",
+   "dueAt": "2026-12-26T09:00:00.000Z",
+   "picks": [
+    "Project Star Power Plant",
+    "CoreWeave DDTL 4.5 Facility",
+    "Subway Signals: 6th Ave & 63rd St"
+   ],
+   "group": "americas",
+   "days": 7
   }
  },
- "rankNo": 9,
- "rankIndex": 11,
+ "rankNo": 10,
+ "rankIndex": 12,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -244,6 +260,11 @@
    "Nolans Rare Earths Project",
    "POSCO Future M anode supply deal",
    "Sunday Creek Gold-Antimony"
+  ],
+  "americas": [
+   "Project Star Power Plant",
+   "CoreWeave DDTL 4.5 Facility",
+   "Subway Signals: 6th Ave & 63rd St"
   ]
  },
  "rankTurns": {
@@ -255,6 +276,7 @@
   "europe": 1,
   "africa": 1,
   "clean": 1,
-  "mining": 1
+  "mining": 1,
+  "americas": 1
  }
 }
