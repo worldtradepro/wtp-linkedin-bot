@@ -1,5 +1,15 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-25 21:18 UTC - write, model claude-haiku-5-5, rows 10
+{'page unreadable': 4, 'full': 6, 'differ': 6}
+
+- Mexico 46-Project Renewable Approval Package (27490) | server None / haiku full | differs: owner [ | Federal Electricity Commission (CFE)], event_type [Permit/Approval | Award], contractors [[] | ['Actis', 'Alten', 'Aselco', 'Atlantica', 'Atlas Renewable Energy', 'Copenhagen Infrastructure Partners (CIP)', 'Cubico', 'Elawan', 'Fisterra', 'Gemex', 'Pantera', 'Polaris', 'Progressum', 'Quantum', 'Selka Capital', 'SuKarne', 'Thermion']]
+- CFE Mixed-Development Solar and Wind Portfolio (Rounds 1-2) (27489) | server None / haiku full | differs: capacity [9,203MW | 9,203 MW]
+- Quynh Lap LNG Power Plant (27488) | server None / haiku full | differs: owner [ | PetroVietnam Power Corporation (PV Power), SK Innovation and Nghe An Sugar Limited Liability Company (NASU) consortium], capacity [1,500MW | 1,500 MW]
+- Nacala Grain Terminal (27481) | server None / haiku full | differs: 
+- Pakistan LNG Spot Cargo Tender (27478) | server None / haiku full | differs: capacity [140,000 cbm | 140,000 cbm cargo]
+- Woodside Scarborough LNG Project (27460) | server None / haiku full | differs: owner [Woodside Energy Group | Woodside Energy Group (operator, 74.9% owner)], capacity [ | Up to 8 million metric tons of LNG per year], value [USD 12.5 billion | 12.5 billion]
+
 ## 2026-12-25 15:43 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
