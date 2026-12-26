@@ -1,5 +1,5 @@
-# product matcher 2026-12-26 11:08 UTC
+# product matcher 2026-12-26 17:45 UTC
 
-- #9 (epc): 0 judged, 0 yes, 0 maybe
+- #9 (epc): 10 judged, 0 yes, 3 maybe
 
 no failures
