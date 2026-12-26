@@ -1,5 +1,11 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-26 20:07 UTC - write, model claude-haiku-5-5, rows 2
+{'project_only': 1, 'differ': 2, 'full': 1}
+
+- Samudra Manthan Offshore Seismic Survey Tenders (27587) | server None / haiku project_only | differs: owner [Government of India | Ministry of Petroleum and Natural Gas], capacity [1.61 lakh line kilometres | approximately 1.61 lakh line kilometres of 2D seismic data acquisition], value [INR 36.19 billion | INR 36.1948 billion]
+- Nacala Grain Terminal (27585) | server None / haiku full | differs: 
+
 ## 2026-12-26 14:54 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
