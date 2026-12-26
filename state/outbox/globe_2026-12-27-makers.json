@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-27-makers",
+ "account": "main",
+ "dueAt": "2026-12-27T09:00:00.000Z",
+ "text": "Who makes battery storage? The US leads our supplier list with 717 makers.\n\nBattery storage systems: 4,626 companies in 76 countries on our list. The five countries with the most makers:\n\n🥇 United States: 717 makers, 857 companies in all\n🥈 China: 474 makers, 742 companies in all\n🥉 Germany: 405 makers, 538 companies in all\n4. India: 271 makers, 289 companies in all\n5. Turkey: 245 makers, 256 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy battery storage from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@adcb6584d3cb08f9609d2e5996bcc6de7e902981/globe/2026-12-27-makers/who-makes-battery-storage-012.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-26T07:15:01.284Z",
+ "postId": null
+}
