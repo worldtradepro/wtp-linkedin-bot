@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-27:infra-2",
+ "account": "infra",
+ "dueAt": "2026-12-27T10:00:00.000Z",
+ "text": "🇺🇸 🏗️ Energy Transfer's Lake Charles LNG project in USA\n\nCharif Souki is teaming up with Energy Transfer to bring back the halted Lake Charles terminal in Louisiana.\n\nProject snapshot\n📍 USA · LNG\n🏢 Owner: Energy Transfer\n🔧 Stage: Development, before tender\n📊 Scale: Unknown\n🎯 Worth a look for: process EPC, pipeline contractors, compressor and valve suppliers\n\nSource: LNG Prime\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: LNG Prime\n\n#LNG #Ports #Infrastructure #EnergyTransfer #USA",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-27/infra-2.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-26T09:55:01.770Z",
+ "postId": null
+}

@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-27:infra-4",
+ "account": "infra",
+ "dueAt": "2026-12-27T16:00:00.000Z",
+ "text": "🇩🇪 🏗️ Uniper: OPAL Gas Pipeline Stake Sale in Germany\n\nHy24 completed its purchase of Uniper's 20 percent OPAL pipeline stake, a divestment tied to EU bailout conditions. GASCADE keeps the other 80 percent of the 470 km Germany–Czechia link.\n\nProject snapshot\n📍 Germany · Pipelines & Storage\n🏢 Owner: Uniper\n🔧 Stage: Awarded\n📊 Scale: Unknown\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: Rigzone\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Photo: Uniper\n\n#Pipelines #Infrastructure #Uniper #PipelinesStorage #Germany",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-27/infra-4.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-26T09:55:02.026Z",
+ "postId": null
+}

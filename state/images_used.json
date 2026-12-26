@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-25",
-      "id": "infra-1",
-      "url": "https://images.unsplash.com/photo-1784914180330-6d6324323a5d",
-      "hash": "dee0faeb757bf99c2e1d0e86a5c0903fcdd2dfe1"
-    },
-    {
-      "date": "2026-11-25",
-      "id": "infra-2",
-      "url": "https://images.unsplash.com/photo-1791221254274-5b35c0c42fd6",
-      "hash": "e8ec78bf8dcaa0f3bd80976a5186a90fdbdb2914"
-    },
-    {
-      "date": "2026-11-25",
-      "id": "infra-4",
-      "url": "https://www.africa-energy.com/storage/94093/LPG_El_Fasher_Central_Gas_Station_Sudan_UNAMID_2012.jpg",
-      "hash": "79e3ac136c1596cbc439493c169c86fee868ce9f"
-    },
-    {
       "date": "2026-11-26",
       "id": "infra-2",
       "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/07/SECI-Announces-Winners-of-4.4-MW-Rooftop-Solar-Project-Auction.jpg",
@@ -917,6 +899,30 @@
       "id": "infra-4",
       "url": "https://www.longroadenergy.com/wp-content/uploads/2025/03/zeta-hero.webp",
       "hash": "4e14e70ec1ff1bfc6ca347caaa1804b0d4cb732e"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1630765931044-8aca18d1b2bb",
+      "hash": "f34018497477e950ebd30a15d885073f28e0e794"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "infra-2",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Charif-Souki-returns-to-LNG-with-Lake-Charles-LNG-move.jpg",
+      "hash": "4a4021f086aeb76b21003d25de4d6dfe477f7105"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "infra-3",
+      "url": "https://www.worldoil.com/media/13032/mcdermott-people.jpg",
+      "hash": "718ed9044bdb22009bb5a8f516690efc3fd72113"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "infra-4",
+      "url": "https://content.presspage.com/uploads/2223/cf304e75-9803-4926-bed5-1e57259010ed/1920_opal.jpg",
+      "hash": "90811d0d48f27d676f87708f1f64fe55f4382ced"
     }
   ]
 }

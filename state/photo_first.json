@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-25",
-      "deepKind": "packages",
-      "search": "brave",
-      "checked": 6,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Two VLCC Tanker Newbuild Order",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 2,
-          "project": "Engen LNG-to-Power Project",
-          "result": "photo: stock photo (lng tanker)"
-        },
-        {
-          "rank": 3,
-          "project": "Maharashtra 2,000 MW Battery Storage Procurement",
-          "result": "photo: stock photo (battery energy storage system)"
-        },
-        {
-          "rank": 4,
-          "project": "NTT–B.Grimm 400 MW Data Center, Thailand",
-          "result": "deep card (value found in source; capacity found; owner found)"
-        },
-        {
-          "rank": 5,
-          "project": "Transformers – Shunt Reactors",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 6,
-          "project": "Mombasa LPG storage terminal",
-          "result": "photo: news photo (African Energy, africa-energy.com)"
-        },
-        {
-          "rank": 7,
-          "project": "Rajasthan 500 MW Standalone BESS Projects",
-          "result": "not checked"
-        },
-        {
-          "rank": 8,
-          "project": "Demirköprü Dam Floating Solar Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "Natural gas distribution mains: rehabilitation, optimisation and new network construction works",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Geliga Gas Field Development (Eni-Petronas)",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Port Macquarie Maintenance Dredging",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "RWE Hydrogen-Ready Gas Power Plants (3 units)",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Korean Offshore Wind Cable Protection Supply",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "PFLNG Tiga",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Ca Na LNG-to-Power Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Njord Field Hydrone-R subsea drone services",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Ravenswood Gold Drilling Contract",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Australian Gold Plant Crushing and Sampling",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "KazAzot Aktau Fertilizer Complex",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Danaos Containership Charter Fixtures",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Skandi Forza Vessel Sale and Charterback",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Cairo Metro Line 1 Metropolis Rolling Stock",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Koleje Dolnośląskie Battery-Hydrogen Multiple Units",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "ICAR Institutes Rooftop Solar (PM Surya Ghar)",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Port of Geraldton Berth 1 and Tug Harbor Package",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Conception, Fourniture, Installation et Maintenance de Systèmes Solaires Photovoltaïques pour l’électrification de 98 Centres de Santé (CS) dans les régions de Bafatá, Biombo, Bolama, Bubaque, Cacheu, Farim, Gabú, Oio, Quinara, Tombali.",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Design and Construction of the Solar Sludge Drying Facility for the Asım Kibar Organized Industrial Zone (AKOSB)",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Supply, Installation, Interfacing, Testing & Commissioning of Hardware In Loop Training Simulators for BESS and STATCOM at NKLP Lahore and Jamshoro",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Heating plant construction work – CE TKV – System interconnection, hot water storage, air cooler",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Mining equipment – Supply of three underground sprinkler vehicles",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Engen LNG-to-Power Project (photo)",
-        "infra-2: Maharashtra 2,000 MW Battery Storage Procurement (photo)",
-        "infra-3: NTT–B.Grimm 400 MW Data Center, Thailand (deep card + photo)",
-        "infra-4: Mombasa LPG storage terminal (photo)"
-      ]
-    },
-    {
       "date": "2026-11-26",
       "deepKind": "orderBook",
       "search": "brave",
@@ -5024,6 +4858,174 @@
         "infra-3: Wind turbines – supply and installation of 3–4 MW wind turbines, reach up to 150 m (photo)",
         "infra-4: Zeta Solar and Battery Energy Storage Project (photo)",
         "main-deep: Seong Ho Third Stainless Steel Chemical Tanker Newbuild (deep card + photo)"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 9,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Seven Borealis Vessel Sale and Leaseback",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "PEN new materials industrialization test project set, Liaoyang Petrochemical Branch",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Mexico 46-Project Renewable Approval Package",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Argentina LNG Expansion (Vaca Muerta)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "CFE Mixed-Development Solar and Wind Portfolio (Rounds 1-2)",
+          "result": "photo: stock photo (solar farm)"
+        },
+        {
+          "rank": 6,
+          "project": "Emergency generator – trailers for standby generator sets (lot 1) and 60 kVA standby generator sets (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Lake Charles LNG",
+          "result": "photo: news photo (LNG Prime, lngprime.com)"
+        },
+        {
+          "rank": 8,
+          "project": "Campos Basin Subsea Installation Campaign",
+          "result": "photo: news photo (worldoil, worldoil.com)"
+        },
+        {
+          "rank": 9,
+          "project": "OPAL Gas Pipeline Stake Sale",
+          "result": "photo: official photo (owner: Uniper, uniper.energy)"
+        },
+        {
+          "rank": 10,
+          "project": "Muruntau Hydrometallurgical Plant No. 8 (Phase I)",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 11,
+          "project": "Wilson ASA Dry Cargo Vessel Newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Beaver Valley Xe-100 Nuclear SMR Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Electricity distribution and control apparatus",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Batteries – Implementation of Battery Energy Storage System at Čierny Váh – 140 MW/560 MWh",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Energy storage system components for MEE ELKO project at ENEA Wytwarzanie, Świerże Górne",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "not checked"
+        },
+        {
+          "rank": 19,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Project Spectrum (Comanche Peak) Data Center Campus",
+          "result": "no deep card: source page has too little text (274 chars)"
+        },
+        {
+          "rank": 27,
+          "project": "Sunday Creek Gold-Antimony Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Molyhil Tungsten Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "KN Energies Klaipėda CO2 Terminal",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Thar Coal-to-Fertilizer Project",
+          "result": "no deep card: value found in source; owner found; only 1 priced projects to compare"
+        }
+      ],
+      "kept": [
+        "infra-1: CFE Mixed-Development Solar and Wind Portfolio (Rounds 1-2) (photo)",
+        "infra-2: Lake Charles LNG (photo)",
+        "infra-3: Campos Basin Subsea Installation Campaign (photo)",
+        "infra-4: OPAL Gas Pipeline Stake Sale (photo)"
       ]
     }
   ]

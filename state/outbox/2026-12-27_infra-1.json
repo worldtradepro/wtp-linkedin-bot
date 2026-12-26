@@ -1,0 +1,16 @@
+{
+ "key": "2026-12-27:infra-1",
+ "account": "infra",
+ "dueAt": "2026-12-27T07:00:00.000Z",
+ "text": "🇲🇽 🏗️ Federal Electricity Commission (CFE): CFE Mixed-Development Solar and Wind Portfolio (Rounds 1-2) in Mexico (9,203 MW)\n\nProject snapshot\n📍 Mexico · Wind\n🏢 Owner: Federal Electricity Commission (CFE)\n⚡ Capacity: 9,203 MW\n🔧 Stage: Awarded\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: Construction Review Africa\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Michael Förtsch / Unsplash\n\n#Solar #Wind #Infrastructure #Mexico",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2026-12-27/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-26T09:55:01.627Z",
+ "postId": null
+}
