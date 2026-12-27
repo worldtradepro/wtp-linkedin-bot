@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-26",
-      "id": "infra-2",
-      "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/07/SECI-Announces-Winners-of-4.4-MW-Rooftop-Solar-Project-Auction.jpg",
-      "hash": "b5d389831f40fee04fbfce7ecf75ff15f95e0342"
-    },
-    {
-      "date": "2026-11-26",
-      "id": "infra-3",
-      "url": "https://images.unsplash.com/photo-1678984240126-70bcddd7a228",
-      "hash": "657beae07daca44e6c5ef453135a87c63562def8"
-    },
-    {
-      "date": "2026-11-26",
-      "id": "infra-4",
-      "url": "https://constructionreviewonline.com/wp-content/uploads/2026/11/Turkey-Floating-Solar-Plant-.jpg",
-      "hash": "25c19988394033ffe7126ad109d2a6fcc7a9fd30"
-    },
-    {
       "date": "2026-11-27",
       "id": "infra-1",
       "url": "https://d382rz2cea0pah.cloudfront.net/wp-content/uploads/2026/10/Gavel-2.jpg",
@@ -923,6 +905,30 @@
       "id": "infra-4",
       "url": "https://content.presspage.com/uploads/2223/cf304e75-9803-4926-bed5-1e57259010ed/1920_opal.jpg",
       "hash": "90811d0d48f27d676f87708f1f64fe55f4382ced"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1659291456824-ba2a01b9fc95",
+      "hash": "59e694b5617d9c9d230e8bbe6656ba4a38cec0a7"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "infra-2",
+      "url": "https://www.akersolutions.com/globalassets/images_1920x1080/kn-energies-photo.jpeg",
+      "hash": "7d9cceefa1cfe73f6d4126084f08009a636ed8c7"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "infra-3",
+      "url": "https://images.unsplash.com/photo-1759411364558-38a9e2b04f76",
+      "hash": "04a99dd1c255b5b78179d93c888ea225bedd43f4"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "infra-4",
+      "url": "https://etimg.etb2bimg.com/thumb/msid-137006133,imgsize-159318,width-1200,height=627,overlay-etinfra,resizemode-75/news/ports-shipping/sdhi-wins-four-dry-cargo-vessel-order-from-norways-wilson-asa.jpg",
+      "hash": "efebc0187859f1e0b1681064438b828e7f99b030"
     }
   ]
 }

@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-26",
-      "deepKind": "orderBook",
-      "search": "brave",
-      "checked": 7,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Shaanxi Yuneng epoxy resin integrated project (phase I) utilities and auxiliary works",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 2,
-          "project": "Aramco Offshore Manifold and Pipeline EPCI",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 3,
-          "project": "Uttar Pradesh Rooftop Solar Proposal (PM Surya Ghar)",
-          "result": "photo: news photo (mercomindia, mercomindia.com)"
-        },
-        {
-          "rank": 4,
-          "project": "Himachal Pradesh FDRE Procurement from SJVN",
-          "result": "not checked"
-        },
-        {
-          "rank": 5,
-          "project": "UPPCL 125 MW / 500 MWh BESS Tariff",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Transformers – Shunt Reactors",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 7,
-          "project": "Xiehua relocation and upgrade 500kt synthetic ammonia and downstream project, air separation and boiler unit",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 8,
-          "project": "Dangote refinery and polypropylene unit phase II storage tank project, Nigeria",
-          "result": "photo: stock photo (oil refinery)"
-        },
-        {
-          "rank": 9,
-          "project": "Demirköprü Dam Floating Solar Plant",
-          "result": "photo: news photo (Construction Review, constructionreviewonline.com)"
-        },
-        {
-          "rank": 10,
-          "project": "Shenzhen Energy Kamsarmax Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Design, Supply, Erection, Installation, Testing & commissioning of grain silo system of total capacity 10,000 MT (4 X 2500 MT) on EPC basis at Latur MIDC, Latur, Taluka Latur, District Latur, Maharashtra State",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Works on Farive irrigated perimeter, Imahasoa Est Rural Commune, Betroka District, Anosy Region",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Namibia LNG Import Terminal and CCGT Power Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Project Sunflower Fridley Data Center Campus",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "EdgeConneX Pickaway County Gas-Fired Power Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Marine patrol vessels – technical consultation on tender for vessel for Faroe Islands",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Geliga Gas Field Development (Eni-Petronas)",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "GNL Med Vado Ligure Small-Scale LNG Terminal",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "MOL FSRU Conversion at Mukran",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Khavda Battery Storage Auction (NGEL)",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Bonny Gas Transport LNG Carrier Newbuilds",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Neda VLCC Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Royal Wagenborg EasyMax 2.0 Fleet Renewal",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Lach Huyen Container Terminal",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Los Verdes Copper-Molybdenum Acquisition",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Finniss Lithium Restart - First Spodumene Shipment",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "South Africa BESIPPPP Bid Window 4 Battery Storage Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Adani Kutch Copper Smelter Anode Supply",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Development works on irrigated perimeter sites for training young farmers in Diffa and Tahoua regions",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Construction work – Steinwerder Süd – cable conduit crossing VE15, HDD drilling",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Aramco Offshore Manifold and Pipeline EPCI (deep card + photo)",
-        "infra-2: Uttar Pradesh Rooftop Solar Proposal (PM Surya Ghar) (photo)",
-        "infra-3: Dangote refinery and polypropylene unit phase II storage tank project, Nigeria (photo)",
-        "infra-4: Demirköprü Dam Floating Solar Plant (photo)"
-      ]
-    },
-    {
       "date": "2026-11-27",
       "deepKind": "ranking",
       "search": "brave",
@@ -5026,6 +4860,174 @@
         "infra-2: Lake Charles LNG (photo)",
         "infra-3: Campos Basin Subsea Installation Campaign (photo)",
         "infra-4: OPAL Gas Pipeline Stake Sale (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 26,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Mexico 46-Project Renewable Approval Package",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "Seven Borealis Vessel Sale and Leaseback",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "PEN new materials industrialization test project set, Liaoyang Petrochemical Branch",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Argentina LNG Expansion (Vaca Muerta)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Beaver Valley Xe-100 Nuclear SMR Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Electricity distribution and control apparatus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Batteries – Implementation of Battery Energy Storage System at Čierny Váh – 140 MW/560 MWh",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "Energy storage system components for MEE ELKO project at ENEA Wytwarzanie, Świerże Górne",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "On-condition maintenance of substations, MV/MV and MV/LV cabins, lighting towers and supply plants",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 11,
+          "project": "Emergency generator – trailers for standby generator sets (lot 1) and 60 kVA standby generator sets (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 12,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 13,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 14,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 15,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 16,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 17,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 18,
+          "project": "Supply and installation of 110kV circuit breakers 16.7Hz (GWP&lt;1) for GB EN – base offer",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 19,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 20,
+          "project": "Project Spectrum (Comanche Peak) Data Center Campus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 21,
+          "project": "Sunday Creek Gold-Antimony Project",
+          "result": "photo: stock photo (open pit mine)"
+        },
+        {
+          "rank": 22,
+          "project": "Molyhil Tungsten Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "KN Energies Klaipėda CO2 Terminal",
+          "result": "photo: official photo (contractor: Aker Solutions, akersolutions.com)"
+        },
+        {
+          "rank": 24,
+          "project": "Thar Coal-to-Fertilizer Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 25,
+          "project": "Offshore services – Notice regarding the call for applications under the competitive tendering procedure for the private construction and operation of installations for the production of electricity from renewable energy sources in lot I of the Princess E",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 26,
+          "project": "Muruntau Hydrometallurgical Plant No. 8 (Phase I)",
+          "result": "photo: stock photo (metal smelting plant)"
+        },
+        {
+          "rank": 27,
+          "project": "Wilson ASA Dry Cargo Vessel Newbuilds",
+          "result": "photo: news photo (ET Infra, infra.economictimes.indiatimes.com)"
+        },
+        {
+          "rank": 28,
+          "project": "US Gulf of Mexico Platform Subsea Installation Campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild",
+          "result": "no deep card: value found in source; owner found; too thin for the main page (3 rows, 0 brief companies; needs 4 rows or 2 companies)"
+        },
+        {
+          "rank": 30,
+          "project": "Normand Subsea Construction Support Vessel Charter",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: Sunday Creek Gold-Antimony Project (photo)",
+        "infra-2: KN Energies Klaipėda CO2 Terminal (photo)",
+        "infra-3: Muruntau Hydrometallurgical Plant No. 8 (Phase I) (photo)",
+        "infra-4: Wilson ASA Dry Cargo Vessel Newbuilds (photo)"
       ]
     }
   ]
