@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-28",
+ "account": "main",
+ "dueAt": "2026-12-28T09:00:00.000Z",
+ "text": "$1.75bn. Last 2 weeks' biggest transport deal on our project list.\n\nTop 3, 2 weeks to 26 Dec:\n\n🥇 New York's MTA Board has awarded IHR Partners a $1.75bn design-build contract (contract value, part of a $2.4bn project) for modern CBTC train signals on the Sixth Avenue and 63rd Street lines and DeKalb.\n🥈 Mauritania has signed a $279m (EUR 260.9m) contract with Besix and Jan De Nul to build the Nouadhibou deep-water port, including dredging, a 650 m quay and 21 ha of reclaimed land.\n🥉 Ireland's transport body TII ordered 35 new Alstom Citadis trams for Dublin's Luas Red Line, worth about €200m ($235m). It is the first order under a 15-year framework worth up to about €1bn.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#rail #ports #infrastructure",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@92e29ce5a9b3827dfbf035b941c8e59f9ddc90e8/globe/2026-12-28/top3-transport-011.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-27T06:36:41.032Z",
+ "postId": null
+}
