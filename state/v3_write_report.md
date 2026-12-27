@@ -1,5 +1,10 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-27 20:38 UTC - write, model claude-haiku-5-5, rows 3
+{'page unreadable': 2, 'full': 1, 'differ': 1}
+
+- Bilawar-Basohli-Bani-Bhaderwah Rail Lines (27616) | server None / haiku full | differs: 
+
 ## 2026-12-27 15:21 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
