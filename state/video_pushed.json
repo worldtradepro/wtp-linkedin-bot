@@ -539,6 +539,12 @@
       "mode": "schedule",
       "at": "2026-12-27T10:28:45.010Z",
       "dueAt": "2026-12-28T13:00:00.000Z"
+    },
+    "cd_pipeline_frozen": {
+      "postId": "6b324c64b98ff4fe264ddc8d",
+      "mode": "schedule",
+      "at": "2026-12-28T11:47:48.792Z",
+      "dueAt": "2026-12-29T13:00:00.000Z"
     }
   }
 }
