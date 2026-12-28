@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-29-makers",
+ "account": "main",
+ "dueAt": "2026-12-29T09:00:00.000Z",
+ "text": "What does Italy make most? On our supplier list: explosion-proof equipment, with 236 makers.\n\nThe five equipment groups with the most makers in Italy:\n\n🥇 Explosion-proof equipment: 236 makers\n🥈 Pressure vessels: 209 makers\n🥉 Marine equipment: 204 makers\n4. Solar modules and inverters: 171 makers\n5. Industrial valves: 130 makers\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: what do you buy from Italy?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #manufacturing",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@bd45069f203f06998dcb3bba7410eb20eea40275/globe/2026-12-29-makers/who-makes-italy-013.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-28T08:04:10.395Z",
+ "postId": null
+}
