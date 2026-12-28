@@ -935,6 +935,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1630142896875-d71a6ee6db03",
       "hash": "1e918e4d80d3892809880f577f363542c470ee87"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "infra-1",
+      "url": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797949376-1797949376-jm948xybzytk.jpg",
+      "hash": "8522014c4e4ddf978e31481aa5627a243a21fc15"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1775606949060-02b4a0c08f52",
+      "hash": "c4a150ba4f4cc7f77c933c19d79b25bfea34e0cc"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "infra-3",
+      "url": "https://lngprime.com/wp-content/uploads/2026/12/Greeces-DESFA-says-98-percent-of-Revithoussa-LNG-slots-booked-until-2041.jpg",
+      "hash": "933c36dcc49fcac8ce728a1a1d3768d0a3819f00"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1770099172083-724c91d9ccf6",
+      "hash": "dfc973f74225fed7297316efc33ce79828ff4d66"
     }
   ]
 }

@@ -4870,7 +4870,7 @@
       "deepKind": "",
       "mainLayout": "",
       "search": "brave",
-      "checked": 23,
+      "checked": 26,
       "photos": 4,
       "deep": 0,
       "candidates": [
@@ -4961,75 +4961,70 @@
         },
         {
           "rank": 18,
-          "project": "US Gulf of Mexico Platform Subsea Installation Campaign",
-          "result": "photo: stock photo (offshore oil platform)"
-        },
-        {
-          "rank": 19,
           "project": "Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "project": "Normand Subsea Construction Support Vessel Charter",
           "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
-          "rank": 21,
-          "project": "Pier construction work – Port securing works, Argol to Hoedic",
-          "result": "photo: stock photo (port cranes)"
+          "rank": 20,
+          "project": "Wadi Dayqah Pumped Hydropower Storage",
+          "result": "photo: news photo (Times of Oman, timesofoman.com)"
         },
         {
-          "rank": 22,
-          "project": "Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek",
+          "rank": 21,
+          "project": "TAQA Bratani UK North Sea decommissioning campaign",
           "result": "photo: stock photo (offshore oil platform)"
         },
         {
+          "rank": 22,
+          "project": "Revithoussa LNG Terminal Regasification Capacity",
+          "result": "photo: news photo (LNG Prime, lngprime.com)"
+        },
+        {
           "rank": 23,
-          "project": "Liaoning Zhuanghe nuclear power plant Phase I nuclear island and supporting BOP civil works",
-          "result": "photo: stock photo (thermal power plant)"
+          "project": "Hubei Electric Bulker Newbuild Deal",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 24,
-          "project": "Wadi Dayqah Pumped Hydropower Storage",
-          "result": "not checked"
+          "project": "Central Group MR product tanker newbuilds at Guangzhou Shipyard International",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 25,
-          "project": "TAQA Bratani UK North Sea decommissioning campaign",
-          "result": "not checked"
+          "project": "Langh Ship multipurpose vessel newbuilds at Guangji shipyard",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
         },
         {
           "rank": 26,
-          "project": "Revithoussa LNG Terminal Regasification Capacity",
-          "result": "not checked"
+          "project": "Bahrah Oil Field Development",
+          "result": "photo: stock photo (offshore oil platform)"
         },
         {
           "rank": 27,
-          "project": "Hubei Electric Bulker Newbuild Deal",
+          "project": "Gaston Lalitte quay development in Dieppe",
           "result": "not checked"
         },
         {
           "rank": 28,
-          "project": "Central Group MR product tanker newbuilds at Guangzhou Shipyard International",
+          "project": "Boat hall with lifting system",
           "result": "not checked"
         },
         {
           "rank": 29,
-          "project": "Langh Ship multipurpose vessel newbuilds at Guangji shipyard",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Bahrah Oil Field Development",
+          "project": "New intermodal (KV) terminal at Riesa harbour, Alter Hafen, lot 3 main construction",
           "result": "not checked"
         }
       ],
       "kept": [
-        "infra-1: US Gulf of Mexico Platform Subsea Installation Campaign (photo)",
-        "infra-2: Pier construction work – Port securing works, Argol to Hoedic (photo)",
-        "infra-3: Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek (photo)",
-        "infra-4: Liaoning Zhuanghe nuclear power plant Phase I nuclear island and supporting BOP civil works (photo)"
+        "infra-1: Wadi Dayqah Pumped Hydropower Storage (photo)",
+        "infra-2: TAQA Bratani UK North Sea decommissioning campaign (photo)",
+        "infra-3: Revithoussa LNG Terminal Regasification Capacity (photo)",
+        "infra-4: Bahrah Oil Field Development (photo)"
       ]
     }
   ]
