@@ -1,172 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-27",
-      "deepKind": "ranking",
-      "search": "brave",
-      "checked": 7,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Himachal Pradesh FDRE Procurement from SJVN",
-          "result": "photo: news photo (mercomindia, mercomindia.com)"
-        },
-        {
-          "rank": 2,
-          "project": "UPPCL 125 MW / 500 MWh BESS Tariff",
-          "result": "not checked"
-        },
-        {
-          "rank": 3,
-          "project": "Transformers – Shunt Reactors",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 4,
-          "project": "Shenzhen Energy Kamsarmax Newbuild",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 5,
-          "project": "Design, Supply, Erection, Installation, Testing & commissioning of grain silo system of total capacity 10,000 MT (4 X 2500 MT) on EPC basis at Latur MIDC, Latur, Taluka Latur, District Latur, Maharashtra State",
-          "result": "photo: stock photo (wheat field harvest)"
-        },
-        {
-          "rank": 6,
-          "project": "Works on Farive irrigated perimeter, Imahasoa Est Rural Commune, Betroka District, Anosy Region",
-          "result": "picture is padded with blurred sides, cannot fill a card"
-        },
-        {
-          "rank": 7,
-          "project": "Namibia LNG Import Terminal and CCGT Power Plant",
-          "result": "photo: stock photo (lng carrier ship)"
-        },
-        {
-          "rank": 8,
-          "project": "Project Sunflower Fridley Data Center Campus",
-          "result": "not checked"
-        },
-        {
-          "rank": 9,
-          "project": "EdgeConneX Pickaway County Gas-Fired Power Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Marine patrol vessels – technical consultation on tender for vessel for Faroe Islands",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Geliga Gas Field Development (Eni-Petronas)",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "GNL Med Vado Ligure Small-Scale LNG Terminal",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "MOL FSRU Conversion at Mukran",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Khavda Battery Storage Auction (NGEL)",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Bonny Gas Transport LNG Carrier Newbuilds",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "Neda VLCC Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Royal Wagenborg EasyMax 2.0 Fleet Renewal",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Lach Huyen Container Terminal",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Los Verdes Copper-Molybdenum Acquisition",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Finniss Lithium Restart - First Spodumene Shipment",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "South Africa BESIPPPP Bid Window 4 Battery Storage Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Adani Kutch Copper Smelter Anode Supply",
-          "result": "deep card (value found in source; capacity found; owner found)"
-        },
-        {
-          "rank": 23,
-          "project": "Development works on irrigated perimeter sites for training young farmers in Diffa and Tahoua regions",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Construction work – Steinwerder Süd – cable conduit crossing VE15, HDD drilling",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Boring machinery – electric multi-purpose drilling rig 2027",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Floating structures – protective barriers against Sargassum seaweed stranding",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "RWE Hydrogen-Ready Gas Power Plants (3 units)",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Korean Offshore Wind Cable Protection Supply",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "PFLNG Tiga",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Ca Na LNG-to-Power Project",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Himachal Pradesh FDRE Procurement from SJVN (photo)",
-        "infra-2: Design, Supply, Erection, Installation, Testing & commissioning of grain silo system of total capacity 10,000 MT (4 X 2500 MT) on EPC basis at Latur MIDC, Latur, Taluka Latur, District Latur, Maharashtra State (photo)",
-        "infra-3: Namibia LNG Import Terminal and CCGT Power Plant (photo)",
-        "infra-4: Adani Kutch Copper Smelter Anode Supply (deep card + photo)"
-      ]
-    },
-    {
       "date": "2026-11-28",
       "market": "",
       "deepKind": "packages",
@@ -5028,6 +4862,174 @@
         "infra-2: KN Energies Klaipėda CO2 Terminal (photo)",
         "infra-3: Muruntau Hydrometallurgical Plant No. 8 (Phase I) (photo)",
         "infra-4: Wilson ASA Dry Cargo Vessel Newbuilds (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 23,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Seven Borealis Vessel Sale and Leaseback",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "PEN new materials industrialization test project set, Liaoyang Petrochemical Branch",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 3,
+          "project": "Mexico 46-Project Renewable Approval Package",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 4,
+          "project": "Argentina LNG Expansion (Vaca Muerta)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 6,
+          "project": "Electricity distribution and control apparatus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 7,
+          "project": "Batteries – Implementation of Battery Energy Storage System at Čierny Váh – 140 MW/560 MWh",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 8,
+          "project": "Emergency generator – trailers for standby generator sets (lot 1) and 60 kVA standby generator sets (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 9,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 10,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 11,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 12,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 13,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 14,
+          "project": "60/10 kV transformers, joint tender",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 15,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 16,
+          "project": "Project Spectrum (Comanche Peak) Data Center Campus",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 17,
+          "project": "Molyhil Tungsten Project",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 18,
+          "project": "US Gulf of Mexico Platform Subsea Installation Campaign",
+          "result": "photo: stock photo (offshore oil platform)"
+        },
+        {
+          "rank": 19,
+          "project": "Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 20,
+          "project": "Normand Subsea Construction Support Vessel Charter",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 21,
+          "project": "Pier construction work – Port securing works, Argol to Hoedic",
+          "result": "photo: stock photo (port cranes)"
+        },
+        {
+          "rank": 22,
+          "project": "Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek",
+          "result": "photo: stock photo (offshore oil platform)"
+        },
+        {
+          "rank": 23,
+          "project": "Liaoning Zhuanghe nuclear power plant Phase I nuclear island and supporting BOP civil works",
+          "result": "photo: stock photo (thermal power plant)"
+        },
+        {
+          "rank": 24,
+          "project": "Wadi Dayqah Pumped Hydropower Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "TAQA Bratani UK North Sea decommissioning campaign",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Revithoussa LNG Terminal Regasification Capacity",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Hubei Electric Bulker Newbuild Deal",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Central Group MR product tanker newbuilds at Guangzhou Shipyard International",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Langh Ship multipurpose vessel newbuilds at Guangji shipyard",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Bahrah Oil Field Development",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: US Gulf of Mexico Platform Subsea Installation Campaign (photo)",
+        "infra-2: Pier construction work – Port securing works, Argol to Hoedic (photo)",
+        "infra-3: Tubing services – Installation of degassing pipelines in underground workings, JSW S.A. KWK Pniówek (photo)",
+        "infra-4: Liaoning Zhuanghe nuclear power plant Phase I nuclear island and supporting BOP civil works (photo)"
       ]
     }
   ]
