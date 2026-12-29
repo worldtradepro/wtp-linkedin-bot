@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "edition": "weekly",
+  "skip": false,
+  "subject": "US$384m tender: Railway signalling, telecom and ETCS…",
+  "preview": "192 new projects in 65 countries · 34 tenders · 120 awards · 129 trade-flow signals, 16 critical",
+  "counts": {
+    "epc": 192,
+    "tenders": 34,
+    "awards": 120,
+    "flow": 129,
+    "critical": 16,
+    "calls": 9,
+    "calendar": 0,
+    "notes": true,
+    "sectors": [
+      "energy:81",
+      "power:63",
+      "metals:11",
+      "agri:4",
+      "chem:3",
+      "infra:2",
+      "shipping:28"
+    ]
+  }
+}
