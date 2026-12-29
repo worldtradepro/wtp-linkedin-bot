@@ -1,5 +1,23 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-29 22:14 UTC - write, model claude-haiku-5-5, rows 14
+{'project_only': 3, 'differ': 14, 'full': 11}
+
+- Jaipur Metro Phase II (27914) | server None / haiku project_only | differs: owner [Rajasthan Metro Rail Corporation | Rajasthan Metro Rail Corporation Limited], capacity [ | Elevated viaducts with 12 and 11 elevated stations across two packages], contractors [['ABL-SAM India JV'] | ['ABL-SAM India JV (Ashoka Buildcon)']]
+- Cybastion Africa Data Centre Power Supply (27913) | server None / haiku full | differs: 
+- Saudi Landbridge Rail Programme, Riyadh Rail Link (27912) | server None / haiku full | differs: capacity [ | 35 km first construction package], value [USD 26.6 billion | USD 7 billion], contractors [[] | ['China Civil Engineering Construction Corporation with Al-Ayuni', 'Saudi Binladin Group', 'Hill International', 'Italferr', 'Sener']]
+- Seoul West Line Urban Railway (27911) | server None / haiku project_only | differs: capacity [ | 16.2 km urban railway], event_type [Other | Delay/Cancellation]
+- Jeonbuk and South Chungcheong Offshore Wind Zones (27910) | server None / haiku full | differs: capacity [2.5 GW | Jeonbuk 1.5GW and South Chungcheong 1GW (2.5GW total)]
+- Nacala Grain Terminal (27903) | server None / haiku full | differs: 
+- PIL 13,000 teu LNG Dual-Fuel Containership Newbuilds (27902) | server None / haiku full | differs: capacity [13,000 teu | two vessels of 13,000 teu each]
+- NextFloat Floating Wind Project (27898) | server None / haiku full | differs: owner [NextFloat consortium (Technip Energies, X1 Wind) | ]
+- Mercuria Argentina Refinery (27896) | server None / haiku full | differs: event_type [Other | Offtake/Supply agreement]
+- Tamil Nadu FDRE Power Procurement from SJVN (27886) | server None / haiku full | differs: owner [SJVN | ], contractors [[] | ['SJVN']]
+- Paparahandi Wind Power Projects (27885) | server None / haiku full | differs: 
+- Gujarat Substation for Jam Khambhaliya and Jamnagar Renewable Evacuation (27884) | server None / haiku project_only | differs: capacity [6.5 GW | 400/220 kV gas-insulated substation; supports 6.5 GW of renewables], contractors [['SPML Infra'] | ['SPML Infra', 'Power Grid Corporation of India']]
+- Amigo LNG Floating Facility (27873) | server None / haiku full | differs: owner [Amigo LNG | LNG Alliance], capacity [6MTPA | 6.0 million tonnes per annum]
+- New Fortress Mexico LNG Facility (27872) | server None / haiku full | differs: owner [New Fortress Energy | New Fortress Energy Inc], event_type [Other | Delivery/Commissioning]
+
 ## 2026-12-29 16:32 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
