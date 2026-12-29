@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-30",
+ "account": "main",
+ "dueAt": "2026-12-30T09:00:00.000Z",
+ "text": "$1.4bn. This week's biggest Asia Pacific deal on our project list.\n\nTop 3, week to 28 Dec:\n\n🥇 Samsung C&T won a $1.4bn (KRW1,877bn) EPC contract from Senoko Energy for a 1 GW gas power plant in Singapore. Work should start in January 2027, with power in 2030.\n🥈 McDermott won subsea and gas pipeline deals worth up to $850m for the Tangkulo gas field off Indonesia, after Mubadala Energy's final investment decision. First gas is due in early 2029.\n🥉 Uzbekistan's NMMC began building Hydrometallurgical Plant No. 8 at Muruntau, a $729.7m total investment for low-grade gold ore, starting at 20 million tonnes a year and rising to 30 million by 2030.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#AsiaPacific #projects #EPC",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@22e646b45d180ef2ac92cb8ca5ab8b78778f5bc0/globe/2026-12-30/top3-asia-012.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-29T07:44:10.730Z",
+ "postId": null
+}
