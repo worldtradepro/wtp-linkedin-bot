@@ -1,173 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-28",
-      "market": "",
-      "deepKind": "packages",
-      "search": "brave",
-      "checked": 7,
-      "photos": 3,
-      "deep": 1,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Tashan Phase III 2x1000 MW coal-fired power project, Shanxi",
-          "result": "photo: stock photo (coal mine)"
-        },
-        {
-          "rank": 2,
-          "project": "Railway construction – Track superstructure of AV/AC line and interconnections – track lot",
-          "result": "photo: stock photo (freight train)"
-        },
-        {
-          "rank": 3,
-          "project": "Sloanea gas field and FLNG development",
-          "result": "picture is padded with blurred sides, cannot fill a card"
-        },
-        {
-          "rank": 4,
-          "project": "Electricity power line construction – Linear construction works",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 5,
-          "project": "Lagoon sediment placement along Malamocco-Marghera Canal – 1st stage works (concession contract)",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Distribution transformers – Supply of 22 kV distribution transformers",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 7,
-          "project": "Helios Gua Musang Solar Supply MoU",
-          "result": "photo: stock photo (solar farm)"
-        },
-        {
-          "rank": 8,
-          "project": "Roofsol Battery Energy Storage Development",
-          "result": "deep card (value found in source; owner found)"
-        },
-        {
-          "rank": 9,
-          "project": "Western Downs Digital Park",
-          "result": "not checked"
-        },
-        {
-          "rank": 10,
-          "project": "Noko Solar Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "Capacity Investment Scheme Tender 12",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Xeldom-Narendra 400 kV Transmission Line",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Jeanne Baret Plug-in Hybrid Dredger",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "PRGT gas pipeline for Ksi Lisims LNG",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "RESS-6 Solar and Onshore Wind Auction Awards",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "SpaceX Starbase Data Center and Gas Plant",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "CONSTRUCTION OF SOLAR-POWERED POULTRY FARM ESTATE",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "Spare parts for hydraulic mine roof supports for PGG S.A. divisions – group 295-2",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Gas pipeline diagnostics with instrumented pigs (divided into 12 parts) II",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Pipeline-inspection services – Inspection of gas low-pressure pipeline",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Libiąż B wastewater treatment plant: BIO-waste processing with biogas for high-efficiency cogeneration",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Ships – Procurement of 1 survey vessel and transport trailer",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Oil and gas industry services – Geophysical measurement services for 3 years – 2026",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Two VLCC Tanker Newbuild Order",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "UPPCL 125 MW / 500 MWh BESS Tariff",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Transformers – Shunt Reactors",
-          "result": "not checked"
-        },
-        {
-          "rank": 27,
-          "project": "Rajasthan 500 MW Standalone BESS Projects",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "Shenzhen Energy Kamsarmax Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 29,
-          "project": "Works on Farive irrigated perimeter, Imahasoa Est Rural Commune, Betroka District, Anosy Region",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Natural gas distribution mains: rehabilitation, optimisation and new network construction works",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Tashan Phase III 2x1000 MW coal-fired power project, Shanxi (photo)",
-        "infra-2: Railway construction – Track superstructure of AV/AC line and interconnections – track lot (photo)",
-        "infra-3: Helios Gua Musang Solar Supply MoU (photo)",
-        "infra-4: Roofsol Battery Energy Storage Development (deep card + photo)"
-      ]
-    },
-    {
       "date": "2026-11-30",
       "market": "ships",
       "deepKind": "ranking",
@@ -5025,6 +4858,174 @@
         "infra-2: TAQA Bratani UK North Sea decommissioning campaign (photo)",
         "infra-3: Revithoussa LNG Terminal Regasification Capacity (photo)",
         "infra-4: Bahrah Oil Field Development (photo)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 5,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "Cadeler Monopile Foundation Installation Contract",
+          "result": "photo: stock photo (wind turbines)"
+        },
+        {
+          "rank": 2,
+          "project": "Zhuweichi Aobao mining area construction project, Dornogovi province",
+          "result": "photo: stock photo (open pit mine)"
+        },
+        {
+          "rank": 3,
+          "project": "Railway infrastructure maintenance – Norra Malmbanan",
+          "result": "photo: stock photo (logistics warehouse)"
+        },
+        {
+          "rank": 4,
+          "project": "Xinjiang Tianhe green resin low-carbon upgrade demo (phase 1) ethanol package 2 full-plant EPC",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 5,
+          "project": "Zhangye industrial tail gas and renewable green hydrogen to green methanol demonstration project",
+          "result": "photo: stock photo (gas pipeline)"
+        },
+        {
+          "rank": 6,
+          "project": "Egypt new pesticide and functional chemicals project",
+          "result": "no deep card: source did not open: page.goto: Download is starting\nCall log:\n  - navigating to "
+        },
+        {
+          "rank": 7,
+          "project": "Indonesia national petroleum polypropylene project",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Petrokimia Gresik 300 kt/yr soda ash project",
+          "result": "no deep card: source did not open: page.goto: Download is starting\nCall log:\n  - navigating to "
+        },
+        {
+          "rank": 9,
+          "project": "Jade Subsea Installation Campaign Offshore Brazil",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Project Maverick Data Center",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Akkuyu Nuclear Power Plant",
+          "result": "no deep card: value found in source; capacity found; owner found; not a who-builds project (no bid race, no named client and winner) and no other layout fits"
+        },
+        {
+          "rank": 12,
+          "project": "Cyan Sentinel Multipurpose Support Vessel Newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Wilson Methanol-Ready Dry Cargo Newbuild Quartet",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Ramat Beka Battery Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Design and construction of mobile \"Rigless\" work platform for installing and removing geothermal pumps",
+          "result": "not checked"
+        },
+        {
+          "rank": 16,
+          "project": "Construction of photovoltaic plant on Niemark landfill for Entsorgungsbetriebe Lübeck",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "Seven Borealis Vessel Sale and Leaseback",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "PEN new materials industrialization test project set, Liaoyang Petrochemical Branch",
+          "result": "no deep card: source did not open: page.goto: Download is starting\nCall log:\n  - navigating to "
+        },
+        {
+          "rank": 19,
+          "project": "Mexico 46-Project Renewable Approval Package",
+          "result": "no deep card: value found in source; capacity found; owner found; only 1 priced projects to compare"
+        },
+        {
+          "rank": 20,
+          "project": "Argentina LNG Expansion (Vaca Muerta)",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Power transformers – Retele Electrice Romania",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Electricity distribution and control apparatus",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Emergency generator – trailers for standby generator sets (lot 1) and 60 kVA standby generator sets (lot 2)",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Distribution transformers – MV/LV (lot 1) and 22/0.4 kV (lot 2)",
+          "result": "not checked"
+        },
+        {
+          "rank": 25,
+          "project": "Overhead power lines – Supply of transformers (II)",
+          "result": "not checked"
+        },
+        {
+          "rank": 26,
+          "project": "Biomass district-heating plant construction, León Sustainable Heat Network (Just Transition Fund)",
+          "result": "not checked"
+        },
+        {
+          "rank": 27,
+          "project": "Substation modernisation and SCADA integration, DELGAZ GRID stage 4, 3 lots (Iasi, Neamt, Suceava)",
+          "result": "not checked"
+        },
+        {
+          "rank": 28,
+          "project": "Supply of Substation Compound Equipment",
+          "result": "not checked"
+        },
+        {
+          "rank": 29,
+          "project": "Meta-Linked Enhanced Geothermal Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 30,
+          "project": "Zhejiang Xinyihai 9,800 dwt Chemical Tanker Newbuild",
+          "result": "no deep card: value found in source; owner found; too thin for the main page (3 rows, 0 brief companies; needs 4 rows or 2 companies)"
+        }
+      ],
+      "kept": [
+        "infra-1: Cadeler Monopile Foundation Installation Contract (photo)",
+        "infra-2: Zhuweichi Aobao mining area construction project, Dornogovi province (photo)",
+        "infra-3: Railway infrastructure maintenance – Norra Malmbanan (photo)",
+        "infra-4: Zhangye industrial tail gas and renewable green hydrogen to green methanol demonstration project (photo)"
       ]
     }
   ]

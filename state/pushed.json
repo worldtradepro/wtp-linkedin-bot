@@ -285,6 +285,10 @@
     "2026-12-29:infra-1": "outbox",
     "2026-12-29:infra-2": "outbox",
     "2026-12-29:infra-3": "outbox",
-    "2026-12-29:infra-4": "outbox"
+    "2026-12-29:infra-4": "outbox",
+    "2026-12-30:infra-1": "outbox",
+    "2026-12-30:infra-2": "outbox",
+    "2026-12-30:infra-3": "outbox",
+    "2026-12-30:infra-4": "outbox"
   }
 }
