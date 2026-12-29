@@ -1,5 +1,20 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-29 00:38 UTC - write, model claude-haiku-5-5, rows 11
+{'full': 10, 'differ': 11, 'project_only': 1}
+
+- atNorth Denmark Data Centre Carbon Capture Pilot (27744) | server None / haiku full | differs: capacity [about 130 tonnes of CO2 a year | About 130 tonnes of CO2 captured per year (preliminary estimate)], contractors [[] | ['Søren Jensen Engineering', 'Solar', 'University of Southern Denmark']], financiers [[] | ['atNorth']]
+- G R Infraprojects BESS Supply Order (27734) | server None / haiku full | differs: owner [ | NTPC], contractors [['Lineage Power'] | ['Lineage Power', 'G R Infraprojects']]
+- Project Maverick Data Center (27733) | server None / haiku full | differs: capacity [300 MW | On-site gas plant halved to 300 MW (from 600 MW)], value [USD 6.6 billion | ], contractors [[] | ['Red Post Energy']]
+- Ramat Beka Battery Storage (27731) | server None / haiku full | differs: capacity [3,800-4,200 MWh | 3,800-4,200 MWh battery storage]
+- Nacala Grain Terminal (27729) | server None / haiku full | differs: 
+- Wilson Methanol-Ready Dry Cargo Newbuild Quartet (27728) | server None / haiku full | differs: capacity [9,000 dwt | Four 9,000 dwt methanol-ready dry cargo vessels, 125 m length, about 12,600 cu m cargo hold], value [ | USD 81-162 million], contractors [['Swan Defence and Heavy Industries'] | ['Swan Defence and Heavy Industries', 'Conoship International']]
+- Cyan Sentinel Multipurpose Support Vessel Newbuilds (27727) | server None / haiku project_only | differs: capacity [ | 4 vessels, 65 m each]
+- NSICT Terminal Tenure Extension (O&M) (27716) | server None / haiku full | differs: owner [J N Port Authority | Jawaharlal Nehru Port Authority], capacity [6 lakh TEUs a year (minimum guaranteed throughput) | ], contractors [['DP World'] | ['DP World Ltd']]
+- Akkuyu Nuclear Power Plant (27710) | server None / haiku full | differs: capacity [ | 4,800 MW (four VVER-1200 reactors)], value [ | USD 20 billion], contractors [[] | ['Rosatom']]
+- Cadeler Monopile Foundation Installation Contract (27704) | server None / haiku full | differs: 
+- Jade Subsea Installation Campaign Offshore Brazil (27695) | server None / haiku full | differs: 
+
 ## 2026-12-28 19:00 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
