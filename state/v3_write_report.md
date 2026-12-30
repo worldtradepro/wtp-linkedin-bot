@@ -1,5 +1,26 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-30 22:05 UTC - write, model claude-haiku-5-5, rows 24
+{'page unreadable': 7, 'full': 16, 'differ': 17, 'project_only': 1}
+
+- Sodegaura Precious-Metal Recovery Facilities (28121) | server None / haiku full | differs: 
+- Namrup Solar Project Forecasting and Scheduling (28119) | server None / haiku full | differs: 
+- Gujarat STU-Connected Solar Project BoS Works (28118) | server None / haiku full | differs: 
+- Bihar Floating Solar with Storage Pre-Feasibility (28117) | server None / haiku full | differs: owner [Rajasthan Electronics & Instruments (REIL) | ]
+- Juniper Green SJVN Hybrid Project (28116) | server None / haiku full | differs: capacity [300 MW | 300 MW hybrid]
+- Odisha Power Project BTG Package (28115) | server None / haiku project_only | differs: owner [ | Odisha Power Generation Corporation Ltd (OPGCL)], capacity [ | 2 x 660 MW], value [INR 100 billion | INR 80-100 billion], contractors [['BHEL'] | ['Bharat Heavy Electricals Ltd (BHEL)']]
+- M-VAULT 8 Data Centre (28111) | server None / haiku full | differs: 
+- Port of Barcelona Shore Power Concession (28108) | server None / haiku full | differs: owner [Port of Barcelona | Port of Barcelona (Barcelona Port Authority)], value [ | EUR 150 million]
+- Puerto Bahía LNG FSRU Agreement (28107) | server None / haiku full | differs: owner [Frontera Energy | Frontera Energy (via Sociedad Portuaria Puerto Bahía)], capacity [ | 500 MMcfd], event_type [Award | Equipment/vessel order]
+- Amigo LNG FLNG Processing Barges (28104) | server None / haiku full | differs: capacity [ | 6 million tonnes per annum], event_type [Equipment/vessel order | Award]
+- GasLog Skagen LNG Carrier Auction (28102) | server None / haiku full | differs: owner [CDB Financial Leasing | China Development Bank Financial Leasing], capacity [ | 155,000 cu m]
+- Finniss BP33 Underground Lithium Mine (28098) | server None / haiku full | differs: capacity [ | 10.1 million tonnes of mined ore]
+- South Africa Gas-to-Power Procurement (28097) | server None / haiku full | differs: owner [South African government; Eskom | Government of South Africa; Eskom]
+- Aikido Floating Offshore-Wind Data Centre Demonstrator (28096) | server None / haiku full | differs: 
+- SCI 1,800 TEU Containership Charter (28093) | server None / haiku full | differs: event_type [Other | Award]
+- NRG Donie Texas Gas-Fired Power Plant (28072) | server None / haiku full | differs: capacity [1.2 GW | 1.2 GW combined-cycle gas]
+- Riyah 1 and Riyah 2 Wind Farms (28069) | server None / haiku full | differs: owner [ | OQ Alternative Energy and TotalEnergies], capacity [222 MW | 222 MW export], contractors [[] | ['Goldwind', 'Huadong Engineering Corporation (PowerChina subsidiary)']]
+
 ## 2026-12-30 16:07 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
