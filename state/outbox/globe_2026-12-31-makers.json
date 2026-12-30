@@ -1,0 +1,16 @@
+{
+ "key": "globe:2026-12-31-makers",
+ "account": "main",
+ "dueAt": "2026-12-31T09:00:00.000Z",
+ "text": "Who makes Ex equipment? The US leads our supplier list with 626 makers.\n\nExplosion-proof equipment: 4,751 companies in 77 countries on our list. The five countries with the most makers:\n\n🥇 United States: 626 makers, 748 companies in all\n🥈 China: 562 makers, 618 companies in all\n🥉 Germany: 475 makers, 543 companies in all\n4. United Kingdom: 393 makers, 483 companies in all\n5. Italy: 236 makers, 270 companies in all\n\nCounts are from our own supplier list, not the whole market.\n\nYour Turn: which country do you buy Ex equipment from?\n\n♻️ Repost to help someone who is looking for a supplier.\n✅ Follow this page: who makes what, and where, every day.\n\n#procurement #sourcing #suppliers",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@8f33818db1fd5ec768701c2e42b09fe5c6795a3b/globe/2026-12-31-makers/who-makes-ex-equipment-014.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-30T07:53:43.467Z",
+ "postId": null
+}
