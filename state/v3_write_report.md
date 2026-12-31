@@ -1,5 +1,23 @@
 # v3 extraction on Actions (write)
 
+## 2026-12-31 21:53 UTC - write, model claude-haiku-5-5, rows 16
+{'page unreadable': 2, 'full': 12, 'differ': 14, 'limited': 1, 'project_only': 1}
+
+- Punjab and KP Water and Flood Protection Loans (28312) | server None / haiku full | differs: 
+- Mailo 3 Solar Phase (28296) | server None / haiku full | differs: financiers [[] | ['Standard Bank South Africa', 'FMO']]
+- Aurangabad Solar-plus-Storage (Bihar) (28294) | server None / haiku full | differs: 
+- Dugdha Coal Washery 25 MW Solar (28293) | server None / haiku full | differs: value [INR 1.3 billion | ], contractors [['KPI Green Energy'] | []]
+- NTPC Green Tranche II BESS EPC (28292) | server None / haiku full | differs: 
+- Sinnar Thermal Power Project (28291) | server None / haiku limited | differs: owner [Sinnar Thermal Power | ], value [INR 50 billion | ], event_type [Financing | ], financiers [['Indian Railway Finance Corporation (IRFC)'] | []]
+- Hazira Gas Power Plant (ONGC) (28290) | server None / haiku full | differs: owner [ONGC | Oil and Natural Gas Corporation Ltd (ONGC)], event_type [Other | Acquisition/Sale]
+- India Battery Energy Storage Scheme (28289) | server None / haiku full | differs: 
+- COSCO 6,000 TEU Containership Newbuild Order (28286) | server None / haiku project_only | differs: owner [COSCO Asset Management | COSCO Shipping], capacity [6,000 teu | 12 x 6,000 TEU containerships], value [USD 1 billion | USD 1.01 billion], contractors [['Huangpu Wenchong Shipbuilding'] | ['Huangpu Wenchong Shipbuilding', 'China Shipbuilding Trading']]
+- Teck Germanium Zinc Offtake from Turkish Mine (28285) | server None / haiku full | differs: 
+- Project Crucible (28284) | server None / haiku full | differs: 
+- TP-OTC Black Sea Subsea IRM Services (28267) | server None / haiku full | differs: 
+- NRG Texas Bring-Your-Own-Power Gas Plant (28262) | server None / haiku full | differs: value [ | USD 3.2 billion], contractors [[] | ['GE Vernova', 'TIC - The Industrial Company (Kiewit subsidiary)']]
+- Sub-Saharan Africa Onshore Project (SMDC Consortium) (28258) | server None / haiku full | differs: 
+
 ## 2026-12-31 16:25 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
