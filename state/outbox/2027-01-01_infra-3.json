@@ -1,0 +1,16 @@
+{
+ "key": "2027-01-01:infra-3",
+ "account": "infra",
+ "dueAt": "2027-01-01T13:00:00.000Z",
+ "text": "🇿🇦 🏗️ Government of South Africa and Eskom lead South Africa gas-to-power procurement\n\nPretoria is revising its plan to buy gas-fired generation capacity after earlier setbacks.\n\nProject snapshot\n📍 South Africa · Power & Transmission\n🏢 Owner: Government of South Africa; Eskom\n🔧 Stage: In tender\n📊 Scale: Large\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: africa-energy\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Image: African Energy\n\n#Infrastructure #PowerTransmission #SouthAfrica",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2027-01-01/infra-3.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-31T10:49:28.911Z",
+ "postId": null
+}

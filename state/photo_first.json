@@ -1,173 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-01",
-      "market": "",
-      "deepKind": "",
-      "search": "brave",
-      "checked": 8,
-      "photos": 4,
-      "deep": 0,
-      "candidates": [
-        {
-          "rank": 1,
-          "project": "Capital Tankers 14-Vessel Newbuild Acquisition",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 2,
-          "project": "Donghae Data Center Campus",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 3,
-          "project": "Dieppe-Le Tréport Offshore Wind Farm",
-          "result": "photo: stock photo (port cranes)"
-        },
-        {
-          "rank": 4,
-          "project": "Supply and installation of 150 kV HVAC submarine and land links, Phlegraean area (Ischia interconnections)",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 5,
-          "project": "Electricity power line construction works – ENEDIS PFA de Lyon climatic hazards contracts 2027-2032",
-          "result": "not checked"
-        },
-        {
-          "rank": 6,
-          "project": "Korotoa Solar",
-          "result": "photo: stock photo (solar farm)"
-        },
-        {
-          "rank": 7,
-          "project": "Distribution Network Upgrading Works for Blantyre Water Board in Kabula and Soche Zones",
-          "result": "no PEXELS_API_KEY: Pexels skipped"
-        },
-        {
-          "rank": 8,
-          "project": "AQUA MONTIS – Torrent regulation in mountain basins, Kalampaka Forest Office and Thessaly Y.D. (EL08)",
-          "result": "photo: stock photo (irrigation canal)"
-        },
-        {
-          "rank": 9,
-          "project": "Australian Wind Farm Expansion with Battery",
-          "result": "photo: news photo (Renew Economy, reneweconomy.com.au)"
-        },
-        {
-          "rank": 10,
-          "project": "Unnamed Wind Farm (EPBC Approval)",
-          "result": "not checked"
-        },
-        {
-          "rank": 11,
-          "project": "NYK 37,000 dwt Methanol Dual-Fuel Carrier Newbuild",
-          "result": "not checked"
-        },
-        {
-          "rank": 12,
-          "project": "Bihar Government Buildings Rooftop Solar",
-          "result": "not checked"
-        },
-        {
-          "rank": 13,
-          "project": "Balder Phase VI",
-          "result": "not checked"
-        },
-        {
-          "rank": 14,
-          "project": "Orca Project FPSO Gato do Mato",
-          "result": "not checked"
-        },
-        {
-          "rank": 15,
-          "project": "Kenya Thermal IPP Fuel Supply Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 16,
-          "project": "New South Wales Wind and Solar Tender",
-          "result": "not checked"
-        },
-        {
-          "rank": 17,
-          "project": "Yang Ming 24,000 TEU LNG Dual-Fuel Containership Programme",
-          "result": "not checked"
-        },
-        {
-          "rank": 18,
-          "project": "OS ELITE-600 and OS ELITE-800 Standardised FPSO Hulls",
-          "result": "not checked"
-        },
-        {
-          "rank": 19,
-          "project": "Kangankunde Rare Earths Project",
-          "result": "not checked"
-        },
-        {
-          "rank": 20,
-          "project": "Offshore services – Nautilus Interconnector – Marine Seabed Surveys",
-          "result": "not checked"
-        },
-        {
-          "rank": 21,
-          "project": "Stabilization of Rock slopes to prevent geomorphic hazards at kadana Dam.",
-          "result": "not checked"
-        },
-        {
-          "rank": 22,
-          "project": "Kadana - Test Bore hole Between First Row Grouting and Second Row Grouting in Left & Right NOF Sections at Kadana Dam.",
-          "result": "not checked"
-        },
-        {
-          "rank": 23,
-          "project": "Design and Construction of Cofferdam on downstream of Kadana Dam, also carrying out necessary dewatering and concrete work",
-          "result": "not checked"
-        },
-        {
-          "rank": 24,
-          "project": "Construction of Dadure Small Scale Irrigation Project for Teticha Woreda at Sororo and Hangae Kebele",
-          "result": "not checked"
-        },
-        {
-          "rank": 25,
-          "project": "Drilling of exploratory holes through masonry and Earthen Dam of kadana dam for collecting 150 mm Dia & 54 mm Dia Cores/Borehole /Videography /Requiered Testing at Kadana Dam site,Ta.Kadana Dist.Mahisagar",
-          "result": "not checked"
-        },
-        {
-          "rank": 26,
-          "project": "Changchun–Shijiazhuang gas pipeline and Panjin–Chifeng connecting line, 13 pipeline works, general construction contract (section 4)",
-          "result": "no deep card: source did not open: page.goto: Download is starting\nCall log:\n  - navigating to "
-        },
-        {
-          "rank": 27,
-          "project": "Ramayapatnam Greenfield Refinery and Petrochemical Complex",
-          "result": "not checked"
-        },
-        {
-          "rank": 28,
-          "project": "IPTO Dodecanese and North Aegean Interconnections",
-          "result": "no deep card: source page has too little text (259 chars)"
-        },
-        {
-          "rank": 29,
-          "project": "Sloanea gas field and FLNG development",
-          "result": "not checked"
-        },
-        {
-          "rank": 30,
-          "project": "Gazprom Compressor-Station Power Conversion Pilot",
-          "result": "not checked"
-        }
-      ],
-      "kept": [
-        "infra-1: Dieppe-Le Tréport Offshore Wind Farm (photo)",
-        "infra-2: Korotoa Solar (photo)",
-        "infra-3: AQUA MONTIS – Torrent regulation in mountain basins, Kalampaka Forest Office and Thessaly Y.D. (EL08) (photo)",
-        "infra-4: Australian Wind Farm Expansion with Battery (photo)"
-      ]
-    },
-    {
       "date": "2026-12-03",
       "market": "",
       "deepKind": "",
@@ -4983,6 +4816,144 @@
         "infra-2: Jade Subsea Installation Campaign Offshore Brazil (photo)",
         "infra-3: Saudi Landbridge Rail Programme, Riyadh Rail Link (photo)",
         "infra-4: Coal or rock-cutting machinery – Remediation of Landslides at the PJS Suvodol Open-Pit Mine (REK Bitola) (photo)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "market": "",
+      "deepKind": "",
+      "mainLayout": "",
+      "search": "brave",
+      "checked": 5,
+      "photos": 4,
+      "deep": 0,
+      "candidates": [
+        {
+          "rank": 1,
+          "project": "GasLog Skagen LNG Carrier Auction",
+          "result": "no PEXELS_API_KEY: Pexels skipped"
+        },
+        {
+          "rank": 2,
+          "project": "NRG Donie Texas Gas-Fired Power Plant",
+          "result": "photo: stock photo (gas turbine power station)"
+        },
+        {
+          "rank": 3,
+          "project": "Jeonbuk and South Chungcheong Offshore Wind Zones",
+          "result": "photo: stock photo (offshore wind farm)"
+        },
+        {
+          "rank": 4,
+          "project": "South Africa Gas-to-Power Procurement",
+          "result": "photo: news photo (African Energy, africa-energy.com)"
+        },
+        {
+          "rank": 5,
+          "project": "Study, supply and construction of two converter and two substations, DC link Corinth–Kos (2 x 500 MW)",
+          "result": "photo: stock photo (power plant cooling towers)"
+        },
+        {
+          "rank": 6,
+          "project": "Riyah 1 and Riyah 2 Wind Farms",
+          "result": "not checked"
+        },
+        {
+          "rank": 7,
+          "project": "M-VAULT 8 Data Centre",
+          "result": "not checked"
+        },
+        {
+          "rank": 8,
+          "project": "Finniss BP33 Underground Lithium Mine",
+          "result": "not checked"
+        },
+        {
+          "rank": 9,
+          "project": "NextFloat Floating Wind Project",
+          "result": "not checked"
+        },
+        {
+          "rank": 10,
+          "project": "Puerto Bahía LNG FSRU Agreement",
+          "result": "not checked"
+        },
+        {
+          "rank": 11,
+          "project": "Port of Barcelona Shore Power Concession",
+          "result": "not checked"
+        },
+        {
+          "rank": 12,
+          "project": "Sodegaura Precious-Metal Recovery Facilities",
+          "result": "not checked"
+        },
+        {
+          "rank": 13,
+          "project": "Various fender equipment supply (Lot 1) and underwater services (Lot 2), GPMM jurisdiction",
+          "result": "not checked"
+        },
+        {
+          "rank": 14,
+          "project": "Construction of Codzienna, Władysława Łokietka and Pratulińska streets (from ul. Młodzieńcza to ul. Handlowa)",
+          "result": "not checked"
+        },
+        {
+          "rank": 15,
+          "project": "Amigo LNG Floating Facility",
+          "result": "no deep card: source page has too little text (274 chars)"
+        },
+        {
+          "rank": 16,
+          "project": "Mercuria Argentina Refinery",
+          "result": "not checked"
+        },
+        {
+          "rank": 17,
+          "project": "PIL 13,000 teu LNG Dual-Fuel Containership Newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 18,
+          "project": "Mexico 46-Project Renewable Approval Package",
+          "result": "no deep card: source page has too little text (274 chars)"
+        },
+        {
+          "rank": 19,
+          "project": "Project Maverick Data Center",
+          "result": "not checked"
+        },
+        {
+          "rank": 20,
+          "project": "Cyan Sentinel Multipurpose Support Vessel Newbuilds",
+          "result": "not checked"
+        },
+        {
+          "rank": 21,
+          "project": "Wilson Methanol-Ready Dry Cargo Newbuild Quartet",
+          "result": "not checked"
+        },
+        {
+          "rank": 22,
+          "project": "Ramat Beka Battery Storage",
+          "result": "not checked"
+        },
+        {
+          "rank": 23,
+          "project": "Design and construction of mobile \"Rigless\" work platform for installing and removing geothermal pumps",
+          "result": "not checked"
+        },
+        {
+          "rank": 24,
+          "project": "Construction of photovoltaic plant on Niemark landfill for Entsorgungsbetriebe Lübeck",
+          "result": "not checked"
+        }
+      ],
+      "kept": [
+        "infra-1: NRG Donie Texas Gas-Fired Power Plant (photo)",
+        "infra-2: Jeonbuk and South Chungcheong Offshore Wind Zones (photo)",
+        "infra-3: South Africa Gas-to-Power Procurement (photo)",
+        "infra-4: Study, supply and construction of two converter and two substations, DC link Corinth–Kos (2 x 500 MW) (photo)"
       ]
     }
   ]

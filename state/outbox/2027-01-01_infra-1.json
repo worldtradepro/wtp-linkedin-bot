@@ -1,0 +1,16 @@
+{
+ "key": "2027-01-01:infra-1",
+ "account": "infra",
+ "dueAt": "2027-01-01T07:00:00.000Z",
+ "text": "🇺🇸 🏗️ NRG Energy: NRG Donie Texas Gas-Fired Power Plant in USA\n\nNRG Energy has agreed a 15-year power deal with a hyperscaler to back a $3.2 billion, 1.2 GW gas-fired combined-cycle plant near Donie, Texas. It is the first project under the company's BYOP strategy.\n\nProject snapshot\n📍 USA · Power & Transmission\n🏢 Owner: NRG Energy\n⚡ Capacity: 1.2 GW combined-cycle gas\n💰 Value: USD 3.2 billion\n🔧 Stage: Development, before tender\n🎯 Worth a look for: transmission EPC, transformer and cable suppliers, substation contractors\n\nSource: Construction Review Africa\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Nikolai Kolosov / Unsplash\n\n#Infrastructure #PowerTransmission #USA",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2027-01-01/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2026-12-31T10:49:28.473Z",
+ "postId": null
+}

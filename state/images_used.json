@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-30",
-      "id": "infra-1",
-      "url": "https://images.unsplash.com/photo-1675116731363-c17d957f3444",
-      "hash": "a177a8a99d97b0ee3503e8cbf78e1565c264fbc6"
-    },
-    {
-      "date": "2026-11-30",
-      "id": "infra-2",
-      "url": "https://images.unsplash.com/photo-1750074905166-4d139944b868",
-      "hash": "0979022660f0bfe7f76bc739702a968ceb5c77f4"
-    },
-    {
       "date": "2026-12-01",
       "id": "infra-1",
       "url": "https://media.datacenterdynamics.com/media/images/core_scientific.2e16d0ba.fill-1200x630.png",
@@ -989,6 +977,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1593539568552-88c7fcbb06b6",
       "hash": "357f5ed154c3d9062026b785aa3acc810f765e7c"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "infra-1",
+      "url": "https://images.unsplash.com/photo-1766246719951-0d21674dd9b2",
+      "hash": "02e80f41116da5371b78dbc74c57a34229eab872"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "infra-2",
+      "url": "https://images.unsplash.com/photo-1759899344035-ac8e2d9a45e0",
+      "hash": "9b27c52fed52b364b688448b7f5a33eeab011d5d"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "infra-3",
+      "url": "https://www.africa-energy.com/storage/95306/Gourikwa-scaled-Eskom.jpg",
+      "hash": "c1e1dcbc6b7a32d62c02406c3f61bfea051b8677"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "infra-4",
+      "url": "https://images.unsplash.com/photo-1604614765191-02ea6bdb941b",
+      "hash": "80e80dd771b4986e2b11eb0061edef3ec59de30b"
     }
   ]
 }
