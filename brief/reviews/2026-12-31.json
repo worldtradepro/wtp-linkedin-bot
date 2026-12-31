@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-31",
+ "slug": "buyer-briefing-2026-w53",
+ "model": "claude-opus-5-5 (Claude subscription)",
+ "blocked": false,
+ "why": "",
+ "before": {
+  "suppliers": 14,
+  "flows": 3,
+  "top": 3
+ },
+ "after": {
+  "suppliers": 13,
+  "flows": 1,
+  "top": 3
+ },
+ "removed": {
+  "suppliers": [
+   22
+  ],
+  "flows": [
+   1,
+   13
+  ],
+  "top": [],
+  "question": false,
+  "guide": false
+ },
+ "notes": [
+  "Top 1 kept: deals 1–5 are CNCEC with four buyers (Xinjiang Tianhe twice, Zhangye Dawei, Nantong Taihe, Petrokimia Gresik), in China, Egypt and Indonesia, worth US$85.3m to US$402.4m.",
+  "Top 2 kept: the steel pipe +2.9% month / +24.9% year and switchgear +13.1% year figures match the BLS PPI rows. It reports prices and does not predict them.",
+  "Top 3 kept: the material backs both the LNG tanker diversions (flows 3, 10, 11) and the new Hormuz attacks (flows 9, 12, 13).",
+  "Title note: deal 3 (Nantong Taihe) has role 'contractor', not EPC, so 'five chemical plant EPC deals' overstates it slightly. The title is outside what I can remove, so the editor should fix it.",
+  "Suppliers 1, 2, 3, 4, 16 kept: each is a CNCEC or CPECC EPC/contract award from the named buyer, and the 'won' text matches the project.",
+  "Supplier 10 (Saipem) kept: an offshore construction award, though the material gives no buyer.",
+  "Supplier 7 (Seatrium) kept: the EPCIC of two process barges and the 6.0 mtpa capacity are supported. Duplicate deal 6 was correctly left out.",
+  "Supplier 18 (Swan) kept: a newbuild order from Wilson. Deal 42 (Conoship, the ship designer) was correctly left out.",
+  "Supplier 12 (BHEL) kept: the BTG package for 2 x 660 MW matches. The source URL says the full award follows an initial phase, which is worth watching.",
+  "Supplier 20 (SPML) kept: the GIS substation for renewable evacuation fits 'supports 6.5 GW'.",
+  "Suppliers 8, 9 (Vestas) kept: turbine supply orders, and the text matches the capacity.",
+  "Supplier 13 (Alkhorayef) kept: pipeline construction for Maaden matches the project.",
+  "Supplier 22 (Lineage Power) removed: deal 21 shows G R Infraprojects as the party that placed the order, and the project is named 'G R Infraprojects BESS Supply Order'. Lineage's direct buyer is G R Infraprojects, not NTPC, so the row names the wrong buyer.",
+  "Flow 10 kept: the diversion towards the Yucatan Channel is in the source. The 'may take longer routes, check delivery dates' line is hedged advice, but it is close to the limit.",
+  "Flow 1 removed: the source covers LNG, crude and refined products from the Gulf Coast. The item widens that to all cargo and to readers' equipment shipments, which goes beyond the source.",
+  "Flow 13 removed: it is mainly about oil prices, not freight, ports, duties or export limits. 'Cargo moving through the Gulf faces higher risk' is not in the source. Flow 12 also shows Brent settled lower that day, so 'pushed Brent up' is misleading.",
+  "Question kept: 2.9% and 24.9% match the steel pipe prices row, and it accuses no supplier.",
+  "Guide kept: the blurb matches the guide title and summary (reactors, spark test, ribbon blender, vacuum pumps, PED/ATEX/PSM, RFQ).",
+  "No block: no company is accused of wrongdoing, most of the supplier table is correct, and nothing reads as paid promotion."
+ ]
+}
