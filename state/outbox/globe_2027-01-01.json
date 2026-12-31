@@ -1,0 +1,16 @@
+{
+ "key": "globe:2027-01-01",
+ "account": "main",
+ "dueAt": "2027-01-01T09:00:00.000Z",
+ "text": "$2.3bn. This week's biggest shipbuilding deal on our project list.\n\nTop 3, week to 30 Dec:\n\n🥇 Seatrium won a contract worth about $2.3bn (more than S$3bn) to build two process barges for Amigo LNG, a 6 Mtpa floating LNG plant in Mexico. Delivery is set for late 2029.\n🥈 Jiangsu Zhiyuan Shipbuilding won a contract worth about $25m (RMB167.3m) to build a 9,800 dwt stainless steel chemical tanker for Zhejiang Xinyihai Chemical Transportation.\n🥉 Seong Ho Shipping used an option for a third 6,800 dwt chemical tanker at SK Oceanplant. The option costs $24.9m, and the three-ship contract is now worth $74.8m.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#shipbuilding #shipping #maritime",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@286754cf93c128bbcd6198bd1bd929e734edb30a/globe/2027-01-01/top3-ship-013.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2026-12-31T07:25:36.847Z",
+ "postId": null
+}

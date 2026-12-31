@@ -243,10 +243,26 @@
    ],
    "group": "asia",
    "days": 7
+  },
+  "2027-01-01": {
+   "type": "rank",
+   "no": 13,
+   "file": "top3-ship-013.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@286754cf93c128bbcd6198bd1bd929e734edb30a/globe/2027-01-01/top3-ship-013.jpg",
+   "postId": "outbox:globe:2027-01-01",
+   "dueAt": "2027-01-01T09:00:00.000Z",
+   "picks": [
+    "Amigo LNG floating plant",
+    "Xinyihai 9,800 dwt Chem Tanker",
+    "Seong Ho third chemical tanker"
+   ],
+   "group": "ship",
+   "days": 7
   }
  },
- "rankNo": 12,
- "rankIndex": 14,
+ "rankNo": 13,
+ "rankIndex": 2,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -254,9 +270,9 @@
    "Goyang Changneung CHP Plant"
   ],
   "ship": [
-   "Asyad LNG Carrier Order",
-   "Danaos Containership Charters",
-   "Two VLCC Tanker Newbuild Order"
+   "Amigo LNG floating plant",
+   "Xinyihai 9,800 dwt Chem Tanker",
+   "Seong Ho third chemical tanker"
   ],
   "mideast": [
    "Nahr Bin Omar Gas Project",
@@ -311,7 +327,7 @@
  },
  "rankTurns": {
   "power": 1,
-  "ship": 1,
+  "ship": 2,
   "mideast": 1,
   "oilgas": 1,
   "datacenter": 1,
