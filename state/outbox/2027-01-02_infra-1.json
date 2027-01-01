@@ -1,0 +1,16 @@
+{
+ "key": "2027-01-02:infra-1",
+ "account": "infra",
+ "dueAt": "2027-01-02T07:00:00.000Z",
+ "text": "🇺🇸 🇰🇷 🏗️ Korea Zinc's Project Crucible in United States\n\nProject snapshot\n📍 United States · Processing & Smelting\n🏢 Owner: Korea Zinc\n💰 Value: USD 7.4 billion\n🔧 Stage: Development, before tender\n🎯 Worth a look for: mining-equipment makers, process-plant EPC, materials suppliers\n\nSource: Mining\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Antoine Pouligny / Unsplash\n\n#Infrastructure #ProcessingSmelting #UnitedStates",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2027-01-02/infra-1.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2027-01-01T11:01:27.497Z",
+ "postId": null
+}

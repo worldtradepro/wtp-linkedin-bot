@@ -1,0 +1,16 @@
+{
+ "key": "2027-01-02:infra-4",
+ "account": "infra",
+ "dueAt": "2027-01-02T16:00:00.000Z",
+ "text": "🇴🇲 🏗️ OQ Alternative Energy and TotalEnergies' Riyah 1, Riyah 2 wind farms in Oman (222 MW export)\n\nProject snapshot\n📍 Oman · Wind\n🏢 Owner: OQ Alternative Energy and TotalEnergies\n⚡ Capacity: 222 MW export\n🛠️ Contractors: Goldwind, Huadong Engineering Corporation (PowerChina subsidiary)\n🔧 Stage: Awarded\n🎯 Worth a look for: EPC partners, inverter / battery / turbine suppliers, grid contractors\n\nSource: Construction Review Africa\n\n🔔 Want projects like this for your product, the same day on WhatsApp? Look up World Trade Pro Project Alerts.\n\n📷 Illustrative photo: Abby Anaday / Unsplash\n\n#Wind #Infrastructure #Oman",
+ "assets": [
+  {
+   "image": {
+    "url": "https://raw.githubusercontent.com/worldtradepro/wtp-linkedin-bot/images/2027-01-02/infra-4.jpg"
+   }
+  }
+ ],
+ "source": "push.mjs",
+ "createdAt": "2027-01-01T11:01:28.201Z",
+ "postId": null
+}

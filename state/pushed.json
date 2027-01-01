@@ -297,6 +297,11 @@
     "2027-01-01:infra-1": "outbox",
     "2027-01-01:infra-2": "outbox",
     "2027-01-01:infra-3": "outbox",
-    "2027-01-01:infra-4": "outbox"
+    "2027-01-01:infra-4": "outbox",
+    "2027-01-02:infra-1": "outbox",
+    "2027-01-02:main-deep": "outbox",
+    "2027-01-02:infra-2": "outbox",
+    "2027-01-02:infra-3": "outbox",
+    "2027-01-02:infra-4": "outbox"
   }
 }
