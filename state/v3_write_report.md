@@ -1,5 +1,12 @@
 # v3 extraction on Actions (write)
 
+## 2027-01-01 22:14 UTC - write, model claude-haiku-5-5, rows 4
+{'page unreadable': 1, 'full': 3, 'differ': 3}
+
+- Starcloud Space Data Center (28404) | server None / haiku full | differs: capacity [88,000 satellites | up to 88,000 satellites]
+- Energy Fuels Australian Rare Earth Project (28401) | server None / haiku full | differs: owner [Energy Fuels; Astron | Astron; Energy Fuels], capacity [ | average 9,000 tonnes per year of rare earth concentrate], financiers [[] | ['Two Australian government financing institutions (conditional approval of up to A$180 million)']]
+- BMA Drone-in-a-Box Framework Agreement (28400) | server None / haiku full | differs: owner [BHP Mitsubishi Alliance | BHP Mitsubishi Alliance Coal Operations Pty Ltd (BMA)], contractors [['RocketDNA'] | ['RocketDNA Ltd']]
+
 ## 2027-01-01 16:42 UTC - write, model claude-haiku-5-5, rows 0
 {}
 
