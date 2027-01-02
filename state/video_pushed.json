@@ -569,6 +569,12 @@
       "mode": "schedule",
       "at": "2027-01-01T11:20:55.080Z",
       "dueAt": "2027-01-02T13:00:00.000Z"
+    },
+    "cd_furnace_reline": {
+      "postId": "6b38d2797dc5efb273bea8d0",
+      "mode": "schedule",
+      "at": "2027-01-02T10:33:29.236Z",
+      "dueAt": "2027-01-03T13:00:00.000Z"
     }
   }
 }
