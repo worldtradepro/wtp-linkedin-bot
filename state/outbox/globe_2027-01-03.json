@@ -1,0 +1,16 @@
+{
+ "key": "globe:2027-01-03",
+ "account": "main",
+ "dueAt": "2027-01-03T09:00:00.000Z",
+ "text": "$340m. This week's biggest Middle East deal on our project list.\n\nTop 3, week to 1 Jan:\n\n🥇 OPC Energy's Ramat Beka project company signed a $320–360m lump-sum deal to build a 3.8–4.2 GWh battery beside a 600 MW solar plant in southern Israel; the deal is still conditional.\n🥈 Alkhorayef signed a $312m (SAR 1.17bn) contract with Maaden to build and run a 155 km pipeline. It will carry treated wastewater to the Ar Rjum gold mine for 15 years.\n🥉 Kuwait Fund signed a KD 24.69m (about $79m) loan, its fifth, for Bahrain's 400kV power grid. The whole project costs about KD 268m.\n\nRanked by the money figure published for each deal. Each one checked against its source.\n\nYour Turn: which of the three would you chase first?\n\n♻️ Repost to help someone who sells into these projects.\n✅ Follow this page: project awards and tenders every day.\n\n#MiddleEast #projects #EPC",
+ "assets": [
+  {
+   "image": {
+    "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@7073a0c256c843cf0f822d9206ab1c2329e09c1b/globe/2027-01-03/top3-mideast-014.jpg"
+   }
+  }
+ ],
+ "source": "globe/publish.mjs",
+ "createdAt": "2027-01-02T07:10:34.193Z",
+ "postId": null
+}

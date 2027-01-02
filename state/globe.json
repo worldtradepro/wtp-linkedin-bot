@@ -259,10 +259,26 @@
    ],
    "group": "ship",
    "days": 7
+  },
+  "2027-01-03": {
+   "type": "rank",
+   "no": 14,
+   "file": "top3-mideast-014.jpg",
+   "skip": null,
+   "url": "https://cdn.jsdelivr.net/gh/worldtradepro/wtp-linkedin-bot@7073a0c256c843cf0f822d9206ab1c2329e09c1b/globe/2027-01-03/top3-mideast-014.jpg",
+   "postId": "outbox:globe:2027-01-03",
+   "dueAt": "2027-01-03T09:00:00.000Z",
+   "picks": [
+    "Ramat Beka Battery Storage",
+    "Ar Rjum Wastewater Pipeline",
+    "Bahrain 400kV Grid Expansion"
+   ],
+   "group": "mideast",
+   "days": 7
   }
  },
- "rankNo": 13,
- "rankIndex": 2,
+ "rankNo": 14,
+ "rankIndex": 3,
  "rankShown": {
   "power": [
    "Misfah and Duqm gas power plants",
@@ -275,9 +291,9 @@
    "Seong Ho third chemical tanker"
   ],
   "mideast": [
-   "Nahr Bin Omar Gas Project",
-   "Misfah and Duqm power plants",
-   "Mazoon Copper Project"
+   "Ramat Beka Battery Storage",
+   "Ar Rjum Wastewater Pipeline",
+   "Bahrain 400kV Grid Expansion"
   ],
   "oilgas": [
    "Nahr Bin Omar Gas Project",
@@ -328,7 +344,7 @@
  "rankTurns": {
   "power": 1,
   "ship": 2,
-  "mideast": 1,
+  "mideast": 2,
   "oilgas": 1,
   "datacenter": 1,
   "europe": 1,
