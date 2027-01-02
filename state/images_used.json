@@ -983,6 +983,30 @@
       "id": "infra-4",
       "url": "https://images.unsplash.com/photo-1546883648-8c5648200abc",
       "hash": "f3a5980783bd02441193367f3e0126c60be11dde"
+    },
+    {
+      "date": "2027-01-03",
+      "id": "infra-1",
+      "url": "https://solarcenturyafrica.com/uploads/c36bbd258b7ee694eb987221b2b197b0/2026_10_19/1200/630/1792433654.19823e69fbcd3efbc7c0ef32dfc56892.jpg.webp",
+      "hash": "cf154e1fdcb8dacfb31a787ead593f5373740caf"
+    },
+    {
+      "date": "2027-01-03",
+      "id": "infra-2",
+      "url": "https://www.northernminer.com/wp-content/uploads/2026/12/neydsa1l.png",
+      "hash": "4a2d84cad23a22f5ff198f028db55065bf1037b2"
+    },
+    {
+      "date": "2027-01-03",
+      "id": "infra-3",
+      "url": "https://images.marinelink.com/images/maritime/w800/credit-subsea7-175912.jpg",
+      "hash": "959ef29fc3ec109bc0f689eab93165927f071759"
+    },
+    {
+      "date": "2027-01-03",
+      "id": "infra-4",
+      "url": "https://www.northernminer.com/wp-content/uploads/2026/12/pasinex.jpg",
+      "hash": "93727645a4577c13dbf266800daeae4d652419a5"
     }
   ]
 }
