@@ -12,5 +12,7 @@
  ],
  "source": "globe/publish.mjs",
  "createdAt": "2027-01-02T07:10:34.193Z",
- "postId": null
+ "postId": "6b38b59e4ded4d9c9168f5ef",
+ "bookedAt": "2027-01-02T08:30:22.391Z",
+ "bookedFor": "2027-01-03T09:00:00.000Z"
 }
