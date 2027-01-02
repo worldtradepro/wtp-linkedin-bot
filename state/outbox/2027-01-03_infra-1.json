@@ -12,5 +12,7 @@
  ],
  "source": "push.mjs",
  "createdAt": "2027-01-02T10:20:07.188Z",
- "postId": null
+ "postId": "6b38de1b57624d7ef748f08b",
+ "bookedAt": "2027-01-02T11:23:07.560Z",
+ "bookedFor": "2027-01-03T07:00:00.000Z"
 }
